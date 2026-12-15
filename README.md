@@ -1,0 +1,174 @@
+<p align="center">
+  <img src="docs/banner.svg" alt="FitAtlas — offline fitness library for Android" width="100%"/>
+</p>
+
+<p align="center">
+  <a href="https://github.com/Tony-CORE/FitAtlas/actions/workflows/build-apk.yml"><img src="https://github.com/Tony-CORE/FitAtlas/actions/workflows/build-apk.yml/badge.svg" alt="Build"/></a>
+  <img src="https://img.shields.io/badge/Kotlin-2.0-7F52FF?logo=kotlin&logoColor=white" alt="Kotlin"/>
+  <img src="https://img.shields.io/badge/Jetpack%20Compose-Material%203-4285F4?logo=jetpackcompose&logoColor=white" alt="Jetpack Compose"/>
+  <img src="https://img.shields.io/badge/Android-8.0%2B%20(API%2026)-3DDC84?logo=android&logoColor=white" alt="Android 8.0+"/>
+  <img src="https://img.shields.io/badge/Offline-100%25-C6F432" alt="Offline"/>
+  <img src="https://img.shields.io/badge/License-MIT-blue" alt="MIT License"/>
+</p>
+
+<p align="center">
+  <b>Pick a goal → pick a muscle → pick the exact sub-muscle → get the right exercises.</b><br/>
+  A native Android training library with 220+ exercises, cardio protocols, mobility drills and guided warm-up / cool-down routines — and every single one tells you which muscles and joints it works.
+</p>
+
+<p align="center">
+  <a href="https://github.com/Tony-CORE/FitAtlas/releases/latest"><b>⬇️ Download the latest APK</b></a>
+</p>
+
+<p align="center">
+  <img src="docs/showcase.png" alt="FitAtlas app screens" width="100%"/>
+</p>
+
+---
+
+## 📱 Screenshots
+
+| Home | Muscle groups | Sub-muscles (Biceps) | Exercises (Long head) |
+|:---:|:---:|:---:|:---:|
+| <img src="docs/screenshots/01-home.png" width="200"/> | <img src="docs/screenshots/02-muscle-groups.png" width="200"/> | <img src="docs/screenshots/03-sub-muscles.png" width="200"/> | <img src="docs/screenshots/04-exercises.png" width="200"/> |
+
+| Cardio by goal | Guided timer | Browse by joint & muscle | Heart-rate zones |
+|:---:|:---:|:---:|:---:|
+| <img src="docs/screenshots/05-cardio.png" width="200"/> | <img src="docs/screenshots/06-timer.png" width="200"/> | <img src="docs/screenshots/07-explore.png" width="200"/> | <img src="docs/screenshots/08-profile-zones.png" width="200"/> |
+
+---
+
+## ✨ Why FitAtlas?
+
+Most fitness apps stop at "biceps" or "legs". FitAtlas goes one level deeper. It shows you **which head of the muscle** an exercise emphasises, and **which joints** it moves. Everything runs **fully offline**, with no account, no ads and no tracking.
+
+## 🚀 Features
+
+**🏋️ Muscle Building: train down to the sub-muscle**
+- 13 muscle groups (chest, back, shoulders, biceps, triceps, forearms, traps, core, glutes, quads, hamstrings, calves, adductors)
+- Each group is split into sub-muscles. For example, **Biceps → long head · short head · brachialis**
+- Every exercise has steps, coaching cues, common mistakes, level, equipment and sets × reps
+
+**❤️ Cardio: by goal**
+- **VO2 max** (Norwegian 4×4, 30/30s, hill repeats), **Zone 2**, **Recovery**, **Fat loss**, **Endurance & tempo**, **Speed & power**
+- Every session comes with a timed interval plan, and heart-rate zones are shown in **your own BPM**
+
+**🧘 Mobility, 🔥 Warm-up, ❄️ Cool-down**
+- Joint-by-joint mobility drills (neck, shoulders, thoracic spine, wrists, lower back, hips, knees, ankles) plus a daily 10-minute flow
+- Warm-up routines (raise → mobilise → activate → ramp-up) and cool-down routines for upper day, lower day and running
+
+**🎯 Muscle & joint targeting everywhere**
+- Each exercise lists its **primary muscles**, **secondary muscles** and **joints**
+- Tap any muscle or joint to see **everything in the app that trains it**, e.g. "what works my hips?"
+
+**⏱️ Guided timer**
+- Auto-advancing steps with a large progress ring, a 3-2-1 beep countdown, vibration on step changes, and the screen kept awake
+- Finished sessions are saved to your history automatically
+
+**📊 Your data, on your phone**
+- Log sets, reps and weight; see history and 7-day stats; save favourites
+- Personal heart-rate zones calculated from your age (Tanaka formula), or from a max heart rate you measured yourself
+- Dark, light and system themes
+
+## 📚 Content at a glance
+
+| Category | Sections | Items |
+|---|---:|---:|
+| Muscle Building | 13 muscle groups · 37 sub-muscles | 106 exercises |
+| Cardio | 6 training goals | 18 sessions |
+| Mobility | 8 joints + daily flow | 37 drills |
+| Warm-up | 5 routines | 38 drills |
+| Cool-down | 4 routines | 29 drills |
+| **Total** | | **228** |
+
+## 🏗️ Architecture
+
+```mermaid
+flowchart TD
+    UI["Jetpack Compose screens<br/>(Material 3)"] --> VM["ViewModels (MVVM)"]
+    VM --> CR["ContentRepository<br/>read-only library"]
+    VM --> DB[("Room database<br/>logs · favourites")]
+    VM --> PS["ProfileStore<br/>age · max HR · theme"]
+    CR --> JSON["assets/fitness_content.json<br/>bundled in the APK"]
+```
+
+- **Offline by design:** the content ships inside the APK as JSON and is parsed with `kotlinx.serialization`. The app doesn't request the `INTERNET` permission at all.
+- **Single-activity MVVM** with Navigation Compose and a 5-tab bottom bar (Home, Explore, Saved, History, Profile).
+- **Content-driven UI:** one generic tree (Category → Group → Sub-group → Exercise) powers strength, cardio, mobility and routines alike.
+
+## 🧰 Tech stack
+
+| Layer | Technology |
+|---|---|
+| Language | Kotlin 2.0 |
+| UI | Jetpack Compose · Material 3 · Material Icons Extended |
+| Navigation | Navigation Compose |
+| Local storage | Room (logs, favourites) · SharedPreferences (profile) |
+| Content | Bundled JSON + kotlinx.serialization |
+| Build | Gradle (Kotlin DSL) · KSP · GitHub Actions CI |
+| Min / Target SDK | 26 (Android 8.0) / 35 |
+
+## 📂 Project structure
+
+```
+app/src/main/
+ ├─ assets/fitness_content.json     # the whole workout library
+ └─ java/com/fitatlas/app/
+     ├─ data/                        # models, ContentRepository, ProfileStore, Room DB
+     ├─ ui/theme/                    # colours, typography, category accents
+     ├─ ui/components/               # cards, chips, headers
+     ├─ ui/screens/                  # home, browse, detail, timer, explore, saved, history, profile
+     ├─ ui/AppRoot.kt                # navigation + bottom bar
+     └─ ui/AppViewModel.kt           # favourites, logs, profile state
+tools/content/                       # Python generator + validator for the content JSON
+.github/workflows/build-apk.yml      # CI: builds the APK on every push
+```
+
+## ⚙️ Getting started
+
+### Install the app
+1. Download `FitAtlas.apk` from the [latest release](https://github.com/Tony-CORE/FitAtlas/releases/latest).
+2. Open it on your phone and allow **Install unknown apps** when asked.
+
+### Build from source
+```bash
+git clone https://github.com/Tony-CORE/FitAtlas.git
+cd FitAtlas
+./gradlew assembleDebug          # Windows PowerShell: .\gradlew.bat assembleDebug
+```
+The APK is written to `app/build/outputs/apk/debug/app-debug.apk`. You can also open the folder in **Android Studio** and press ▶ Run.
+
+## ✏️ Adding or editing exercises
+
+All content lives in `app/src/main/assets/fitness_content.json`. To regenerate it from the Python sources, run:
+
+```bash
+cd tools/content
+python3 build_content.py ../../app/src/main/assets/fitness_content.json
+```
+
+The script checks that every muscle and joint tag exists before it writes the file.
+
+## 🗺️ Roadmap
+
+- [ ] Custom workout builder and weekly plans
+- [ ] Progress charts (volume and personal bests per exercise)
+- [ ] Exercise illustrations and animations
+- [ ] Interactive body map for muscle selection
+- [ ] Backup and restore of history
+
+## ⚠️ Disclaimer
+
+FitAtlas offers general fitness information. It is not medical advice. Stop any exercise that causes pain, and talk to a professional if you have an injury or a health condition.
+
+## 👤 Author
+
+**Vigneshwaran** · [@Tony-CORE](https://github.com/Tony-CORE)
+
+If you find FitAtlas useful, please ⭐ star the repo. It helps others discover it.
+
+## 📄 License
+
+Released under the [MIT License](LICENSE).
+
+<p align="center">Built with ❤️ using Kotlin & Jetpack Compose</p>

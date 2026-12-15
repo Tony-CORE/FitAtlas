@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="400" viewBox="0 0 1280 400">
+  <rect width="1280" height="400" fill="#0B0E13"/>
+  <circle cx="1130" cy="60" r="260" fill="#C6F432" opacity="0.05"/>
+  <circle cx="1180" cy="380" r="180" fill="#2EC4B6" opacity="0.05"/>
+  <g transform="translate(96,118)">
+    <rect x="0" y="22" width="16" height="56" rx="5" fill="#C6F432"/>
+    <rect x="22" y="6" width="16" height="88" rx="5" fill="#C6F432"/>
+    <rect x="38" y="42" width="44" height="16" fill="#FFFFFF"/>
+    <rect x="82" y="6" width="16" height="88" rx="5" fill="#C6F432"/>
+    <rect x="104" y="22" width="16" height="56" rx="5" fill="#C6F432"/>
+  </g>
+  <text x="250" y="168" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="76" font-weight="700" fill="#E9EDF2" letter-spacing="-1">FitAtlas</text>
+  <text x="252" y="214" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="26" fill="#8A94A3">Offline fitness library for Android — train every muscle, down to the sub-muscle.</text>
+  <g font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="20" font-weight="600">
+    <rect x="96" y="276" width="196" height="46" rx="23" fill="#FF7A45" fill-opacity="0.16" stroke="#FF7A45" stroke-opacity="0.5"/>
+    <text x="194" y="306" text-anchor="middle" fill="#FF7A45">Muscle Building</text>
+    <rect x="308" y="276" width="116" height="46" rx="23" fill="#FF4D6D" fill-opacity="0.16" stroke="#FF4D6D" stroke-opacity="0.5"/>
+    <text x="366" y="306" text-anchor="middle" fill="#FF4D6D">Cardio</text>
+    <rect x="440" y="276" width="132" height="46" rx="23" fill="#2EC4B6" fill-opacity="0.16" stroke="#2EC4B6" stroke-opacity="0.5"/>
+    <text x="506" y="306" text-anchor="middle" fill="#2EC4B6">Mobility</text>
+    <rect x="588" y="276" width="136" height="46" rx="23" fill="#FFB627" fill-opacity="0.16" stroke="#FFB627" stroke-opacity="0.5"/>
+    <text x="656" y="306" text-anchor="middle" fill="#FFB627">Warm-up</text>
+    <rect x="740" y="276" width="150" height="46" rx="23" fill="#5B8CFF" fill-opacity="0.16" stroke="#5B8CFF" stroke-opacity="0.5"/>
+    <text x="815" y="306" text-anchor="middle" fill="#5B8CFF">Cool-down</text>
+  </g>
+  <text x="96" y="368" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="18" fill="#5E6878">Kotlin · Jetpack Compose · Material 3 · Room · 100% offline</text>
+</svg>

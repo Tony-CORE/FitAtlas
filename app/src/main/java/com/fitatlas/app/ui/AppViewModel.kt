@@ -1,0 +1,71 @@
+package com.fitatlas.app.ui
+
+import androidx.lifecycle.ViewModel
+import androidx.lifecycle.ViewModelProvider
+import androidx.lifecycle.viewModelScope
+import com.fitatlas.app.AppContainer
+import com.fitatlas.app.data.ContentRepository
+import com.fitatlas.app.data.Profile
+import com.fitatlas.app.data.local.FavoriteEntity
+import com.fitatlas.app.data.local.LogEntity
+import kotlinx.coroutines.flow.SharingStarted
+import kotlinx.coroutines.flow.StateFlow
+import kotlinx.coroutines.flow.map
+import kotlinx.coroutines.flow.stateIn
+import kotlinx.coroutines.launch
+
+/** App-wide state: favourites, workout history and profile. Content itself is read-only. */
+class AppViewModel(container: AppContainer) : ViewModel() {
+
+    val content: ContentRepository = container.content
+    private val dao = container.database.dao()
+    private val profileStore = container.profileStore
+
+    val favorites: StateFlow<Set<String>> = dao.favorites()
+        .map { list -> list.map { it.exerciseId }.toSet() }
+        .stateIn(viewModelScope, SharingStarted.Eagerly, emptySet())
+
+    val logs: StateFlow<List<LogEntity>> = dao.logs()
+        .stateIn(viewModelScope, SharingStarted.Eagerly, emptyList())
+
+    val profile: StateFlow<Profile> = profileStore.profile
+
+    fun toggleFavorite(id: String) {
+        viewModelScope.launch {
+            if (id in favorites.value) dao.removeFavorite(id)
+            else dao.addFavorite(FavoriteEntity(id, System.currentTimeMillis()))
+        }
+    }
+
+    fun log(
+        itemId: String,
+        itemName: String,
+        categoryId: String,
+        sets: Int? = null,
+        reps: Int? = null,
+        weightKg: Double? = null,
+        durationSec: Int? = null,
+        note: String? = null,
+    ) {
+        viewModelScope.launch {
+            dao.insertLog(
+                LogEntity(
+                    itemId = itemId, itemName = itemName, categoryId = categoryId,
+                    timestamp = System.currentTimeMillis(), sets = sets, reps = reps,
+                    weightKg = weightKg, durationSec = durationSec, note = note?.takeIf { it.isNotBlank() },
+                )
+            )
+        }
+    }
+
+    fun deleteLog(id: Long) {
+        viewModelScope.launch { dao.deleteLog(id) }
+    }
+
+    fun updateProfile(profile: Profile) = profileStore.update(profile)
+
+    class Factory(private val container: AppContainer) : ViewModelProvider.Factory {
+        @Suppress("UNCHECKED_CAST")
+        override fun <T : ViewModel> create(modelClass: Class<T>): T = AppViewModel(container) as T
+    }
+}

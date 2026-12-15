@@ -1,0 +1,15 @@
+.gradle/
+build/
+local.properties
+.idea/
+*.iml
+.DS_Store
+captures/
+.kotlin/
+*.apk
+*.aab
+*.jks
+*.keystore
+
+# raw phone screenshots (processed copies are the .png files)
+docs/screenshots/*.jpeg

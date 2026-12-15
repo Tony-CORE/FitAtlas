@@ -1,0 +1,7684 @@
+{
+ "version": 1,
+ "bodyParts": [
+  {
+   "id": "neck",
+   "name": "Neck flexors & extensors",
+   "type": "MUSCLE"
+  },
+  {
+   "id": "upper_traps",
+   "name": "Upper trapezius",
+   "type": "MUSCLE"
+  },
+  {
+   "id": "mid_traps",
+   "name": "Middle trapezius",
+   "type": "MUSCLE"
+  },
+  {
+   "id": "lower_traps",
+   "name": "Lower trapezius",
+   "type": "MUSCLE"
+  },
+  {
+   "id": "rhomboids",
+   "name": "Rhomboids",
+   "type": "MUSCLE"
+  },
+  {
+   "id": "lats",
+   "name": "Latissimus dorsi (lats)",
+   "type": "MUSCLE"
+  },
+  {
+   "id": "teres_major",
+   "name": "Teres major",
+   "type": "MUSCLE"
+  },
+  {
+   "id": "erectors",
+   "name": "Erector spinae (lower back)",
+   "type": "MUSCLE"
+  },
+  {
+   "id": "front_delt",
+   "name": "Front delts",
+   "type": "MUSCLE"
+  },
+  {
+   "id": "side_delt",
+   "name": "Side delts",
+   "type": "MUSCLE"
+  },
+  {
+   "id": "rear_delt",
+   "name": "Rear delts",
+   "type": "MUSCLE"
+  },
+  {
+   "id": "rotator_cuff",
+   "name": "Rotator cuff",
+   "type": "MUSCLE"
+  },
+  {
+   "id": "serratus",
+   "name": "Serratus anterior",
+   "type": "MUSCLE"
+  },
+  {
+   "id": "upper_chest",
+   "name": "Upper chest",
+   "type": "MUSCLE"
+  },
+  {
+   "id": "mid_chest",
+   "name": "Mid chest",
+   "type": "MUSCLE"
+  },
+  {
+   "id": "lower_chest",
+   "name": "Lower chest",
+   "type": "MUSCLE"
+  },
+  {
+   "id": "biceps_long",
+   "name": "Biceps long head",
+   "type": "MUSCLE"
+  },
+  {
+   "id": "biceps_short",
+   "name": "Biceps short head",
+   "type": "MUSCLE"
+  },
+  {
+   "id": "brachialis",
+   "name": "Brachialis",
+   "type": "MUSCLE"
+  },
+  {
+   "id": "brachioradialis",
+   "name": "Brachioradialis",
+   "type": "MUSCLE"
+  },
+  {
+   "id": "triceps_long",
+   "name": "Triceps long head",
+   "type": "MUSCLE"
+  },
+  {
+   "id": "triceps_lateral",
+   "name": "Triceps lateral head",
+   "type": "MUSCLE"
+  },
+  {
+   "id": "triceps_medial",
+   "name": "Triceps medial head",
+   "type": "MUSCLE"
+  },
+  {
+   "id": "forearm_flexors",
+   "name": "Forearm flexors",
+   "type": "MUSCLE"
+  },
+  {
+   "id": "forearm_extensors",
+   "name": "Forearm extensors",
+   "type": "MUSCLE"
+  },
+  {
+   "id": "grip",
+   "name": "Grip",
+   "type": "MUSCLE"
+  },
+  {
+   "id": "rectus_abdominis",
+   "name": "Rectus abdominis",
+   "type": "MUSCLE"
+  },
+  {
+   "id": "obliques",
+   "name": "Obliques",
+   "type": "MUSCLE"
+  },
+  {
+   "id": "tva",
+   "name": "Transverse abdominis (deep core)",
+   "type": "MUSCLE"
+  },
+  {
+   "id": "hip_flexors",
+   "name": "Hip flexors",
+   "type": "MUSCLE"
+  },
+  {
+   "id": "glute_max",
+   "name": "Gluteus maximus",
+   "type": "MUSCLE"
+  },
+  {
+   "id": "glute_med",
+   "name": "Gluteus medius & minimus",
+   "type": "MUSCLE"
+  },
+  {
+   "id": "hip_rotators",
+   "name": "Deep hip rotators (piriformis)",
+   "type": "MUSCLE"
+  },
+  {
+   "id": "adductors",
+   "name": "Adductors (inner thigh)",
+   "type": "MUSCLE"
+  },
+  {
+   "id": "quads",
+   "name": "Quadriceps",
+   "type": "MUSCLE"
+  },
+  {
+   "id": "rectus_femoris",
+   "name": "Rectus femoris",
+   "type": "MUSCLE"
+  },
+  {
+   "id": "vastus_lateralis",
+   "name": "Vastus lateralis",
+   "type": "MUSCLE"
+  },
+  {
+   "id": "vastus_medialis",
+   "name": "Vastus medialis",
+   "type": "MUSCLE"
+  },
+  {
+   "id": "hams_bf",
+   "name": "Hamstrings – biceps femoris",
+   "type": "MUSCLE"
+  },
+  {
+   "id": "hams_medial",
+   "name": "Hamstrings – semitendinosus/membranosus",
+   "type": "MUSCLE"
+  },
+  {
+   "id": "gastrocnemius",
+   "name": "Gastrocnemius",
+   "type": "MUSCLE"
+  },
+  {
+   "id": "soleus",
+   "name": "Soleus",
+   "type": "MUSCLE"
+  },
+  {
+   "id": "tibialis",
+   "name": "Tibialis anterior",
+   "type": "MUSCLE"
+  },
+  {
+   "id": "j_cervical",
+   "name": "Neck (cervical spine)",
+   "type": "JOINT"
+  },
+  {
+   "id": "j_thoracic",
+   "name": "Upper back (thoracic spine)",
+   "type": "JOINT"
+  },
+  {
+   "id": "j_lumbar",
+   "name": "Lower back (lumbar spine)",
+   "type": "JOINT"
+  },
+  {
+   "id": "j_shoulder",
+   "name": "Shoulder",
+   "type": "JOINT"
+  },
+  {
+   "id": "j_scapula",
+   "name": "Shoulder blades",
+   "type": "JOINT"
+  },
+  {
+   "id": "j_elbow",
+   "name": "Elbow",
+   "type": "JOINT"
+  },
+  {
+   "id": "j_wrist",
+   "name": "Wrist",
+   "type": "JOINT"
+  },
+  {
+   "id": "j_hip",
+   "name": "Hip",
+   "type": "JOINT"
+  },
+  {
+   "id": "j_knee",
+   "name": "Knee",
+   "type": "JOINT"
+  },
+  {
+   "id": "j_ankle",
+   "name": "Ankle & foot",
+   "type": "JOINT"
+  },
+  {
+   "id": "cardio_system",
+   "name": "Heart & lungs",
+   "type": "SYSTEM"
+  }
+ ],
+ "categories": [
+  {
+   "id": "strength",
+   "name": "Muscle Building",
+   "tagline": "Train every muscle down to the sub-muscle",
+   "icon": "strength",
+   "groups": [
+    {
+     "id": "strength__chest",
+     "name": "Chest",
+     "summary": "Pectoralis major split into upper, mid and lower fibres.",
+     "routine": false,
+     "targets": [
+      {
+       "id": "strength__chest__upper_chest",
+       "name": "Upper chest",
+       "summary": "Clavicular head. Trained by pressing and flying on an incline (15–45°).",
+       "activities": [
+        {
+         "id": "strength__chest__upper_chest__incline_dumbbell_press",
+         "name": "Incline dumbbell press",
+         "equipment": "Dumbbells, bench",
+         "level": "Beginner",
+         "prescription": "3–4 × 8–12",
+         "steps": [
+          "Set bench to 30°. Press dumbbells up over upper chest",
+          "Lower slowly until elbows are slightly below the bench",
+          "Press up and slightly in without clanking the bells"
+         ],
+         "cues": [
+          "Shoulder blades back and down",
+          "Elbows ~45–60° from torso"
+         ],
+         "mistakes": [
+          "Bench too steep (turns into shoulder press)",
+          "Bouncing at the bottom"
+         ],
+         "primary": [
+          "upper_chest"
+         ],
+         "secondary": [
+          "front_delt",
+          "triceps_lateral",
+          "j_shoulder",
+          "j_elbow"
+         ]
+        },
+        {
+         "id": "strength__chest__upper_chest__low_to_high_cable_fly",
+         "name": "Low-to-high cable fly",
+         "equipment": "Cable machine",
+         "level": "Intermediate",
+         "prescription": "3 × 12–15",
+         "steps": [
+          "Set pulleys at the lowest point",
+          "With soft elbows, sweep hands up and together to chin height",
+          "Return slowly with a stretch"
+         ],
+         "cues": [
+          "Think 'hug upwards'",
+          "Keep the elbow angle fixed"
+         ],
+         "mistakes": [
+          "Turning it into a front raise",
+          "Using too much weight"
+         ],
+         "primary": [
+          "upper_chest"
+         ],
+         "secondary": [
+          "front_delt",
+          "j_shoulder"
+         ]
+        },
+        {
+         "id": "strength__chest__upper_chest__incline_barbell_press",
+         "name": "Incline barbell press",
+         "equipment": "Barbell, incline bench",
+         "level": "Intermediate",
+         "prescription": "4 × 6–10",
+         "steps": [
+          "Grip just outside shoulder width",
+          "Lower bar to upper chest under control",
+          "Press back over the shoulders"
+         ],
+         "cues": [
+          "Feet planted, slight arch",
+          "Wrists stacked over elbows"
+         ],
+         "mistakes": [
+          "Flaring elbows to 90°",
+          "Lifting hips off the bench"
+         ],
+         "primary": [
+          "upper_chest"
+         ],
+         "secondary": [
+          "front_delt",
+          "triceps_lateral",
+          "triceps_medial",
+          "j_shoulder",
+          "j_elbow"
+         ]
+        }
+       ]
+      },
+      {
+       "id": "strength__chest__mid_chest",
+       "name": "Mid chest",
+       "summary": "Sternal head — the bulk of the chest. Flat pressing and flys.",
+       "activities": [
+        {
+         "id": "strength__chest__mid_chest__flat_barbell_bench_press",
+         "name": "Flat barbell bench press",
+         "equipment": "Barbell, bench",
+         "level": "Intermediate",
+         "prescription": "4 × 5–10",
+         "steps": [
+          "Eyes under the bar, retract shoulder blades",
+          "Lower bar to mid-chest with control",
+          "Drive bar up and slightly back over shoulders"
+         ],
+         "cues": [
+          "Leg drive into the floor",
+          "Bar path is a slight curve"
+         ],
+         "mistakes": [
+          "Bouncing bar off chest",
+          "Elbows flared to 90°"
+         ],
+         "primary": [
+          "mid_chest"
+         ],
+         "secondary": [
+          "front_delt",
+          "triceps_lateral",
+          "triceps_medial",
+          "j_shoulder",
+          "j_elbow",
+          "j_wrist"
+         ]
+        },
+        {
+         "id": "strength__chest__mid_chest__flat_dumbbell_press",
+         "name": "Flat dumbbell press",
+         "equipment": "Dumbbells, bench",
+         "level": "Beginner",
+         "prescription": "3–4 × 8–12",
+         "steps": [
+          "Kick dumbbells up and lie back",
+          "Lower until a deep stretch at the chest",
+          "Press up, finishing over the chest"
+         ],
+         "cues": [
+          "Slight tuck of the elbows",
+          "Control the stretch"
+         ],
+         "mistakes": [
+          "Cutting range short",
+          "Dumbbells drifting toward the face"
+         ],
+         "primary": [
+          "mid_chest"
+         ],
+         "secondary": [
+          "front_delt",
+          "triceps_lateral",
+          "j_shoulder",
+          "j_elbow"
+         ]
+        },
+        {
+         "id": "strength__chest__mid_chest__push_up",
+         "name": "Push-up",
+         "equipment": "Bodyweight",
+         "level": "Beginner",
+         "prescription": "3 × AMRAP (stop 1–2 reps short of failure)",
+         "steps": [
+          "Hands slightly wider than shoulders",
+          "Body in one straight line, lower chest to floor",
+          "Push the floor away to full lockout"
+         ],
+         "cues": [
+          "Squeeze glutes and brace",
+          "Elbows ~45°"
+         ],
+         "mistakes": [
+          "Sagging hips",
+          "Half reps"
+         ],
+         "primary": [
+          "mid_chest"
+         ],
+         "secondary": [
+          "front_delt",
+          "triceps_lateral",
+          "tva",
+          "serratus",
+          "j_shoulder",
+          "j_elbow",
+          "j_wrist"
+         ]
+        },
+        {
+         "id": "strength__chest__mid_chest__pec_deck_machine_fly",
+         "name": "Pec deck / machine fly",
+         "equipment": "Machine",
+         "level": "Beginner",
+         "prescription": "3 × 12–15",
+         "steps": [
+          "Set handles so hands are at chest height",
+          "Bring arms together in a wide arc",
+          "Return slowly into a full stretch"
+         ],
+         "cues": [
+          "Lead with the elbows",
+          "Pause 1 s at the squeeze"
+         ],
+         "mistakes": [
+          "Shoulders rolling forward",
+          "Rushing the negative"
+         ],
+         "primary": [
+          "mid_chest"
+         ],
+         "secondary": [
+          "front_delt",
+          "j_shoulder"
+         ]
+        }
+       ]
+      },
+      {
+       "id": "strength__chest__lower_chest",
+       "name": "Lower chest",
+       "summary": "Costal/abdominal fibres. Trained by pressing or flying downward.",
+       "activities": [
+        {
+         "id": "strength__chest__lower_chest__chest_dip",
+         "name": "Chest dip",
+         "equipment": "Dip bars",
+         "level": "Intermediate",
+         "prescription": "3 × 6–12",
+         "steps": [
+          "Support yourself on the bars, lean torso forward ~30°",
+          "Lower until shoulders are just below elbows",
+          "Press back up keeping the lean"
+         ],
+         "cues": [
+          "Elbows slightly flared",
+          "Controlled depth"
+         ],
+         "mistakes": [
+          "Going too deep with shoulder pain",
+          "Staying fully upright (becomes triceps dip)"
+         ],
+         "primary": [
+          "lower_chest"
+         ],
+         "secondary": [
+          "triceps_lateral",
+          "triceps_long",
+          "front_delt",
+          "j_shoulder",
+          "j_elbow"
+         ]
+        },
+        {
+         "id": "strength__chest__lower_chest__high_to_low_cable_fly",
+         "name": "High-to-low cable fly",
+         "equipment": "Cable machine",
+         "level": "Beginner",
+         "prescription": "3 × 12–15",
+         "steps": [
+          "Set pulleys high",
+          "Sweep hands down and together in front of hips",
+          "Return slowly to a stretch"
+         ],
+         "cues": [
+          "Slight forward lean",
+          "Fixed elbow bend"
+         ],
+         "mistakes": [
+          "Pulling with arms like a pushdown",
+          "Too heavy"
+         ],
+         "primary": [
+          "lower_chest"
+         ],
+         "secondary": [
+          "mid_chest",
+          "j_shoulder"
+         ]
+        },
+        {
+         "id": "strength__chest__lower_chest__decline_bench_press",
+         "name": "Decline bench press",
+         "equipment": "Barbell or dumbbells, decline bench",
+         "level": "Intermediate",
+         "prescription": "3 × 8–12",
+         "steps": [
+          "Hook legs securely on decline bench",
+          "Lower bar to lower chest",
+          "Press up over the chest"
+         ],
+         "cues": [
+          "Keep shoulder blades pinned",
+          "Use a spotter for barbell"
+         ],
+         "mistakes": [
+          "Bar drifting toward the neck",
+          "Lifting hips"
+         ],
+         "primary": [
+          "lower_chest"
+         ],
+         "secondary": [
+          "triceps_lateral",
+          "front_delt",
+          "j_shoulder",
+          "j_elbow"
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "strength__back",
+     "name": "Back",
+     "summary": "Lats for width, mid-back for thickness, erectors for a strong spine.",
+     "routine": false,
+     "targets": [
+      {
+       "id": "strength__back__lats",
+       "name": "Lats",
+       "summary": "Latissimus dorsi — pulls the arm down and back. Vertical pulls and rows close to the body.",
+       "activities": [
+        {
+         "id": "strength__back__lats__pull_up",
+         "name": "Pull-up",
+         "equipment": "Pull-up bar",
+         "level": "Intermediate",
+         "prescription": "4 × 5–10",
+         "steps": [
+          "Hang with palms forward, slightly wider than shoulders",
+          "Pull elbows down to your ribs until chin clears bar",
+          "Lower to a full hang under control"
+         ],
+         "cues": [
+          "Start by pulling shoulders down",
+          "Chest toward the bar"
+         ],
+         "mistakes": [
+          "Kipping/swinging",
+          "Partial range"
+         ],
+         "primary": [
+          "lats"
+         ],
+         "secondary": [
+          "teres_major",
+          "biceps_short",
+          "brachialis",
+          "rhomboids",
+          "grip",
+          "j_shoulder",
+          "j_elbow"
+         ]
+        },
+        {
+         "id": "strength__back__lats__lat_pulldown",
+         "name": "Lat pulldown",
+         "equipment": "Cable machine",
+         "level": "Beginner",
+         "prescription": "3–4 × 8–12",
+         "steps": [
+          "Grip slightly wider than shoulders, thighs locked in",
+          "Pull bar to upper chest, elbows down and back",
+          "Return to full stretch overhead"
+         ],
+         "cues": [
+          "Slight lean back (10–15°)",
+          "Drive elbows into back pockets"
+         ],
+         "mistakes": [
+          "Pulling behind the neck",
+          "Leaning way back and rowing"
+         ],
+         "primary": [
+          "lats"
+         ],
+         "secondary": [
+          "teres_major",
+          "biceps_short",
+          "rhomboids",
+          "j_shoulder",
+          "j_elbow"
+         ]
+        },
+        {
+         "id": "strength__back__lats__single_arm_dumbbell_row",
+         "name": "Single-arm dumbbell row",
+         "equipment": "Dumbbell, bench",
+         "level": "Beginner",
+         "prescription": "3 × 10–12 / side",
+         "steps": [
+          "Hand and knee on bench, back flat",
+          "Row dumbbell toward your hip",
+          "Lower to a full stretch"
+         ],
+         "cues": [
+          "Pull in an arc to the hip",
+          "Keep torso still"
+         ],
+         "mistakes": [
+          "Twisting the torso",
+          "Shrugging"
+         ],
+         "primary": [
+          "lats"
+         ],
+         "secondary": [
+          "rhomboids",
+          "mid_traps",
+          "rear_delt",
+          "biceps_long",
+          "j_shoulder",
+          "j_elbow"
+         ]
+        },
+        {
+         "id": "strength__back__lats__straight_arm_pulldown",
+         "name": "Straight-arm pulldown",
+         "equipment": "Cable machine",
+         "level": "Beginner",
+         "prescription": "3 × 12–15",
+         "steps": [
+          "Stand facing a high cable, arms straight",
+          "Sweep bar/rope down to thighs",
+          "Return to a stretch overhead"
+         ],
+         "cues": [
+          "Slight hip hinge",
+          "Arms stay nearly straight"
+         ],
+         "mistakes": [
+          "Bending elbows (turns into pushdown)",
+          "Using momentum"
+         ],
+         "primary": [
+          "lats"
+         ],
+         "secondary": [
+          "teres_major",
+          "triceps_long",
+          "j_shoulder"
+         ]
+        }
+       ]
+      },
+      {
+       "id": "strength__back__upper_back",
+       "name": "Upper back (rhomboids & mid traps)",
+       "summary": "Retracts the shoulder blades — gives thickness and posture.",
+       "activities": [
+        {
+         "id": "strength__back__upper_back__chest_supported_row",
+         "name": "Chest-supported row",
+         "equipment": "Incline bench, dumbbells",
+         "level": "Beginner",
+         "prescription": "3–4 × 8–12",
+         "steps": [
+          "Lie chest-down on a 30–45° bench",
+          "Row dumbbells with elbows ~45° out",
+          "Squeeze blades together, lower slowly"
+         ],
+         "cues": [
+          "Chest stays on the pad",
+          "Pause at the top"
+         ],
+         "mistakes": [
+          "Lifting chest off pad",
+          "Shrugging"
+         ],
+         "primary": [
+          "rhomboids",
+          "mid_traps"
+         ],
+         "secondary": [
+          "lats",
+          "rear_delt",
+          "biceps_long",
+          "j_scapula",
+          "j_shoulder",
+          "j_elbow"
+         ]
+        },
+        {
+         "id": "strength__back__upper_back__seated_cable_row_wide_grip",
+         "name": "Seated cable row (wide grip)",
+         "equipment": "Cable machine",
+         "level": "Beginner",
+         "prescription": "3 × 10–12",
+         "steps": [
+          "Sit tall, wide-grip bar",
+          "Row to lower chest, elbows out",
+          "Let blades protract on the return"
+         ],
+         "cues": [
+          "Lead with the shoulder blades",
+          "Torso stays upright"
+         ],
+         "mistakes": [
+          "Rocking back and forth",
+          "Rounding the lower back"
+         ],
+         "primary": [
+          "rhomboids",
+          "mid_traps"
+         ],
+         "secondary": [
+          "rear_delt",
+          "lats",
+          "biceps_short",
+          "j_scapula",
+          "j_shoulder"
+         ]
+        },
+        {
+         "id": "strength__back__upper_back__barbell_bent_over_row",
+         "name": "Barbell bent-over row",
+         "equipment": "Barbell",
+         "level": "Intermediate",
+         "prescription": "4 × 6–10",
+         "steps": [
+          "Hinge to ~45°, flat back",
+          "Row bar to lower ribs",
+          "Lower under control"
+         ],
+         "cues": [
+          "Brace hard",
+          "Elbows ~45° from body"
+         ],
+         "mistakes": [
+          "Standing up with each rep",
+          "Rounded back"
+         ],
+         "primary": [
+          "rhomboids",
+          "mid_traps",
+          "lats"
+         ],
+         "secondary": [
+          "erectors",
+          "rear_delt",
+          "biceps_long",
+          "hams_bf",
+          "j_scapula",
+          "j_hip"
+         ]
+        }
+       ]
+      },
+      {
+       "id": "strength__back__lower_back",
+       "name": "Lower back (erectors)",
+       "summary": "Erector spinae — keeps the spine extended under load.",
+       "activities": [
+        {
+         "id": "strength__back__lower_back__45_back_extension",
+         "name": "45° back extension",
+         "equipment": "Back extension bench",
+         "level": "Beginner",
+         "prescription": "3 × 12–15",
+         "steps": [
+          "Hips on pad, ankles locked",
+          "Lower torso by bending at the hips",
+          "Rise until body is in a straight line"
+         ],
+         "cues": [
+          "Squeeze glutes at the top",
+          "Controlled tempo"
+         ],
+         "mistakes": [
+          "Hyperextending at the top",
+          "Jerking up"
+         ],
+         "primary": [
+          "erectors"
+         ],
+         "secondary": [
+          "glute_max",
+          "hams_bf",
+          "j_lumbar",
+          "j_hip"
+         ]
+        },
+        {
+         "id": "strength__back__lower_back__bird_dog",
+         "name": "Bird dog",
+         "equipment": "Bodyweight",
+         "level": "Beginner",
+         "prescription": "3 × 8 / side",
+         "steps": [
+          "On hands and knees",
+          "Extend opposite arm and leg",
+          "Hold 2 s, return without the hips rotating"
+         ],
+         "cues": [
+          "Long spine",
+          "Move slowly"
+         ],
+         "mistakes": [
+          "Arching the low back",
+          "Hip rotating up"
+         ],
+         "primary": [
+          "erectors",
+          "tva"
+         ],
+         "secondary": [
+          "glute_max",
+          "obliques",
+          "j_lumbar",
+          "j_hip"
+         ]
+        },
+        {
+         "id": "strength__back__lower_back__conventional_deadlift",
+         "name": "Conventional deadlift",
+         "equipment": "Barbell",
+         "level": "Advanced",
+         "prescription": "3–5 × 3–6",
+         "steps": [
+          "Bar over mid-foot, hips hinge to grip",
+          "Brace, push the floor away",
+          "Stand tall, then hinge back down with the bar close"
+         ],
+         "cues": [
+          "Lats tight ('protect your armpits')",
+          "Bar stays touching the legs"
+         ],
+         "mistakes": [
+          "Rounded back",
+          "Hips shooting up first"
+         ],
+         "primary": [
+          "erectors",
+          "glute_max"
+         ],
+         "secondary": [
+          "hams_bf",
+          "hams_medial",
+          "vastus_lateralis",
+          "upper_traps",
+          "grip",
+          "lats",
+          "j_hip",
+          "j_knee",
+          "j_lumbar"
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "strength__shoulders",
+     "name": "Shoulders",
+     "summary": "Deltoids (front, side, rear) plus the rotator cuff for healthy joints.",
+     "routine": false,
+     "targets": [
+      {
+       "id": "strength__shoulders__front_delts",
+       "name": "Front delts",
+       "summary": "Anterior deltoid — raises the arm forward. Heavily worked by all pressing.",
+       "activities": [
+        {
+         "id": "strength__shoulders__front_delts__standing_overhead_press",
+         "name": "Standing overhead press",
+         "equipment": "Barbell",
+         "level": "Intermediate",
+         "prescription": "4 × 5–8",
+         "steps": [
+          "Bar on front of shoulders, grip just outside shoulders",
+          "Press straight up, moving head back then through",
+          "Lock out overhead"
+         ],
+         "cues": [
+          "Glutes and abs tight",
+          "Bar over mid-foot at the top"
+         ],
+         "mistakes": [
+          "Excessive back lean",
+          "Pressing in front of the face"
+         ],
+         "primary": [
+          "front_delt"
+         ],
+         "secondary": [
+          "side_delt",
+          "triceps_lateral",
+          "triceps_medial",
+          "upper_traps",
+          "serratus",
+          "j_shoulder",
+          "j_elbow"
+         ]
+        },
+        {
+         "id": "strength__shoulders__front_delts__seated_dumbbell_shoulder_press",
+         "name": "Seated dumbbell shoulder press",
+         "equipment": "Dumbbells, bench",
+         "level": "Beginner",
+         "prescription": "3 × 8–12",
+         "steps": [
+          "Sit with back support, dumbbells at shoulder height",
+          "Press up until arms are nearly straight",
+          "Lower to ear level"
+         ],
+         "cues": [
+          "Forearms vertical",
+          "Slightly in front of the body"
+         ],
+         "mistakes": [
+          "Arching off the backrest",
+          "Cutting the bottom short"
+         ],
+         "primary": [
+          "front_delt"
+         ],
+         "secondary": [
+          "side_delt",
+          "triceps_lateral",
+          "j_shoulder",
+          "j_elbow"
+         ]
+        },
+        {
+         "id": "strength__shoulders__front_delts__dumbbell_front_raise",
+         "name": "Dumbbell front raise",
+         "equipment": "Dumbbells",
+         "level": "Beginner",
+         "prescription": "3 × 12–15",
+         "steps": [
+          "Stand holding dumbbells at thighs",
+          "Raise to shoulder height with soft elbows",
+          "Lower slowly"
+         ],
+         "cues": [
+          "No swinging",
+          "Thumbs slightly up"
+         ],
+         "mistakes": [
+          "Raising above the head",
+          "Using momentum"
+         ],
+         "primary": [
+          "front_delt"
+         ],
+         "secondary": [
+          "upper_chest",
+          "serratus",
+          "j_shoulder"
+         ]
+        }
+       ]
+      },
+      {
+       "id": "strength__shoulders__side_delts",
+       "name": "Side delts",
+       "summary": "Lateral deltoid — gives shoulder width. Raises the arm out to the side.",
+       "activities": [
+        {
+         "id": "strength__shoulders__side_delts__dumbbell_lateral_raise",
+         "name": "Dumbbell lateral raise",
+         "equipment": "Dumbbells",
+         "level": "Beginner",
+         "prescription": "3–4 × 12–20",
+         "steps": [
+          "Stand tall, slight forward lean",
+          "Raise dumbbells out to the sides to shoulder height",
+          "Lower slowly"
+         ],
+         "cues": [
+          "Lead with the elbows",
+          "Think 'push out', not 'up'"
+         ],
+         "mistakes": [
+          "Shrugging traps",
+          "Swinging the body"
+         ],
+         "primary": [
+          "side_delt"
+         ],
+         "secondary": [
+          "upper_traps",
+          "front_delt",
+          "j_shoulder"
+         ]
+        },
+        {
+         "id": "strength__shoulders__side_delts__cable_lateral_raise",
+         "name": "Cable lateral raise",
+         "equipment": "Cable machine",
+         "level": "Beginner",
+         "prescription": "3 × 12–15 / side",
+         "steps": [
+          "Cable at lowest point, handle in far hand",
+          "Raise arm out to side to shoulder height",
+          "Lower under tension"
+         ],
+         "cues": [
+          "Constant tension",
+          "Slight lean away from the stack"
+         ],
+         "mistakes": [
+          "Rotating the torso",
+          "Too heavy"
+         ],
+         "primary": [
+          "side_delt"
+         ],
+         "secondary": [
+          "upper_traps",
+          "j_shoulder"
+         ]
+        },
+        {
+         "id": "strength__shoulders__side_delts__machine_lateral_raise",
+         "name": "Machine lateral raise",
+         "equipment": "Machine",
+         "level": "Beginner",
+         "prescription": "3 × 12–15",
+         "steps": [
+          "Align shoulder with machine pivot",
+          "Raise pads out to shoulder height",
+          "Return slowly"
+         ],
+         "cues": [
+          "Pause at top",
+          "Stay seated tall"
+         ],
+         "mistakes": [
+          "Shrugging",
+          "Bouncing the stack"
+         ],
+         "primary": [
+          "side_delt"
+         ],
+         "secondary": [
+          "upper_traps",
+          "j_shoulder"
+         ]
+        }
+       ]
+      },
+      {
+       "id": "strength__shoulders__rear_delts",
+       "name": "Rear delts",
+       "summary": "Posterior deltoid — pulls the arm back; key for posture and balance.",
+       "activities": [
+        {
+         "id": "strength__shoulders__rear_delts__reverse_pec_deck",
+         "name": "Reverse pec deck",
+         "equipment": "Machine",
+         "level": "Beginner",
+         "prescription": "3 × 12–20",
+         "steps": [
+          "Face the pad, handles at shoulder height",
+          "Sweep arms back in a wide arc",
+          "Return slowly"
+         ],
+         "cues": [
+          "Lead with the back of the hands",
+          "Don't squeeze blades too hard"
+         ],
+         "mistakes": [
+          "Shrugging",
+          "Swinging"
+         ],
+         "primary": [
+          "rear_delt"
+         ],
+         "secondary": [
+          "mid_traps",
+          "rhomboids",
+          "j_shoulder"
+         ]
+        },
+        {
+         "id": "strength__shoulders__rear_delts__face_pull",
+         "name": "Face pull",
+         "equipment": "Cable with rope",
+         "level": "Beginner",
+         "prescription": "3 × 12–15",
+         "steps": [
+          "Rope at upper-chest height",
+          "Pull rope toward the forehead, hands separating",
+          "Finish with knuckles back (external rotation)"
+         ],
+         "cues": [
+          "Elbows high",
+          "Pause 1 s"
+         ],
+         "mistakes": [
+          "Pulling to the chest",
+          "Leaning back"
+         ],
+         "primary": [
+          "rear_delt"
+         ],
+         "secondary": [
+          "mid_traps",
+          "rotator_cuff",
+          "rhomboids",
+          "j_shoulder",
+          "j_scapula"
+         ]
+        },
+        {
+         "id": "strength__shoulders__rear_delts__bent_over_rear_delt_raise",
+         "name": "Bent-over rear delt raise",
+         "equipment": "Dumbbells",
+         "level": "Beginner",
+         "prescription": "3 × 12–20",
+         "steps": [
+          "Hinge forward to ~60°, flat back",
+          "Raise dumbbells out to the sides",
+          "Lower slowly"
+         ],
+         "cues": [
+          "Pinkies slightly up",
+          "Elbows soft"
+         ],
+         "mistakes": [
+          "Rowing instead of raising",
+          "Standing up during reps"
+         ],
+         "primary": [
+          "rear_delt"
+         ],
+         "secondary": [
+          "mid_traps",
+          "rhomboids",
+          "j_shoulder"
+         ]
+        }
+       ]
+      },
+      {
+       "id": "strength__shoulders__rotator_cuff",
+       "name": "Rotator cuff",
+       "summary": "Four small muscles that stabilise the shoulder. Light, controlled work.",
+       "activities": [
+        {
+         "id": "strength__shoulders__rotator_cuff__band_external_rotation",
+         "name": "Band external rotation",
+         "equipment": "Resistance band",
+         "level": "Beginner",
+         "prescription": "2–3 × 15–20 / side",
+         "steps": [
+          "Elbow at side bent 90°, towel under arm",
+          "Rotate forearm outward against the band",
+          "Return slowly"
+         ],
+         "cues": [
+          "Elbow stays glued to the side",
+          "Slow tempo"
+         ],
+         "mistakes": [
+          "Moving the elbow",
+          "Too much resistance"
+         ],
+         "primary": [
+          "rotator_cuff"
+         ],
+         "secondary": [
+          "rear_delt",
+          "j_shoulder"
+         ]
+        },
+        {
+         "id": "strength__shoulders__rotator_cuff__side_lying_external_rotation",
+         "name": "Side-lying external rotation",
+         "equipment": "Light dumbbell",
+         "level": "Beginner",
+         "prescription": "2–3 × 12–15 / side",
+         "steps": [
+          "Lie on side, top elbow bent 90° on hip",
+          "Rotate dumbbell up toward ceiling",
+          "Lower slowly"
+         ],
+         "cues": [
+          "Small, controlled range",
+          "Light weight"
+         ],
+         "mistakes": [
+          "Rolling the body back",
+          "Going heavy"
+         ],
+         "primary": [
+          "rotator_cuff"
+         ],
+         "secondary": [
+          "rear_delt",
+          "j_shoulder"
+         ]
+        },
+        {
+         "id": "strength__shoulders__rotator_cuff__band_internal_rotation",
+         "name": "Band internal rotation",
+         "equipment": "Resistance band",
+         "level": "Beginner",
+         "prescription": "2 × 15 / side",
+         "steps": [
+          "Band anchored to the side, elbow at side bent 90°",
+          "Rotate forearm across the stomach",
+          "Return slowly"
+         ],
+         "cues": [
+          "Elbow stays fixed",
+          "Smooth tempo"
+         ],
+         "mistakes": [
+          "Twisting the torso",
+          "Rushing"
+         ],
+         "primary": [
+          "rotator_cuff"
+         ],
+         "secondary": [
+          "j_shoulder"
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "strength__biceps",
+     "name": "Biceps",
+     "summary": "Long head, short head and the brachialis underneath.",
+     "routine": false,
+     "targets": [
+      {
+       "id": "strength__biceps__biceps_long",
+       "name": "Long head",
+       "summary": "Outer biceps, gives the 'peak'. Biased when the arm is behind the body.",
+       "activities": [
+        {
+         "id": "strength__biceps__biceps_long__incline_dumbbell_curl",
+         "name": "Incline dumbbell curl",
+         "equipment": "Dumbbells, incline bench",
+         "level": "Beginner",
+         "prescription": "3 × 8–12",
+         "steps": [
+          "Sit back on a 45–60° bench, arms hanging",
+          "Curl without moving the upper arm",
+          "Lower to a full stretch"
+         ],
+         "cues": [
+          "Elbows stay pointing down",
+          "Supinate (turn pinky up) at the top"
+         ],
+         "mistakes": [
+          "Shoulders rolling forward",
+          "Cutting the stretch"
+         ],
+         "primary": [
+          "biceps_long"
+         ],
+         "secondary": [
+          "biceps_short",
+          "brachialis",
+          "j_elbow",
+          "j_shoulder"
+         ]
+        },
+        {
+         "id": "strength__biceps__biceps_long__bayesian_cable_curl",
+         "name": "Bayesian cable curl",
+         "equipment": "Cable machine",
+         "level": "Intermediate",
+         "prescription": "3 × 10–12 / side",
+         "steps": [
+          "Face away from a low cable, arm behind you",
+          "Curl forward keeping elbow behind the torso",
+          "Return to a full stretch"
+         ],
+         "cues": [
+          "Staggered stance",
+          "Elbow stays back"
+         ],
+         "mistakes": [
+          "Letting the elbow drift forward",
+          "Too heavy"
+         ],
+         "primary": [
+          "biceps_long"
+         ],
+         "secondary": [
+          "biceps_short",
+          "brachialis",
+          "j_elbow"
+         ]
+        },
+        {
+         "id": "strength__biceps__biceps_long__barbell_drag_curl",
+         "name": "Barbell drag curl",
+         "equipment": "Barbell",
+         "level": "Intermediate",
+         "prescription": "3 × 8–12",
+         "steps": [
+          "Hold bar at thighs with a shoulder-width grip",
+          "Curl by dragging the bar up the torso, elbows moving back",
+          "Lower the same path"
+         ],
+         "cues": [
+          "Bar touches body throughout",
+          "Elbows travel behind"
+         ],
+         "mistakes": [
+          "Swinging",
+          "Elbows coming forward"
+         ],
+         "primary": [
+          "biceps_long"
+         ],
+         "secondary": [
+          "biceps_short",
+          "brachialis",
+          "j_elbow"
+         ]
+        }
+       ]
+      },
+      {
+       "id": "strength__biceps__biceps_short",
+       "name": "Short head",
+       "summary": "Inner biceps, adds thickness. Biased when the arm is in front of the body.",
+       "activities": [
+        {
+         "id": "strength__biceps__biceps_short__preacher_curl",
+         "name": "Preacher curl",
+         "equipment": "EZ bar or dumbbell, preacher bench",
+         "level": "Beginner",
+         "prescription": "3 × 8–12",
+         "steps": [
+          "Armpits on top of the pad",
+          "Curl up until forearms are near vertical",
+          "Lower slowly to almost straight"
+         ],
+         "cues": [
+          "Keep tension at the bottom",
+          "Wrists neutral"
+         ],
+         "mistakes": [
+          "Bouncing out of the bottom",
+          "Lifting off the pad"
+         ],
+         "primary": [
+          "biceps_short"
+         ],
+         "secondary": [
+          "biceps_long",
+          "brachialis",
+          "j_elbow"
+         ]
+        },
+        {
+         "id": "strength__biceps__biceps_short__spider_curl",
+         "name": "Spider curl",
+         "equipment": "Dumbbells or EZ bar, incline bench",
+         "level": "Intermediate",
+         "prescription": "3 × 10–12",
+         "steps": [
+          "Lie chest-down on an incline bench, arms hanging",
+          "Curl up, squeezing hard at the top",
+          "Lower slowly"
+         ],
+         "cues": [
+          "Upper arms stay vertical",
+          "Pause at the squeeze"
+         ],
+         "mistakes": [
+          "Swinging",
+          "Partial reps"
+         ],
+         "primary": [
+          "biceps_short"
+         ],
+         "secondary": [
+          "biceps_long",
+          "brachialis",
+          "j_elbow"
+         ]
+        },
+        {
+         "id": "strength__biceps__biceps_short__concentration_curl",
+         "name": "Concentration curl",
+         "equipment": "Dumbbell",
+         "level": "Beginner",
+         "prescription": "3 × 10–12 / side",
+         "steps": [
+          "Sit, elbow braced on inner thigh",
+          "Curl toward the opposite shoulder",
+          "Lower fully"
+         ],
+         "cues": [
+          "Twist pinky up at the top",
+          "Slow negatives"
+         ],
+         "mistakes": [
+          "Using the shoulder",
+          "Leaning back"
+         ],
+         "primary": [
+          "biceps_short"
+         ],
+         "secondary": [
+          "brachialis",
+          "j_elbow"
+         ]
+        }
+       ]
+      },
+      {
+       "id": "strength__biceps__brachialis",
+       "name": "Brachialis",
+       "summary": "Lies under the biceps; pushes it up and adds arm width. Neutral and overhand grips.",
+       "activities": [
+        {
+         "id": "strength__biceps__brachialis__hammer_curl",
+         "name": "Hammer curl",
+         "equipment": "Dumbbells",
+         "level": "Beginner",
+         "prescription": "3 × 10–12",
+         "steps": [
+          "Hold dumbbells with palms facing each other",
+          "Curl up keeping the neutral grip",
+          "Lower slowly"
+         ],
+         "cues": [
+          "Elbows by your sides",
+          "No swinging"
+         ],
+         "mistakes": [
+          "Rotating the wrists",
+          "Using momentum"
+         ],
+         "primary": [
+          "brachialis"
+         ],
+         "secondary": [
+          "brachioradialis",
+          "biceps_long",
+          "j_elbow",
+          "j_wrist"
+         ]
+        },
+        {
+         "id": "strength__biceps__brachialis__cross_body_hammer_curl",
+         "name": "Cross-body hammer curl",
+         "equipment": "Dumbbells",
+         "level": "Beginner",
+         "prescription": "3 × 10–12 / side",
+         "steps": [
+          "Neutral grip",
+          "Curl the dumbbell across the body toward the opposite chest",
+          "Lower to the side"
+         ],
+         "cues": [
+          "Squeeze at the top",
+          "Control"
+         ],
+         "mistakes": [
+          "Twisting the torso",
+          "Swinging"
+         ],
+         "primary": [
+          "brachialis"
+         ],
+         "secondary": [
+          "brachioradialis",
+          "j_elbow"
+         ]
+        },
+        {
+         "id": "strength__biceps__brachialis__reverse_grip_ez_curl",
+         "name": "Reverse-grip EZ curl",
+         "equipment": "EZ bar",
+         "level": "Beginner",
+         "prescription": "3 × 10–15",
+         "steps": [
+          "Overhand (palms down) grip, shoulder width",
+          "Curl up without wrists bending back",
+          "Lower slowly"
+         ],
+         "cues": [
+          "Wrists straight",
+          "Elbows fixed"
+         ],
+         "mistakes": [
+          "Wrists collapsing",
+          "Too heavy"
+         ],
+         "primary": [
+          "brachialis",
+          "brachioradialis"
+         ],
+         "secondary": [
+          "forearm_extensors",
+          "j_elbow",
+          "j_wrist"
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "strength__triceps",
+     "name": "Triceps",
+     "summary": "Long, lateral and medial heads — about two-thirds of upper arm size.",
+     "routine": false,
+     "targets": [
+      {
+       "id": "strength__triceps__triceps_long",
+       "name": "Long head",
+       "summary": "Crosses the shoulder; biased when the arm is overhead.",
+       "activities": [
+        {
+         "id": "strength__triceps__triceps_long__overhead_cable_extension",
+         "name": "Overhead cable extension",
+         "equipment": "Cable with rope",
+         "level": "Beginner",
+         "prescription": "3 × 10–15",
+         "steps": [
+          "Face away from a low/mid cable, rope behind head",
+          "Extend arms forward and up",
+          "Return to a deep stretch"
+         ],
+         "cues": [
+          "Elbows point forward",
+          "Stagger your stance"
+         ],
+         "mistakes": [
+          "Elbows flaring wide",
+          "Arching the back"
+         ],
+         "primary": [
+          "triceps_long"
+         ],
+         "secondary": [
+          "triceps_lateral",
+          "triceps_medial",
+          "j_elbow",
+          "j_shoulder"
+         ]
+        },
+        {
+         "id": "strength__triceps__triceps_long__dumbbell_overhead_extension",
+         "name": "Dumbbell overhead extension",
+         "equipment": "Dumbbell",
+         "level": "Beginner",
+         "prescription": "3 × 10–12",
+         "steps": [
+          "Hold one dumbbell overhead with both hands",
+          "Lower behind the head",
+          "Extend back up"
+         ],
+         "cues": [
+          "Ribs down",
+          "Elbows narrow"
+         ],
+         "mistakes": [
+          "Over-arching the lower back",
+          "Partial range"
+         ],
+         "primary": [
+          "triceps_long"
+         ],
+         "secondary": [
+          "triceps_medial",
+          "j_elbow",
+          "j_shoulder"
+         ]
+        },
+        {
+         "id": "strength__triceps__triceps_long__ez_bar_skull_crusher_to_behind_head",
+         "name": "EZ-bar skull crusher (to behind head)",
+         "equipment": "EZ bar, bench",
+         "level": "Intermediate",
+         "prescription": "3 × 8–12",
+         "steps": [
+          "Lie on bench, bar over the shoulders",
+          "Lower bar behind the top of your head",
+          "Extend back to start"
+         ],
+         "cues": [
+          "Upper arms slightly angled back",
+          "Control the eccentric"
+         ],
+         "mistakes": [
+          "Flaring elbows",
+          "Bar to the forehead with heavy loads"
+         ],
+         "primary": [
+          "triceps_long"
+         ],
+         "secondary": [
+          "triceps_lateral",
+          "triceps_medial",
+          "j_elbow"
+         ]
+        }
+       ]
+      },
+      {
+       "id": "strength__triceps__triceps_lateral",
+       "name": "Lateral head",
+       "summary": "Outer horseshoe. Biased by pushdowns and heavy close-grip pressing.",
+       "activities": [
+        {
+         "id": "strength__triceps__triceps_lateral__rope_pushdown",
+         "name": "Rope pushdown",
+         "equipment": "Cable with rope",
+         "level": "Beginner",
+         "prescription": "3 × 12–15",
+         "steps": [
+          "Elbows pinned at sides",
+          "Push the rope down, splitting the ends at the bottom",
+          "Return to ~90°"
+         ],
+         "cues": [
+          "Squeeze at lockout",
+          "Slight forward lean"
+         ],
+         "mistakes": [
+          "Elbows moving forward",
+          "Using bodyweight"
+         ],
+         "primary": [
+          "triceps_lateral"
+         ],
+         "secondary": [
+          "triceps_medial",
+          "j_elbow"
+         ]
+        },
+        {
+         "id": "strength__triceps__triceps_lateral__close_grip_bench_press",
+         "name": "Close-grip bench press",
+         "equipment": "Barbell, bench",
+         "level": "Intermediate",
+         "prescription": "4 × 6–10",
+         "steps": [
+          "Grip shoulder width",
+          "Lower to lower chest, elbows tucked",
+          "Press to lockout"
+         ],
+         "cues": [
+          "Elbows ~30° from body",
+          "Wrists straight"
+         ],
+         "mistakes": [
+          "Grip too narrow (wrist pain)",
+          "Flared elbows"
+         ],
+         "primary": [
+          "triceps_lateral",
+          "triceps_medial"
+         ],
+         "secondary": [
+          "mid_chest",
+          "front_delt",
+          "j_elbow",
+          "j_shoulder",
+          "j_wrist"
+         ]
+        },
+        {
+         "id": "strength__triceps__triceps_lateral__bench_parallel_bar_dip_upright",
+         "name": "Bench / parallel-bar dip (upright)",
+         "equipment": "Dip bars",
+         "level": "Intermediate",
+         "prescription": "3 × 8–12",
+         "steps": [
+          "Torso upright on dip bars",
+          "Lower until elbows reach ~90°",
+          "Press to lockout"
+         ],
+         "cues": [
+          "Keep torso vertical",
+          "Shoulders down"
+         ],
+         "mistakes": [
+          "Going too deep",
+          "Shrugging"
+         ],
+         "primary": [
+          "triceps_lateral"
+         ],
+         "secondary": [
+          "triceps_long",
+          "lower_chest",
+          "front_delt",
+          "j_elbow",
+          "j_shoulder"
+         ]
+        }
+       ]
+      },
+      {
+       "id": "strength__triceps__triceps_medial",
+       "name": "Medial head",
+       "summary": "Deep head, active in every extension; biased with reverse grip and lockouts.",
+       "activities": [
+        {
+         "id": "strength__triceps__triceps_medial__reverse_grip_pushdown",
+         "name": "Reverse-grip pushdown",
+         "equipment": "Cable with straight bar",
+         "level": "Beginner",
+         "prescription": "3 × 12–15",
+         "steps": [
+          "Underhand grip on bar",
+          "Push down to full lockout",
+          "Return slowly to 90°"
+         ],
+         "cues": [
+          "Elbows pinned",
+          "Light-moderate load"
+         ],
+         "mistakes": [
+          "Wrists bending",
+          "Elbows drifting"
+         ],
+         "primary": [
+          "triceps_medial"
+         ],
+         "secondary": [
+          "triceps_lateral",
+          "forearm_flexors",
+          "j_elbow"
+         ]
+        },
+        {
+         "id": "strength__triceps__triceps_medial__diamond_push_up",
+         "name": "Diamond push-up",
+         "equipment": "Bodyweight",
+         "level": "Intermediate",
+         "prescription": "3 × AMRAP",
+         "steps": [
+          "Hands together under the chest forming a diamond",
+          "Lower chest toward hands",
+          "Press to full lockout"
+         ],
+         "cues": [
+          "Elbows track back",
+          "Body straight"
+         ],
+         "mistakes": [
+          "Hips sagging",
+          "Flaring elbows"
+         ],
+         "primary": [
+          "triceps_medial",
+          "triceps_lateral"
+         ],
+         "secondary": [
+          "mid_chest",
+          "front_delt",
+          "j_elbow",
+          "j_wrist"
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "strength__forearms",
+     "name": "Forearms",
+     "summary": "Flexors, extensors, brachioradialis and grip strength.",
+     "routine": false,
+     "targets": [
+      {
+       "id": "strength__forearms__forearm_flexors",
+       "name": "Flexors (inner forearm)",
+       "summary": "Bend the wrist and close the hand.",
+       "activities": [
+        {
+         "id": "strength__forearms__forearm_flexors__seated_wrist_curl",
+         "name": "Seated wrist curl",
+         "equipment": "Barbell or dumbbells",
+         "level": "Beginner",
+         "prescription": "3 × 15–20",
+         "steps": [
+          "Forearms on thighs, palms up, wrists off knees",
+          "Let bar roll to fingertips, then curl wrists up",
+          "Squeeze and lower"
+         ],
+         "cues": [
+          "Full range",
+          "Slow tempo"
+         ],
+         "mistakes": [
+          "Lifting the forearms",
+          "Too heavy"
+         ],
+         "primary": [
+          "forearm_flexors"
+         ],
+         "secondary": [
+          "grip",
+          "j_wrist"
+         ]
+        },
+        {
+         "id": "strength__forearms__forearm_flexors__behind_the_back_wrist_curl",
+         "name": "Behind-the-back wrist curl",
+         "equipment": "Barbell",
+         "level": "Beginner",
+         "prescription": "3 × 15–20",
+         "steps": [
+          "Hold bar behind you, palms facing back",
+          "Curl wrists up",
+          "Lower slowly"
+         ],
+         "cues": [
+          "Arms stay straight",
+          "Squeeze at top"
+         ],
+         "mistakes": [
+          "Bending elbows",
+          "Jerking"
+         ],
+         "primary": [
+          "forearm_flexors"
+         ],
+         "secondary": [
+          "grip",
+          "j_wrist"
+         ]
+        }
+       ]
+      },
+      {
+       "id": "strength__forearms__forearm_extensors",
+       "name": "Extensors (outer forearm)",
+       "summary": "Extend the wrist; balance the flexors and protect the elbow.",
+       "activities": [
+        {
+         "id": "strength__forearms__forearm_extensors__reverse_wrist_curl",
+         "name": "Reverse wrist curl",
+         "equipment": "Barbell or dumbbells",
+         "level": "Beginner",
+         "prescription": "3 × 15–20",
+         "steps": [
+          "Forearms on thighs, palms down",
+          "Raise the back of the hands up",
+          "Lower slowly"
+         ],
+         "cues": [
+          "Light weight",
+          "Full range"
+         ],
+         "mistakes": [
+          "Bouncing",
+          "Using the arms"
+         ],
+         "primary": [
+          "forearm_extensors"
+         ],
+         "secondary": [
+          "j_wrist"
+         ]
+        },
+        {
+         "id": "strength__forearms__forearm_extensors__wrist_roller",
+         "name": "Wrist roller",
+         "equipment": "Wrist roller",
+         "level": "Beginner",
+         "prescription": "3 × up and down",
+         "steps": [
+          "Hold roller at shoulder height",
+          "Roll the weight up with alternating wrist turns",
+          "Unroll under control"
+         ],
+         "cues": [
+          "Arms straight",
+          "Use both directions"
+         ],
+         "mistakes": [
+          "Shrugging",
+          "Dropping the weight"
+         ],
+         "primary": [
+          "forearm_extensors",
+          "forearm_flexors"
+         ],
+         "secondary": [
+          "grip",
+          "front_delt",
+          "j_wrist"
+         ]
+        }
+       ]
+      },
+      {
+       "id": "strength__forearms__brachioradialis",
+       "name": "Brachioradialis",
+       "summary": "Top of the forearm; flexes the elbow in neutral/overhand grips.",
+       "activities": [
+        {
+         "id": "strength__forearms__brachioradialis__reverse_curl",
+         "name": "Reverse curl",
+         "equipment": "EZ bar or barbell",
+         "level": "Beginner",
+         "prescription": "3 × 10–15",
+         "steps": [
+          "Overhand grip",
+          "Curl bar up with wrists straight",
+          "Lower slowly"
+         ],
+         "cues": [
+          "Elbows at sides",
+          "Moderate load"
+         ],
+         "mistakes": [
+          "Wrist collapse",
+          "Swinging"
+         ],
+         "primary": [
+          "brachioradialis"
+         ],
+         "secondary": [
+          "brachialis",
+          "forearm_extensors",
+          "j_elbow"
+         ]
+        },
+        {
+         "id": "strength__forearms__brachioradialis__zottman_curl",
+         "name": "Zottman curl",
+         "equipment": "Dumbbells",
+         "level": "Intermediate",
+         "prescription": "3 × 8–10",
+         "steps": [
+          "Curl up with palms up",
+          "Rotate to palms down at the top",
+          "Lower slowly overhand"
+         ],
+         "cues": [
+          "Slow 3 s lowering",
+          "Elbows fixed"
+         ],
+         "mistakes": [
+          "Rushing the negative",
+          "Too heavy"
+         ],
+         "primary": [
+          "brachioradialis"
+         ],
+         "secondary": [
+          "biceps_short",
+          "brachialis",
+          "forearm_extensors",
+          "j_elbow",
+          "j_wrist"
+         ]
+        }
+       ]
+      },
+      {
+       "id": "strength__forearms__grip",
+       "name": "Grip",
+       "summary": "Crushing, support and pinch strength — carries over to every pull.",
+       "activities": [
+        {
+         "id": "strength__forearms__grip__farmer_s_carry",
+         "name": "Farmer's carry",
+         "equipment": "Heavy dumbbells or kettlebells",
+         "level": "Beginner",
+         "prescription": "4 × 30–40 m",
+         "steps": [
+          "Pick up heavy weights at your sides",
+          "Walk with short quick steps",
+          "Set down with control"
+         ],
+         "cues": [
+          "Tall posture",
+          "Crush the handles"
+         ],
+         "mistakes": [
+          "Leaning",
+          "Shrugging up"
+         ],
+         "primary": [
+          "grip",
+          "forearm_flexors"
+         ],
+         "secondary": [
+          "upper_traps",
+          "obliques",
+          "tva",
+          "j_wrist",
+          "j_shoulder"
+         ]
+        },
+        {
+         "id": "strength__forearms__grip__dead_hang",
+         "name": "Dead hang",
+         "equipment": "Pull-up bar",
+         "level": "Beginner",
+         "prescription": "3 × max hold",
+         "steps": [
+          "Grab bar with full grip",
+          "Hang with arms straight, shoulders slightly engaged",
+          "Hold as long as possible"
+         ],
+         "cues": [
+          "Breathe slowly",
+          "Full grip around bar"
+         ],
+         "mistakes": [
+          "Swinging",
+          "Going until you drop"
+         ],
+         "primary": [
+          "grip"
+         ],
+         "secondary": [
+          "forearm_flexors",
+          "lats",
+          "j_shoulder"
+         ]
+        },
+        {
+         "id": "strength__forearms__grip__plate_pinch",
+         "name": "Plate pinch",
+         "equipment": "Weight plates",
+         "level": "Intermediate",
+         "prescription": "3 × 20–30 s",
+         "steps": [
+          "Pinch two smooth plates together, smooth sides out",
+          "Lift and hold at your side",
+          "Set down"
+         ],
+         "cues": [
+          "Fingers flat",
+          "Thumb drives in"
+         ],
+         "mistakes": [
+          "Using a hooked grip",
+          "Holding too long and dropping"
+         ],
+         "primary": [
+          "grip"
+         ],
+         "secondary": [
+          "forearm_flexors",
+          "j_wrist"
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "strength__traps",
+     "name": "Traps",
+     "summary": "Upper, middle and lower trapezius.",
+     "routine": false,
+     "targets": [
+      {
+       "id": "strength__traps__upper_traps",
+       "name": "Upper traps",
+       "summary": "Elevate the shoulder blades (shrug).",
+       "activities": [
+        {
+         "id": "strength__traps__upper_traps__barbell_shrug",
+         "name": "Barbell shrug",
+         "equipment": "Barbell",
+         "level": "Beginner",
+         "prescription": "3 × 10–15",
+         "steps": [
+          "Hold bar at thighs, shoulder-width grip",
+          "Shrug shoulders straight up toward ears",
+          "Pause, lower slowly"
+         ],
+         "cues": [
+          "Straight up, no rolling",
+          "Pause 1 s"
+         ],
+         "mistakes": [
+          "Rolling shoulders",
+          "Bending elbows"
+         ],
+         "primary": [
+          "upper_traps"
+         ],
+         "secondary": [
+          "grip",
+          "forearm_flexors",
+          "j_scapula"
+         ]
+        },
+        {
+         "id": "strength__traps__upper_traps__dumbbell_shrug",
+         "name": "Dumbbell shrug",
+         "equipment": "Dumbbells",
+         "level": "Beginner",
+         "prescription": "3 × 12–15",
+         "steps": [
+          "Dumbbells at sides",
+          "Shrug up and slightly back",
+          "Lower to a full stretch"
+         ],
+         "cues": [
+          "Neck neutral",
+          "Full range"
+         ],
+         "mistakes": [
+          "Chin poking forward",
+          "Too heavy"
+         ],
+         "primary": [
+          "upper_traps"
+         ],
+         "secondary": [
+          "grip",
+          "j_scapula"
+         ]
+        }
+       ]
+      },
+      {
+       "id": "strength__traps__mid_traps",
+       "name": "Middle traps",
+       "summary": "Pull the shoulder blades together.",
+       "activities": [
+        {
+         "id": "strength__traps__mid_traps__prone_t_raise",
+         "name": "Prone T-raise",
+         "equipment": "Light dumbbells, incline bench",
+         "level": "Beginner",
+         "prescription": "3 × 12–15",
+         "steps": [
+          "Chest-down on incline bench, arms hanging",
+          "Raise arms out to the sides into a 'T', thumbs up",
+          "Squeeze blades, lower slowly"
+         ],
+         "cues": [
+          "Very light weight",
+          "Pause at top"
+         ],
+         "mistakes": [
+          "Shrugging",
+          "Swinging"
+         ],
+         "primary": [
+          "mid_traps"
+         ],
+         "secondary": [
+          "rhomboids",
+          "rear_delt",
+          "j_scapula"
+         ]
+        },
+        {
+         "id": "strength__traps__mid_traps__wide_grip_seated_row_elbows_out",
+         "name": "Wide-grip seated row (elbows out)",
+         "equipment": "Cable machine",
+         "level": "Beginner",
+         "prescription": "3 × 10–12",
+         "steps": [
+          "Wide overhand grip",
+          "Row to upper chest with elbows high",
+          "Squeeze blades together"
+         ],
+         "cues": [
+          "Lead with shoulder blades",
+          "Tall torso"
+         ],
+         "mistakes": [
+          "Leaning back",
+          "Shrugging"
+         ],
+         "primary": [
+          "mid_traps",
+          "rhomboids"
+         ],
+         "secondary": [
+          "rear_delt",
+          "j_scapula",
+          "j_shoulder"
+         ]
+        }
+       ]
+      },
+      {
+       "id": "strength__traps__lower_traps",
+       "name": "Lower traps",
+       "summary": "Pull the shoulder blades down and rotate them up — key for healthy overhead movement.",
+       "activities": [
+        {
+         "id": "strength__traps__lower_traps__prone_y_raise",
+         "name": "Prone Y-raise",
+         "equipment": "Light dumbbells, incline bench",
+         "level": "Beginner",
+         "prescription": "3 × 10–12",
+         "steps": [
+          "Chest-down on incline bench",
+          "Raise arms overhead into a 'Y', thumbs up",
+          "Lower slowly"
+         ],
+         "cues": [
+          "Blades down and back",
+          "Very light"
+         ],
+         "mistakes": [
+          "Shrugging toward ears",
+          "Arching low back"
+         ],
+         "primary": [
+          "lower_traps"
+         ],
+         "secondary": [
+          "mid_traps",
+          "side_delt",
+          "j_scapula",
+          "j_shoulder"
+         ]
+        },
+        {
+         "id": "strength__traps__lower_traps__scapular_pull_up",
+         "name": "Scapular pull-up",
+         "equipment": "Pull-up bar",
+         "level": "Beginner",
+         "prescription": "3 × 10–12",
+         "steps": [
+          "Hang from bar with straight arms",
+          "Pull shoulders down without bending elbows",
+          "Relax back to the hang"
+         ],
+         "cues": [
+          "Small range",
+          "Slow"
+         ],
+         "mistakes": [
+          "Bending arms",
+          "Swinging"
+         ],
+         "primary": [
+          "lower_traps"
+         ],
+         "secondary": [
+          "lats",
+          "j_scapula"
+         ]
+        },
+        {
+         "id": "strength__traps__lower_traps__cable_y_raise",
+         "name": "Cable Y-raise",
+         "equipment": "Cable machine",
+         "level": "Intermediate",
+         "prescription": "3 × 12 / side",
+         "steps": [
+          "Low cable, cross-body handle",
+          "Raise arm up and out into a 'Y'",
+          "Lower under control"
+         ],
+         "cues": [
+          "Thumb up",
+          "Keep shoulder down"
+         ],
+         "mistakes": [
+          "Shrugging",
+          "Too heavy"
+         ],
+         "primary": [
+          "lower_traps"
+         ],
+         "secondary": [
+          "side_delt",
+          "j_scapula",
+          "j_shoulder"
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "strength__core",
+     "name": "Core",
+     "summary": "Abs, obliques and deep stabilisers.",
+     "routine": false,
+     "targets": [
+      {
+       "id": "strength__core__rectus_abdominis",
+       "name": "Rectus abdominis",
+       "summary": "The 'six-pack' — flexes the spine.",
+       "activities": [
+        {
+         "id": "strength__core__rectus_abdominis__cable_crunch",
+         "name": "Cable crunch",
+         "equipment": "Cable with rope",
+         "level": "Beginner",
+         "prescription": "3 × 12–15",
+         "steps": [
+          "Kneel facing a high cable, rope by your head",
+          "Crunch ribs toward pelvis",
+          "Return slowly"
+         ],
+         "cues": [
+          "Hips stay still",
+          "Round the spine"
+         ],
+         "mistakes": [
+          "Pulling with the arms",
+          "Sitting back on heels"
+         ],
+         "primary": [
+          "rectus_abdominis"
+         ],
+         "secondary": [
+          "obliques",
+          "j_lumbar"
+         ]
+        },
+        {
+         "id": "strength__core__rectus_abdominis__hanging_knee_leg_raise",
+         "name": "Hanging knee/leg raise",
+         "equipment": "Pull-up bar",
+         "level": "Intermediate",
+         "prescription": "3 × 10–15",
+         "steps": [
+          "Hang from bar",
+          "Raise knees (or straight legs) while curling pelvis up",
+          "Lower without swinging"
+         ],
+         "cues": [
+          "Tilt pelvis up at the top",
+          "Slow"
+         ],
+         "mistakes": [
+          "Swinging",
+          "Only moving the legs (hip flexors)"
+         ],
+         "primary": [
+          "rectus_abdominis"
+         ],
+         "secondary": [
+          "hip_flexors",
+          "obliques",
+          "grip",
+          "j_hip"
+         ]
+        },
+        {
+         "id": "strength__core__rectus_abdominis__ab_wheel_rollout",
+         "name": "Ab wheel rollout",
+         "equipment": "Ab wheel",
+         "level": "Intermediate",
+         "prescription": "3 × 8–12",
+         "steps": [
+          "Kneel with wheel under shoulders",
+          "Roll forward as far as you can hold a flat back",
+          "Pull back with abs"
+         ],
+         "cues": [
+          "Ribs down, glutes squeezed",
+          "Start with short range"
+         ],
+         "mistakes": [
+          "Lower back sagging",
+          "Hips piking first"
+         ],
+         "primary": [
+          "rectus_abdominis",
+          "tva"
+         ],
+         "secondary": [
+          "lats",
+          "obliques",
+          "j_shoulder"
+         ]
+        }
+       ]
+      },
+      {
+       "id": "strength__core__obliques",
+       "name": "Obliques",
+       "summary": "Rotate and side-bend the trunk; resist rotation.",
+       "activities": [
+        {
+         "id": "strength__core__obliques__side_plank",
+         "name": "Side plank",
+         "equipment": "Bodyweight",
+         "level": "Beginner",
+         "prescription": "3 × 30–45 s / side",
+         "steps": [
+          "Elbow under shoulder, feet stacked",
+          "Lift hips into a straight line",
+          "Hold"
+         ],
+         "cues": [
+          "Push the floor away",
+          "Hips forward"
+         ],
+         "mistakes": [
+          "Hips sagging",
+          "Rolling forward"
+         ],
+         "primary": [
+          "obliques"
+         ],
+         "secondary": [
+          "glute_med",
+          "tva",
+          "j_shoulder"
+         ]
+        },
+        {
+         "id": "strength__core__obliques__cable_woodchop",
+         "name": "Cable woodchop",
+         "equipment": "Cable machine",
+         "level": "Beginner",
+         "prescription": "3 × 12 / side",
+         "steps": [
+          "Cable high to one side",
+          "Pull diagonally across the body to the opposite hip",
+          "Return slowly"
+         ],
+         "cues": [
+          "Rotate through the trunk and hips",
+          "Arms mostly straight"
+         ],
+         "mistakes": [
+          "Only using the arms",
+          "Too heavy"
+         ],
+         "primary": [
+          "obliques"
+         ],
+         "secondary": [
+          "rectus_abdominis",
+          "tva",
+          "j_thoracic",
+          "j_hip"
+         ]
+        },
+        {
+         "id": "strength__core__obliques__pallof_press",
+         "name": "Pallof press",
+         "equipment": "Cable or band",
+         "level": "Beginner",
+         "prescription": "3 × 10–12 / side",
+         "steps": [
+          "Stand side-on to a chest-height cable",
+          "Press handle straight out and hold 2 s",
+          "Return to chest"
+         ],
+         "cues": [
+          "Resist the twist",
+          "Brace and breathe"
+         ],
+         "mistakes": [
+          "Rotating toward the cable",
+          "Standing too close"
+         ],
+         "primary": [
+          "obliques",
+          "tva"
+         ],
+         "secondary": [
+          "rectus_abdominis",
+          "glute_med"
+         ]
+        }
+       ]
+      },
+      {
+       "id": "strength__core__tva",
+       "name": "Deep core (transverse abdominis)",
+       "summary": "Your natural 'weight belt' — stabilises the spine.",
+       "activities": [
+        {
+         "id": "strength__core__tva__dead_bug",
+         "name": "Dead bug",
+         "equipment": "Bodyweight",
+         "level": "Beginner",
+         "prescription": "3 × 8 / side",
+         "steps": [
+          "Lie on back, arms up, knees over hips",
+          "Lower opposite arm and leg while lower back stays flat",
+          "Return and switch"
+         ],
+         "cues": [
+          "Exhale as you extend",
+          "Slow and controlled"
+         ],
+         "mistakes": [
+          "Lower back arching",
+          "Rushing"
+         ],
+         "primary": [
+          "tva"
+         ],
+         "secondary": [
+          "rectus_abdominis",
+          "hip_flexors",
+          "j_lumbar"
+         ]
+        },
+        {
+         "id": "strength__core__tva__front_plank",
+         "name": "Front plank",
+         "equipment": "Bodyweight",
+         "level": "Beginner",
+         "prescription": "3 × 30–60 s",
+         "steps": [
+          "Forearms under shoulders",
+          "Body in a straight line",
+          "Hold while breathing"
+         ],
+         "cues": [
+          "Squeeze glutes, ribs down",
+          "Push the floor away"
+         ],
+         "mistakes": [
+          "Hips sagging or piking",
+          "Holding breath"
+         ],
+         "primary": [
+          "tva",
+          "rectus_abdominis"
+         ],
+         "secondary": [
+          "obliques",
+          "front_delt",
+          "glute_max"
+         ]
+        },
+        {
+         "id": "strength__core__tva__stomach_vacuum",
+         "name": "Stomach vacuum",
+         "equipment": "Bodyweight",
+         "level": "Beginner",
+         "prescription": "3–5 × 15–20 s",
+         "steps": [
+          "Exhale fully",
+          "Draw belly button toward spine",
+          "Hold while breathing shallowly"
+         ],
+         "cues": [
+          "Ribs relaxed",
+          "Start on all fours if hard"
+         ],
+         "mistakes": [
+          "Holding breath",
+          "Arching back"
+         ],
+         "primary": [
+          "tva"
+         ],
+         "secondary": []
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "strength__glutes",
+     "name": "Glutes",
+     "summary": "Gluteus maximus for power; medius & minimus for hip stability.",
+     "routine": false,
+     "targets": [
+      {
+       "id": "strength__glutes__glute_max",
+       "name": "Gluteus maximus",
+       "summary": "Extends the hip — biggest muscle in the body.",
+       "activities": [
+        {
+         "id": "strength__glutes__glute_max__barbell_hip_thrust",
+         "name": "Barbell hip thrust",
+         "equipment": "Barbell, bench, pad",
+         "level": "Beginner",
+         "prescription": "4 × 8–12",
+         "steps": [
+          "Upper back on bench, bar over hips",
+          "Drive hips up until torso is parallel to floor",
+          "Lower under control"
+         ],
+         "cues": [
+          "Chin tucked, ribs down",
+          "Shins vertical at the top"
+         ],
+         "mistakes": [
+          "Arching the lower back",
+          "Pushing through toes"
+         ],
+         "primary": [
+          "glute_max"
+         ],
+         "secondary": [
+          "hams_bf",
+          "glute_med",
+          "j_hip"
+         ]
+        },
+        {
+         "id": "strength__glutes__glute_max__romanian_deadlift",
+         "name": "Romanian deadlift",
+         "equipment": "Barbell or dumbbells",
+         "level": "Intermediate",
+         "prescription": "3–4 × 8–10",
+         "steps": [
+          "Stand tall, soft knees",
+          "Push hips back, bar sliding down thighs",
+          "Stand up by driving hips forward"
+         ],
+         "cues": [
+          "Flat back",
+          "Feel the hamstring stretch"
+         ],
+         "mistakes": [
+          "Rounding back",
+          "Squatting it down"
+         ],
+         "primary": [
+          "glute_max",
+          "hams_bf",
+          "hams_medial"
+         ],
+         "secondary": [
+          "erectors",
+          "grip",
+          "j_hip"
+         ]
+        },
+        {
+         "id": "strength__glutes__glute_max__bulgarian_split_squat_glute_bias",
+         "name": "Bulgarian split squat (glute bias)",
+         "equipment": "Dumbbells, bench",
+         "level": "Intermediate",
+         "prescription": "3 × 8–10 / side",
+         "steps": [
+          "Rear foot on bench, front foot far forward",
+          "Lean torso slightly forward, lower back knee",
+          "Drive up through the front heel"
+         ],
+         "cues": [
+          "Long stride",
+          "Controlled depth"
+         ],
+         "mistakes": [
+          "Front knee caving",
+          "Bouncing"
+         ],
+         "primary": [
+          "glute_max"
+         ],
+         "secondary": [
+          "vastus_lateralis",
+          "vastus_medialis",
+          "adductors",
+          "glute_med",
+          "j_hip",
+          "j_knee"
+         ]
+        },
+        {
+         "id": "strength__glutes__glute_max__glute_bridge",
+         "name": "Glute bridge",
+         "equipment": "Bodyweight or band",
+         "level": "Beginner",
+         "prescription": "3 × 15–20",
+         "steps": [
+          "Lie on back, knees bent",
+          "Drive hips up, squeezing glutes",
+          "Pause and lower"
+         ],
+         "cues": [
+          "Push through heels",
+          "Ribs down"
+         ],
+         "mistakes": [
+          "Arching the back",
+          "Using hamstrings only"
+         ],
+         "primary": [
+          "glute_max"
+         ],
+         "secondary": [
+          "hams_bf",
+          "j_hip"
+         ]
+        }
+       ]
+      },
+      {
+       "id": "strength__glutes__glute_med",
+       "name": "Gluteus medius & minimus",
+       "summary": "Side glutes — stabilise the pelvis when walking, running and squatting.",
+       "activities": [
+        {
+         "id": "strength__glutes__glute_med__side_lying_hip_abduction",
+         "name": "Side-lying hip abduction",
+         "equipment": "Bodyweight or ankle weight",
+         "level": "Beginner",
+         "prescription": "3 × 15–20 / side",
+         "steps": [
+          "Lie on side, bottom knee bent",
+          "Raise top leg up and slightly back",
+          "Lower slowly"
+         ],
+         "cues": [
+          "Toes slightly down",
+          "Hips stacked"
+         ],
+         "mistakes": [
+          "Rolling back",
+          "Swinging"
+         ],
+         "primary": [
+          "glute_med"
+         ],
+         "secondary": [
+          "j_hip"
+         ]
+        },
+        {
+         "id": "strength__glutes__glute_med__banded_lateral_walk",
+         "name": "Banded lateral walk",
+         "equipment": "Mini band",
+         "level": "Beginner",
+         "prescription": "3 × 12–15 steps each way",
+         "steps": [
+          "Band above knees or ankles, half squat",
+          "Step sideways keeping tension",
+          "Repeat back"
+         ],
+         "cues": [
+          "Knees pushed out",
+          "Stay low"
+         ],
+         "mistakes": [
+          "Feet coming together",
+          "Standing up"
+         ],
+         "primary": [
+          "glute_med"
+         ],
+         "secondary": [
+          "glute_max",
+          "vastus_lateralis",
+          "j_hip",
+          "j_knee"
+         ]
+        },
+        {
+         "id": "strength__glutes__glute_med__cable_hip_abduction",
+         "name": "Cable hip abduction",
+         "equipment": "Cable with ankle strap",
+         "level": "Intermediate",
+         "prescription": "3 × 12–15 / side",
+         "steps": [
+          "Strap on outside ankle, stand side-on",
+          "Sweep leg out to the side",
+          "Return slowly"
+         ],
+         "cues": [
+          "Stay upright",
+          "Slight hip hinge"
+         ],
+         "mistakes": [
+          "Leaning heavily",
+          "Momentum"
+         ],
+         "primary": [
+          "glute_med"
+         ],
+         "secondary": [
+          "j_hip"
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "strength__quads",
+     "name": "Quads",
+     "summary": "Rectus femoris plus the vastus muscles.",
+     "routine": false,
+     "targets": [
+      {
+       "id": "strength__quads__rectus_femoris",
+       "name": "Rectus femoris",
+       "summary": "Crosses the hip and knee; best trained with knee extension at a long hip angle.",
+       "activities": [
+        {
+         "id": "strength__quads__rectus_femoris__leg_extension",
+         "name": "Leg extension",
+         "equipment": "Machine",
+         "level": "Beginner",
+         "prescription": "3 × 12–15",
+         "steps": [
+          "Knee aligned with machine pivot",
+          "Extend to straight legs",
+          "Lower slowly"
+         ],
+         "cues": [
+          "Lean back slightly for a stretch",
+          "Pause at top"
+         ],
+         "mistakes": [
+          "Kicking up",
+          "Lifting hips"
+         ],
+         "primary": [
+          "rectus_femoris",
+          "vastus_lateralis",
+          "vastus_medialis"
+         ],
+         "secondary": [
+          "j_knee"
+         ]
+        },
+        {
+         "id": "strength__quads__rectus_femoris__reverse_nordic",
+         "name": "Reverse Nordic",
+         "equipment": "Bodyweight, pad",
+         "level": "Intermediate",
+         "prescription": "3 × 6–10",
+         "steps": [
+          "Kneel upright, hips extended",
+          "Lean back as one straight line",
+          "Return by contracting quads"
+         ],
+         "cues": [
+          "Glutes squeezed",
+          "Small range first"
+         ],
+         "mistakes": [
+          "Bending at the hips",
+          "Going too deep early"
+         ],
+         "primary": [
+          "rectus_femoris"
+         ],
+         "secondary": [
+          "vastus_lateralis",
+          "vastus_medialis",
+          "hip_flexors",
+          "j_knee"
+         ]
+        },
+        {
+         "id": "strength__quads__rectus_femoris__sissy_squat",
+         "name": "Sissy squat",
+         "equipment": "Bodyweight, support",
+         "level": "Advanced",
+         "prescription": "3 × 8–12",
+         "steps": [
+          "Hold a support, rise onto toes",
+          "Lean back as knees travel forward",
+          "Return to standing"
+         ],
+         "cues": [
+          "Hips stay extended",
+          "Controlled"
+         ],
+         "mistakes": [
+          "Hinging at hips",
+          "Rushing"
+         ],
+         "primary": [
+          "rectus_femoris"
+         ],
+         "secondary": [
+          "vastus_medialis",
+          "vastus_lateralis",
+          "j_knee",
+          "j_ankle"
+         ]
+        }
+       ]
+      },
+      {
+       "id": "strength__quads__vastus_lateralis",
+       "name": "Vastus lateralis (outer quad)",
+       "summary": "Largest quad head — gives the 'sweep'. Trained by all squats and presses.",
+       "activities": [
+        {
+         "id": "strength__quads__vastus_lateralis__back_squat",
+         "name": "Back squat",
+         "equipment": "Barbell, rack",
+         "level": "Intermediate",
+         "prescription": "4 × 5–8",
+         "steps": [
+          "Bar on upper back, feet shoulder width",
+          "Sit down between your hips, knees tracking over toes",
+          "Drive up through mid-foot"
+         ],
+         "cues": [
+          "Brace hard",
+          "Depth you can control"
+         ],
+         "mistakes": [
+          "Knees caving",
+          "Heels lifting"
+         ],
+         "primary": [
+          "vastus_lateralis",
+          "vastus_medialis",
+          "rectus_femoris"
+         ],
+         "secondary": [
+          "glute_max",
+          "adductors",
+          "erectors",
+          "j_knee",
+          "j_hip",
+          "j_ankle"
+         ]
+        },
+        {
+         "id": "strength__quads__vastus_lateralis__leg_press",
+         "name": "Leg press",
+         "equipment": "Machine",
+         "level": "Beginner",
+         "prescription": "3 × 10–15",
+         "steps": [
+          "Feet shoulder width mid-platform",
+          "Lower until knees ~90° or deeper",
+          "Press without locking knees hard"
+         ],
+         "cues": [
+          "Lower back stays on pad",
+          "Controlled depth"
+         ],
+         "mistakes": [
+          "Butt lifting off",
+          "Bouncing"
+         ],
+         "primary": [
+          "vastus_lateralis",
+          "vastus_medialis"
+         ],
+         "secondary": [
+          "glute_max",
+          "adductors",
+          "j_knee",
+          "j_hip"
+         ]
+        },
+        {
+         "id": "strength__quads__vastus_lateralis__hack_squat",
+         "name": "Hack squat",
+         "equipment": "Machine",
+         "level": "Intermediate",
+         "prescription": "3 × 8–12",
+         "steps": [
+          "Shoulders under pads, feet mid-platform",
+          "Squat down deep",
+          "Drive up"
+         ],
+         "cues": [
+          "Knees forward is fine",
+          "Full depth"
+         ],
+         "mistakes": [
+          "Partial reps",
+          "Heels lifting"
+         ],
+         "primary": [
+          "vastus_lateralis",
+          "vastus_medialis",
+          "rectus_femoris"
+         ],
+         "secondary": [
+          "glute_max",
+          "j_knee"
+         ]
+        }
+       ]
+      },
+      {
+       "id": "strength__quads__vastus_medialis",
+       "name": "Vastus medialis (teardrop)",
+       "summary": "Inner quad near the knee. Emphasised with deep knee flexion and lockout.",
+       "activities": [
+        {
+         "id": "strength__quads__vastus_medialis__heel_elevated_goblet_squat",
+         "name": "Heel-elevated goblet squat",
+         "equipment": "Dumbbell, wedge or plates",
+         "level": "Beginner",
+         "prescription": "3 × 10–12",
+         "steps": [
+          "Heels on a small wedge, dumbbell at chest",
+          "Squat deep with upright torso",
+          "Stand up"
+         ],
+         "cues": [
+          "Knees forward over toes",
+          "Full depth"
+         ],
+         "mistakes": [
+          "Torso folding",
+          "Knees caving"
+         ],
+         "primary": [
+          "vastus_medialis",
+          "vastus_lateralis"
+         ],
+         "secondary": [
+          "rectus_femoris",
+          "glute_max",
+          "j_knee",
+          "j_ankle"
+         ]
+        },
+        {
+         "id": "strength__quads__vastus_medialis__spanish_squat",
+         "name": "Spanish squat",
+         "equipment": "Heavy band",
+         "level": "Beginner",
+         "prescription": "3 × 12–15 or 30 s holds",
+         "steps": [
+          "Band around back of knees anchored in front",
+          "Sit back to 90° with vertical shins",
+          "Stand up"
+         ],
+         "cues": [
+          "Lean into band",
+          "Knee-friendly"
+         ],
+         "mistakes": [
+          "Band slipping",
+          "Shallow"
+         ],
+         "primary": [
+          "vastus_medialis",
+          "vastus_lateralis"
+         ],
+         "secondary": [
+          "rectus_femoris",
+          "j_knee"
+         ]
+        },
+        {
+         "id": "strength__quads__vastus_medialis__terminal_knee_extension",
+         "name": "Terminal knee extension",
+         "equipment": "Band",
+         "level": "Beginner",
+         "prescription": "3 × 15–20 / side",
+         "steps": [
+          "Band behind knee, anchored in front",
+          "Start with knee slightly bent",
+          "Straighten fully against band"
+         ],
+         "cues": [
+          "Squeeze at lockout",
+          "Slow"
+         ],
+         "mistakes": [
+          "Hyperextending",
+          "Using hip"
+         ],
+         "primary": [
+          "vastus_medialis"
+         ],
+         "secondary": [
+          "j_knee"
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "strength__hamstrings",
+     "name": "Hamstrings",
+     "summary": "Biceps femoris (outer) and semitendinosus/semimembranosus (inner).",
+     "routine": false,
+     "targets": [
+      {
+       "id": "strength__hamstrings__hams_bf",
+       "name": "Biceps femoris (outer)",
+       "summary": "Long head crosses the hip — trained by hinges and curls.",
+       "activities": [
+        {
+         "id": "strength__hamstrings__hams_bf__seated_leg_curl",
+         "name": "Seated leg curl",
+         "equipment": "Machine",
+         "level": "Beginner",
+         "prescription": "3 × 10–12",
+         "steps": [
+          "Sit with pad above ankles, lean slightly forward",
+          "Curl heels down and back",
+          "Return slowly to a stretch"
+         ],
+         "cues": [
+          "Toes slightly out for a small outer bias",
+          "Pause"
+         ],
+         "mistakes": [
+          "Lifting hips",
+          "Rushing"
+         ],
+         "primary": [
+          "hams_bf",
+          "hams_medial"
+         ],
+         "secondary": [
+          "gastrocnemius",
+          "j_knee"
+         ]
+        },
+        {
+         "id": "strength__hamstrings__hams_bf__single_leg_romanian_deadlift",
+         "name": "Single-leg Romanian deadlift",
+         "equipment": "Dumbbell",
+         "level": "Intermediate",
+         "prescription": "3 × 8–10 / side",
+         "steps": [
+          "Stand on one leg holding a dumbbell",
+          "Hinge forward, back leg rises in line",
+          "Return to standing"
+         ],
+         "cues": [
+          "Square hips",
+          "Slow"
+         ],
+         "mistakes": [
+          "Hip opening up",
+          "Rounding"
+         ],
+         "primary": [
+          "hams_bf",
+          "glute_max"
+         ],
+         "secondary": [
+          "glute_med",
+          "erectors",
+          "j_hip",
+          "j_ankle"
+         ]
+        }
+       ]
+      },
+      {
+       "id": "strength__hamstrings__hams_medial",
+       "name": "Semitendinosus & semimembranosus (inner)",
+       "summary": "Inner hamstrings — strong knee flexors, important for knee stability.",
+       "activities": [
+        {
+         "id": "strength__hamstrings__hams_medial__lying_leg_curl",
+         "name": "Lying leg curl",
+         "equipment": "Machine",
+         "level": "Beginner",
+         "prescription": "3 × 10–12",
+         "steps": [
+          "Lie prone, pad above heels",
+          "Curl heels to glutes",
+          "Lower slowly"
+         ],
+         "cues": [
+          "Toes slightly in for small inner bias",
+          "Hips on pad"
+         ],
+         "mistakes": [
+          "Hips lifting",
+          "Swinging"
+         ],
+         "primary": [
+          "hams_medial",
+          "hams_bf"
+         ],
+         "secondary": [
+          "gastrocnemius",
+          "j_knee"
+         ]
+        },
+        {
+         "id": "strength__hamstrings__hams_medial__nordic_hamstring_curl",
+         "name": "Nordic hamstring curl",
+         "equipment": "Partner or anchored feet",
+         "level": "Advanced",
+         "prescription": "3 × 4–6",
+         "steps": [
+          "Kneel, ankles anchored",
+          "Lower body forward as slowly as possible",
+          "Catch with hands, push back"
+         ],
+         "cues": [
+          "Hips extended",
+          "Fight the fall"
+         ],
+         "mistakes": [
+          "Bending at the hips",
+          "Too many reps early"
+         ],
+         "primary": [
+          "hams_medial",
+          "hams_bf"
+         ],
+         "secondary": [
+          "gastrocnemius",
+          "glute_max",
+          "j_knee"
+         ]
+        },
+        {
+         "id": "strength__hamstrings__hams_medial__stability_ball_leg_curl",
+         "name": "Stability ball leg curl",
+         "equipment": "Stability ball",
+         "level": "Beginner",
+         "prescription": "3 × 10–12",
+         "steps": [
+          "Lie on back, heels on ball, hips up",
+          "Curl ball toward glutes",
+          "Roll back out"
+         ],
+         "cues": [
+          "Hips stay high",
+          "Controlled"
+         ],
+         "mistakes": [
+          "Hips dropping",
+          "Fast reps"
+         ],
+         "primary": [
+          "hams_medial",
+          "hams_bf"
+         ],
+         "secondary": [
+          "glute_max",
+          "j_knee"
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "strength__calves",
+     "name": "Calves & shins",
+     "summary": "Gastrocnemius, soleus and tibialis anterior.",
+     "routine": false,
+     "targets": [
+      {
+       "id": "strength__calves__gastrocnemius",
+       "name": "Gastrocnemius",
+       "summary": "Upper calf, crosses the knee — trained with straight legs.",
+       "activities": [
+        {
+         "id": "strength__calves__gastrocnemius__standing_calf_raise",
+         "name": "Standing calf raise",
+         "equipment": "Machine or Smith",
+         "level": "Beginner",
+         "prescription": "4 × 10–15",
+         "steps": [
+          "Balls of feet on a step, knees straight",
+          "Lower heels to a deep stretch, pause",
+          "Rise as high as possible"
+         ],
+         "cues": [
+          "2 s pause at bottom",
+          "Full range"
+         ],
+         "mistakes": [
+          "Bouncing",
+          "Bending knees"
+         ],
+         "primary": [
+          "gastrocnemius"
+         ],
+         "secondary": [
+          "soleus",
+          "j_ankle"
+         ]
+        },
+        {
+         "id": "strength__calves__gastrocnemius__single_leg_dumbbell_calf_raise",
+         "name": "Single-leg dumbbell calf raise",
+         "equipment": "Dumbbell, step",
+         "level": "Beginner",
+         "prescription": "3 × 12–15 / side",
+         "steps": [
+          "Stand on one foot on a step holding support",
+          "Lower to stretch",
+          "Rise up high"
+         ],
+         "cues": [
+          "Slow lowering",
+          "Knee straight"
+         ],
+         "mistakes": [
+          "Partial range",
+          "Rushing"
+         ],
+         "primary": [
+          "gastrocnemius"
+         ],
+         "secondary": [
+          "soleus",
+          "j_ankle"
+         ]
+        }
+       ]
+      },
+      {
+       "id": "strength__calves__soleus",
+       "name": "Soleus",
+       "summary": "Deep calf under the gastroc — trained with bent knees; key for running.",
+       "activities": [
+        {
+         "id": "strength__calves__soleus__seated_calf_raise",
+         "name": "Seated calf raise",
+         "equipment": "Machine",
+         "level": "Beginner",
+         "prescription": "4 × 12–20",
+         "steps": [
+          "Pad on thighs, balls of feet on platform",
+          "Lower heels fully",
+          "Press up high"
+         ],
+         "cues": [
+          "Pause at both ends",
+          "Steady tempo"
+         ],
+         "mistakes": [
+          "Bouncing",
+          "Small range"
+         ],
+         "primary": [
+          "soleus"
+         ],
+         "secondary": [
+          "gastrocnemius",
+          "j_ankle"
+         ]
+        },
+        {
+         "id": "strength__calves__soleus__bent_knee_wall_calf_raise",
+         "name": "Bent-knee wall calf raise",
+         "equipment": "Bodyweight",
+         "level": "Beginner",
+         "prescription": "3 × 15–25 / side",
+         "steps": [
+          "Stand on one leg, knee bent ~30°, hand on wall",
+          "Raise heel high",
+          "Lower slowly"
+         ],
+         "cues": [
+          "Keep knee bend constant",
+          "Full range"
+         ],
+         "mistakes": [
+          "Straightening the knee",
+          "Rushing"
+         ],
+         "primary": [
+          "soleus"
+         ],
+         "secondary": [
+          "gastrocnemius",
+          "j_ankle"
+         ]
+        }
+       ]
+      },
+      {
+       "id": "strength__calves__tibialis",
+       "name": "Tibialis anterior",
+       "summary": "Front of the shin — lifts the foot; helps knees and shin splints.",
+       "activities": [
+        {
+         "id": "strength__calves__tibialis__tibialis_raise",
+         "name": "Tibialis raise",
+         "equipment": "Wall or tib bar",
+         "level": "Beginner",
+         "prescription": "3 × 15–25",
+         "steps": [
+          "Lean back against a wall, heels ~30 cm away",
+          "Lift toes as high as possible",
+          "Lower slowly"
+         ],
+         "cues": [
+          "Full range",
+          "Steady"
+         ],
+         "mistakes": [
+          "Bending at hips",
+          "Rushing"
+         ],
+         "primary": [
+          "tibialis"
+         ],
+         "secondary": [
+          "j_ankle"
+         ]
+        },
+        {
+         "id": "strength__calves__tibialis__heel_walk",
+         "name": "Heel walk",
+         "equipment": "Bodyweight",
+         "level": "Beginner",
+         "prescription": "3 × 20–30 m",
+         "steps": [
+          "Lift toes up and walk on heels",
+          "Short steps",
+          "Keep toes high"
+         ],
+         "cues": [
+          "Tall posture",
+          "Steady"
+         ],
+         "mistakes": [
+          "Toes dropping",
+          "Leaning back"
+         ],
+         "primary": [
+          "tibialis"
+         ],
+         "secondary": [
+          "j_ankle"
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "strength__hips_adductors",
+     "name": "Adductors & hip flexors",
+     "summary": "Inner thigh and front of the hip — often neglected.",
+     "routine": false,
+     "targets": [
+      {
+       "id": "strength__hips_adductors__adductors",
+       "name": "Adductors",
+       "summary": "Inner thigh — stabilise the knee and hip and help in squats.",
+       "activities": [
+        {
+         "id": "strength__hips_adductors__adductors__copenhagen_plank",
+         "name": "Copenhagen plank",
+         "equipment": "Bench",
+         "level": "Intermediate",
+         "prescription": "3 × 15–30 s / side",
+         "steps": [
+          "Side plank with top leg on a bench (knee or ankle)",
+          "Lift hips and bottom leg",
+          "Hold"
+         ],
+         "cues": [
+          "Start with knee on bench",
+          "Straight body"
+         ],
+         "mistakes": [
+          "Hips sagging",
+          "Too long a lever too soon"
+         ],
+         "primary": [
+          "adductors"
+         ],
+         "secondary": [
+          "obliques",
+          "glute_med",
+          "j_hip"
+         ]
+        },
+        {
+         "id": "strength__hips_adductors__adductors__cossack_squat",
+         "name": "Cossack squat",
+         "equipment": "Bodyweight or kettlebell",
+         "level": "Intermediate",
+         "prescription": "3 × 6–8 / side",
+         "steps": [
+          "Wide stance",
+          "Shift into one leg, squatting deep while other leg stays straight",
+          "Switch sides"
+         ],
+         "cues": [
+          "Heel down on bent leg",
+          "Chest up"
+         ],
+         "mistakes": [
+          "Rounding back",
+          "Heel lifting"
+         ],
+         "primary": [
+          "adductors"
+         ],
+         "secondary": [
+          "glute_max",
+          "vastus_medialis",
+          "j_hip",
+          "j_knee",
+          "j_ankle"
+         ]
+        },
+        {
+         "id": "strength__hips_adductors__adductors__machine_hip_adduction",
+         "name": "Machine hip adduction",
+         "equipment": "Machine",
+         "level": "Beginner",
+         "prescription": "3 × 12–15",
+         "steps": [
+          "Sit with pads on inner knees",
+          "Squeeze legs together",
+          "Return slowly to a stretch"
+         ],
+         "cues": [
+          "Controlled stretch",
+          "Pause"
+         ],
+         "mistakes": [
+          "Slamming",
+          "Too heavy"
+         ],
+         "primary": [
+          "adductors"
+         ],
+         "secondary": [
+          "j_hip"
+         ]
+        }
+       ]
+      },
+      {
+       "id": "strength__hips_adductors__hip_flexors",
+       "name": "Hip flexors",
+       "summary": "Iliopsoas — lifts the knee; important for sprinting.",
+       "activities": [
+        {
+         "id": "strength__hips_adductors__hip_flexors__hanging_knee_raise_hip_flexor_focus",
+         "name": "Hanging knee raise (hip-flexor focus)",
+         "equipment": "Pull-up bar or dip station",
+         "level": "Beginner",
+         "prescription": "3 × 10–15",
+         "steps": [
+          "Hang or support yourself",
+          "Drive knees above hip height",
+          "Lower slowly"
+         ],
+         "cues": [
+          "Upright torso",
+          "Controlled"
+         ],
+         "mistakes": [
+          "Swinging",
+          "Dropping fast"
+         ],
+         "primary": [
+          "hip_flexors"
+         ],
+         "secondary": [
+          "rectus_abdominis",
+          "j_hip"
+         ]
+        },
+        {
+         "id": "strength__hips_adductors__hip_flexors__standing_banded_march",
+         "name": "Standing banded march",
+         "equipment": "Mini band",
+         "level": "Beginner",
+         "prescription": "3 × 10 / side",
+         "steps": [
+          "Band around feet, stand tall",
+          "Drive one knee up to hip height",
+          "Lower and switch"
+         ],
+         "cues": [
+          "Tall posture",
+          "Hold 1 s"
+         ],
+         "mistakes": [
+          "Leaning back",
+          "Small range"
+         ],
+         "primary": [
+          "hip_flexors"
+         ],
+         "secondary": [
+          "glute_med",
+          "j_hip"
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "cardio",
+   "name": "Cardio",
+   "tagline": "VO2 max, Zone 2, fat loss and more",
+   "icon": "cardio",
+   "groups": [
+    {
+     "id": "cardio__vo2max",
+     "name": "Improve VO2 max",
+     "summary": "High-intensity intervals that raise the ceiling of your aerobic fitness. 1–2 sessions per week.",
+     "routine": false,
+     "activities": [
+      {
+       "id": "cardio__vo2max__norwegian_4_4_intervals",
+       "name": "Norwegian 4×4 intervals",
+       "equipment": "Treadmill, bike, rower or hill",
+       "level": "Intermediate",
+       "prescription": "4 × 4 min hard / 3 min easy (~38 min)",
+       "steps": [
+        "Warm up 10 min easy",
+        "Run/ride 4 min at 85–95% of max heart rate",
+        "Recover 3 min easy (keep moving)",
+        "Repeat 4 times, then cool down 5 min"
+       ],
+       "cues": [
+        "Hard but sustainable — you should finish every interval",
+        "Heart rate climbs over each interval"
+       ],
+       "mistakes": [
+        "Going all-out in the first minute",
+        "Stopping completely during recovery"
+       ],
+       "primary": [
+        "cardio_system"
+       ],
+       "secondary": [
+        "quads",
+        "glute_max",
+        "hams_bf",
+        "gastrocnemius",
+        "soleus",
+        "hip_flexors",
+        "j_hip",
+        "j_knee",
+        "j_ankle"
+       ],
+       "plan": [
+        {
+         "label": "Warm-up",
+         "seconds": 600,
+         "zone": "Zone 2 · 60–70% HRmax"
+        },
+        {
+         "label": "Work 1/4",
+         "seconds": 240,
+         "zone": "85–95% HRmax"
+        },
+        {
+         "label": "Recover 1/4",
+         "seconds": 180,
+         "zone": "60–70% HRmax"
+        },
+        {
+         "label": "Work 2/4",
+         "seconds": 240,
+         "zone": "85–95% HRmax"
+        },
+        {
+         "label": "Recover 2/4",
+         "seconds": 180,
+         "zone": "60–70% HRmax"
+        },
+        {
+         "label": "Work 3/4",
+         "seconds": 240,
+         "zone": "85–95% HRmax"
+        },
+        {
+         "label": "Recover 3/4",
+         "seconds": 180,
+         "zone": "60–70% HRmax"
+        },
+        {
+         "label": "Work 4/4",
+         "seconds": 240,
+         "zone": "85–95% HRmax"
+        },
+        {
+         "label": "Recover 4/4",
+         "seconds": 180,
+         "zone": "60–70% HRmax"
+        },
+        {
+         "label": "Cool-down",
+         "seconds": 300,
+         "zone": "Zone 1 · 50–60% HRmax"
+        }
+       ],
+       "seconds": 2580
+      },
+      {
+       "id": "cardio__vo2max__30_30_intervals",
+       "name": "30/30 intervals",
+       "equipment": "Any cardio machine or track",
+       "level": "Intermediate",
+       "prescription": "10–15 × 30 s hard / 30 s easy",
+       "steps": [
+        "Warm up 10 min",
+        "30 s at a hard, fast pace (~90% effort)",
+        "30 s easy jog/spin",
+        "Repeat 12 times"
+       ],
+       "cues": [
+        "Even pace every rep",
+        "Smooth breathing on recoveries"
+       ],
+       "mistakes": [
+        "Sprinting the first reps",
+        "Too-short warm-up"
+       ],
+       "primary": [
+        "cardio_system"
+       ],
+       "secondary": [
+        "quads",
+        "glute_max",
+        "hams_bf",
+        "gastrocnemius",
+        "soleus",
+        "hip_flexors",
+        "j_hip",
+        "j_knee",
+        "j_ankle"
+       ],
+       "plan": [
+        {
+         "label": "Warm-up",
+         "seconds": 600,
+         "zone": "Zone 2 · 60–70% HRmax"
+        },
+        {
+         "label": "Hard 1/12",
+         "seconds": 30,
+         "zone": "Zone 5 · 90–100% HRmax"
+        },
+        {
+         "label": "Easy 1/12",
+         "seconds": 30,
+         "zone": "Zone 1 · 50–60% HRmax"
+        },
+        {
+         "label": "Hard 2/12",
+         "seconds": 30,
+         "zone": "Zone 5 · 90–100% HRmax"
+        },
+        {
+         "label": "Easy 2/12",
+         "seconds": 30,
+         "zone": "Zone 1 · 50–60% HRmax"
+        },
+        {
+         "label": "Hard 3/12",
+         "seconds": 30,
+         "zone": "Zone 5 · 90–100% HRmax"
+        },
+        {
+         "label": "Easy 3/12",
+         "seconds": 30,
+         "zone": "Zone 1 · 50–60% HRmax"
+        },
+        {
+         "label": "Hard 4/12",
+         "seconds": 30,
+         "zone": "Zone 5 · 90–100% HRmax"
+        },
+        {
+         "label": "Easy 4/12",
+         "seconds": 30,
+         "zone": "Zone 1 · 50–60% HRmax"
+        },
+        {
+         "label": "Hard 5/12",
+         "seconds": 30,
+         "zone": "Zone 5 · 90–100% HRmax"
+        },
+        {
+         "label": "Easy 5/12",
+         "seconds": 30,
+         "zone": "Zone 1 · 50–60% HRmax"
+        },
+        {
+         "label": "Hard 6/12",
+         "seconds": 30,
+         "zone": "Zone 5 · 90–100% HRmax"
+        },
+        {
+         "label": "Easy 6/12",
+         "seconds": 30,
+         "zone": "Zone 1 · 50–60% HRmax"
+        },
+        {
+         "label": "Hard 7/12",
+         "seconds": 30,
+         "zone": "Zone 5 · 90–100% HRmax"
+        },
+        {
+         "label": "Easy 7/12",
+         "seconds": 30,
+         "zone": "Zone 1 · 50–60% HRmax"
+        },
+        {
+         "label": "Hard 8/12",
+         "seconds": 30,
+         "zone": "Zone 5 · 90–100% HRmax"
+        },
+        {
+         "label": "Easy 8/12",
+         "seconds": 30,
+         "zone": "Zone 1 · 50–60% HRmax"
+        },
+        {
+         "label": "Hard 9/12",
+         "seconds": 30,
+         "zone": "Zone 5 · 90–100% HRmax"
+        },
+        {
+         "label": "Easy 9/12",
+         "seconds": 30,
+         "zone": "Zone 1 · 50–60% HRmax"
+        },
+        {
+         "label": "Hard 10/12",
+         "seconds": 30,
+         "zone": "Zone 5 · 90–100% HRmax"
+        },
+        {
+         "label": "Easy 10/12",
+         "seconds": 30,
+         "zone": "Zone 1 · 50–60% HRmax"
+        },
+        {
+         "label": "Hard 11/12",
+         "seconds": 30,
+         "zone": "Zone 5 · 90–100% HRmax"
+        },
+        {
+         "label": "Easy 11/12",
+         "seconds": 30,
+         "zone": "Zone 1 · 50–60% HRmax"
+        },
+        {
+         "label": "Hard 12/12",
+         "seconds": 30,
+         "zone": "Zone 5 · 90–100% HRmax"
+        },
+        {
+         "label": "Easy 12/12",
+         "seconds": 30,
+         "zone": "Zone 1 · 50–60% HRmax"
+        },
+        {
+         "label": "Cool-down",
+         "seconds": 300,
+         "zone": "Zone 1 · 50–60% HRmax"
+        }
+       ],
+       "seconds": 1620
+      },
+      {
+       "id": "cardio__vo2max__3_minute_hill_intervals",
+       "name": "3-minute hill intervals",
+       "equipment": "Hill or treadmill on incline",
+       "level": "Advanced",
+       "prescription": "5 × 3 min uphill / 3 min easy",
+       "steps": [
+        "Warm up 10 min",
+        "Run 3 min uphill at a hard pace",
+        "Walk/jog down for 3 min",
+        "Repeat 5 times"
+       ],
+       "cues": [
+        "Short quick steps, drive the arms",
+        "Upright posture"
+       ],
+       "mistakes": [
+        "Over-striding",
+        "Leaning from the waist"
+       ],
+       "primary": [
+        "cardio_system"
+       ],
+       "secondary": [
+        "glute_max",
+        "quads",
+        "gastrocnemius",
+        "soleus",
+        "hams_bf",
+        "j_hip",
+        "j_knee",
+        "j_ankle"
+       ],
+       "plan": [
+        {
+         "label": "Warm-up",
+         "seconds": 600,
+         "zone": "Zone 2 · 60–70% HRmax"
+        },
+        {
+         "label": "Uphill 1/5",
+         "seconds": 180,
+         "zone": "Zone 4–5 · 85–95% HRmax"
+        },
+        {
+         "label": "Recover 1/5",
+         "seconds": 180,
+         "zone": "Zone 1 · 50–60% HRmax"
+        },
+        {
+         "label": "Uphill 2/5",
+         "seconds": 180,
+         "zone": "Zone 4–5 · 85–95% HRmax"
+        },
+        {
+         "label": "Recover 2/5",
+         "seconds": 180,
+         "zone": "Zone 1 · 50–60% HRmax"
+        },
+        {
+         "label": "Uphill 3/5",
+         "seconds": 180,
+         "zone": "Zone 4–5 · 85–95% HRmax"
+        },
+        {
+         "label": "Recover 3/5",
+         "seconds": 180,
+         "zone": "Zone 1 · 50–60% HRmax"
+        },
+        {
+         "label": "Uphill 4/5",
+         "seconds": 180,
+         "zone": "Zone 4–5 · 85–95% HRmax"
+        },
+        {
+         "label": "Recover 4/5",
+         "seconds": 180,
+         "zone": "Zone 1 · 50–60% HRmax"
+        },
+        {
+         "label": "Uphill 5/5",
+         "seconds": 180,
+         "zone": "Zone 4–5 · 85–95% HRmax"
+        },
+        {
+         "label": "Recover 5/5",
+         "seconds": 180,
+         "zone": "Zone 1 · 50–60% HRmax"
+        },
+        {
+         "label": "Cool-down",
+         "seconds": 300,
+         "zone": "Zone 1 · 50–60% HRmax"
+        }
+       ],
+       "seconds": 2700
+      }
+     ]
+    },
+    {
+     "id": "cardio__zone2",
+     "name": "Aerobic base (Zone 2)",
+     "summary": "Easy, conversational cardio that builds endurance, fat-burning capacity and heart health. 2–4 sessions per week.",
+     "routine": false,
+     "activities": [
+      {
+       "id": "cardio__zone2__zone_2_run_or_jog",
+       "name": "Zone 2 run or jog",
+       "equipment": "Outdoors or treadmill",
+       "level": "Beginner",
+       "prescription": "30–60 min at 60–70% HRmax",
+       "steps": [
+        "Start slowly for 5 min",
+        "Settle into a pace where you can still speak in full sentences",
+        "Hold steady for the whole session"
+       ],
+       "cues": [
+        "Nose-breathing pace is a good check",
+        "Slow down on hills to stay in zone"
+       ],
+       "mistakes": [
+        "Drifting into Zone 3",
+        "Going too fast early"
+       ],
+       "primary": [
+        "cardio_system"
+       ],
+       "secondary": [
+        "quads",
+        "glute_max",
+        "hams_bf",
+        "gastrocnemius",
+        "soleus",
+        "hip_flexors",
+        "j_hip",
+        "j_knee",
+        "j_ankle"
+       ],
+       "seconds": 2700
+      },
+      {
+       "id": "cardio__zone2__zone_2_cycling",
+       "name": "Zone 2 cycling",
+       "equipment": "Bike or stationary bike",
+       "level": "Beginner",
+       "prescription": "45–75 min at 60–70% HRmax",
+       "steps": [
+        "Easy spin warm-up 5 min",
+        "Ride at a steady conversational effort",
+        "Keep cadence around 80–90 rpm"
+       ],
+       "cues": [
+        "Low joint stress option",
+        "Hydrate on longer rides"
+       ],
+       "mistakes": [
+        "Pushing big gears",
+        "Stopping-and-starting"
+       ],
+       "primary": [
+        "cardio_system"
+       ],
+       "secondary": [
+        "quads",
+        "glute_max",
+        "hams_bf",
+        "gastrocnemius",
+        "j_knee",
+        "j_hip"
+       ],
+       "seconds": 3600
+      },
+      {
+       "id": "cardio__zone2__incline_treadmill_walk",
+       "name": "Incline treadmill walk",
+       "equipment": "Treadmill",
+       "level": "Beginner",
+       "prescription": "30–45 min, 8–12% incline, brisk walk",
+       "steps": [
+        "Set incline 8–12% and a brisk walk speed",
+        "Walk without holding the rails",
+        "Adjust speed to stay in Zone 2"
+       ],
+       "cues": [
+        "Tall posture",
+        "Arms swinging naturally"
+       ],
+       "mistakes": [
+        "Holding the handrails",
+        "Leaning forward heavily"
+       ],
+       "primary": [
+        "cardio_system"
+       ],
+       "secondary": [
+        "glute_max",
+        "soleus",
+        "gastrocnemius",
+        "hams_bf",
+        "j_hip",
+        "j_ankle"
+       ],
+       "seconds": 2400
+      },
+      {
+       "id": "cardio__zone2__steady_rowing",
+       "name": "Steady rowing",
+       "equipment": "Rowing machine",
+       "level": "Beginner",
+       "prescription": "20–40 min at 60–70% HRmax",
+       "steps": [
+        "Set damper 3–5",
+        "Row at 18–22 strokes/min",
+        "Keep a steady split"
+       ],
+       "cues": [
+        "Legs → body → arms, then reverse",
+        "Relaxed grip"
+       ],
+       "mistakes": [
+        "Pulling with the arms first",
+        "Rounded back"
+       ],
+       "primary": [
+        "cardio_system"
+       ],
+       "secondary": [
+        "lats",
+        "quads",
+        "glute_max",
+        "hams_bf",
+        "erectors",
+        "rhomboids",
+        "j_hip",
+        "j_knee",
+        "j_shoulder"
+       ],
+       "seconds": 1800
+      }
+     ]
+    },
+    {
+     "id": "cardio__recovery",
+     "name": "Recovery cardio",
+     "summary": "Very easy movement that boosts blood flow and helps you recover between hard days.",
+     "routine": false,
+     "activities": [
+      {
+       "id": "cardio__recovery__easy_walk",
+       "name": "Easy walk",
+       "equipment": "Outdoors or treadmill",
+       "level": "Beginner",
+       "prescription": "20–30 min at 50–60% HRmax",
+       "steps": [
+        "Walk at a relaxed pace",
+        "Breathe through the nose",
+        "Optionally finish with light stretching"
+       ],
+       "cues": [
+        "Should feel refreshing, not tiring",
+        "Ideal after heavy leg days"
+       ],
+       "mistakes": [
+        "Turning it into a workout"
+       ],
+       "primary": [
+        "cardio_system"
+       ],
+       "secondary": [
+        "glute_max",
+        "quads",
+        "gastrocnemius",
+        "j_hip",
+        "j_knee",
+        "j_ankle"
+       ],
+       "seconds": 1500
+      },
+      {
+       "id": "cardio__recovery__easy_spin",
+       "name": "Easy spin",
+       "equipment": "Bike or stationary bike",
+       "level": "Beginner",
+       "prescription": "15–25 min, very light resistance",
+       "steps": [
+        "Light resistance",
+        "Spin at 80–90 rpm",
+        "Keep heart rate in Zone 1"
+       ],
+       "cues": [
+        "Smooth pedal circles",
+        "Great for sore legs"
+       ],
+       "mistakes": [
+        "Adding resistance"
+       ],
+       "primary": [
+        "cardio_system"
+       ],
+       "secondary": [
+        "quads",
+        "glute_max",
+        "j_knee",
+        "j_hip"
+       ],
+       "seconds": 1200
+      },
+      {
+       "id": "cardio__recovery__easy_swim",
+       "name": "Easy swim",
+       "equipment": "Pool",
+       "level": "Intermediate",
+       "prescription": "15–25 min relaxed laps",
+       "steps": [
+        "Relaxed freestyle or backstroke",
+        "Rest at the wall when needed",
+        "Focus on long smooth strokes"
+       ],
+       "cues": [
+        "Zero-impact recovery",
+        "Easy breathing rhythm"
+       ],
+       "mistakes": [
+        "Racing the lane next to you"
+       ],
+       "primary": [
+        "cardio_system"
+       ],
+       "secondary": [
+        "lats",
+        "front_delt",
+        "rotator_cuff",
+        "j_shoulder"
+       ],
+       "seconds": 1200
+      }
+     ]
+    },
+    {
+     "id": "cardio__fat_loss",
+     "name": "Fat loss",
+     "summary": "Burn more calories with a mix of long easy work and short hard intervals. Pair with a calorie deficit and strength training.",
+     "routine": false,
+     "activities": [
+      {
+       "id": "cardio__fat_loss__incline_walk_liss",
+       "name": "Incline walk (LISS)",
+       "equipment": "Treadmill",
+       "level": "Beginner",
+       "prescription": "40 min, 10–12% incline",
+       "steps": [
+        "Set a 10–12% incline",
+        "Walk briskly without rails",
+        "Keep a steady effort"
+       ],
+       "cues": [
+        "Easy to recover from — can be done most days",
+        "Great on rest days"
+       ],
+       "mistakes": [
+        "Holding rails",
+        "Too steep with bad posture"
+       ],
+       "primary": [
+        "cardio_system"
+       ],
+       "secondary": [
+        "glute_max",
+        "soleus",
+        "gastrocnemius",
+        "hams_bf",
+        "j_hip",
+        "j_ankle"
+       ],
+       "seconds": 2400
+      },
+      {
+       "id": "cardio__fat_loss__sprint_intervals_hiit",
+       "name": "Sprint intervals (HIIT)",
+       "equipment": "Bike, rower or track",
+       "level": "Intermediate",
+       "prescription": "8 × 20 s sprint / 100 s easy",
+       "steps": [
+        "Warm up 5 min",
+        "Sprint hard for 20 s",
+        "Go very easy for 100 s",
+        "Repeat 8 times"
+       ],
+       "cues": [
+        "Max 2–3 HIIT sessions per week",
+        "Quality over quantity"
+       ],
+       "mistakes": [
+        "Skipping the warm-up",
+        "Short recoveries that ruin sprint quality"
+       ],
+       "primary": [
+        "cardio_system"
+       ],
+       "secondary": [
+        "quads",
+        "glute_max",
+        "hams_bf",
+        "gastrocnemius",
+        "soleus",
+        "hip_flexors",
+        "j_hip",
+        "j_knee",
+        "j_ankle"
+       ],
+       "plan": [
+        {
+         "label": "Warm-up",
+         "seconds": 300,
+         "zone": "Zone 2 · 60–70% HRmax"
+        },
+        {
+         "label": "Sprint 1/8",
+         "seconds": 20,
+         "zone": "All-out effort"
+        },
+        {
+         "label": "Easy 1/8",
+         "seconds": 100,
+         "zone": "Zone 1 · 50–60% HRmax"
+        },
+        {
+         "label": "Sprint 2/8",
+         "seconds": 20,
+         "zone": "All-out effort"
+        },
+        {
+         "label": "Easy 2/8",
+         "seconds": 100,
+         "zone": "Zone 1 · 50–60% HRmax"
+        },
+        {
+         "label": "Sprint 3/8",
+         "seconds": 20,
+         "zone": "All-out effort"
+        },
+        {
+         "label": "Easy 3/8",
+         "seconds": 100,
+         "zone": "Zone 1 · 50–60% HRmax"
+        },
+        {
+         "label": "Sprint 4/8",
+         "seconds": 20,
+         "zone": "All-out effort"
+        },
+        {
+         "label": "Easy 4/8",
+         "seconds": 100,
+         "zone": "Zone 1 · 50–60% HRmax"
+        },
+        {
+         "label": "Sprint 5/8",
+         "seconds": 20,
+         "zone": "All-out effort"
+        },
+        {
+         "label": "Easy 5/8",
+         "seconds": 100,
+         "zone": "Zone 1 · 50–60% HRmax"
+        },
+        {
+         "label": "Sprint 6/8",
+         "seconds": 20,
+         "zone": "All-out effort"
+        },
+        {
+         "label": "Easy 6/8",
+         "seconds": 100,
+         "zone": "Zone 1 · 50–60% HRmax"
+        },
+        {
+         "label": "Sprint 7/8",
+         "seconds": 20,
+         "zone": "All-out effort"
+        },
+        {
+         "label": "Easy 7/8",
+         "seconds": 100,
+         "zone": "Zone 1 · 50–60% HRmax"
+        },
+        {
+         "label": "Sprint 8/8",
+         "seconds": 20,
+         "zone": "All-out effort"
+        },
+        {
+         "label": "Easy 8/8",
+         "seconds": 100,
+         "zone": "Zone 1 · 50–60% HRmax"
+        },
+        {
+         "label": "Cool-down",
+         "seconds": 300,
+         "zone": "Zone 1 · 50–60% HRmax"
+        }
+       ],
+       "seconds": 1560
+      },
+      {
+       "id": "cardio__fat_loss__bodyweight_conditioning_circuit",
+       "name": "Bodyweight conditioning circuit",
+       "equipment": "Bodyweight or kettlebell",
+       "level": "Intermediate",
+       "prescription": "4 rounds × (40 s work / 20 s rest) × 4 moves",
+       "steps": [
+        "Warm up 5 min",
+        "Rotate: squat jumps → mountain climbers → kettlebell swings or burpees → high knees",
+        "40 s work, 20 s rest",
+        "Rest 1 min between rounds (included as the last rest)"
+       ],
+       "cues": [
+        "Good form beats speed",
+        "Breathe steadily"
+       ],
+       "mistakes": [
+        "Sloppy reps when tired",
+        "Holding breath"
+       ],
+       "primary": [
+        "cardio_system"
+       ],
+       "secondary": [
+        "quads",
+        "glute_max",
+        "front_delt",
+        "rectus_abdominis",
+        "hip_flexors",
+        "gastrocnemius",
+        "j_hip",
+        "j_knee",
+        "j_shoulder"
+       ],
+       "plan": [
+        {
+         "label": "Warm-up",
+         "seconds": 300,
+         "zone": "Zone 2 · 60–70% HRmax"
+        },
+        {
+         "label": "Squat jumps 1/4",
+         "seconds": 40,
+         "zone": "Zone 4 · 80–90% HRmax"
+        },
+        {
+         "label": "Rest 1/4",
+         "seconds": 20,
+         "zone": ""
+        },
+        {
+         "label": "Mountain climbers 1/4",
+         "seconds": 40,
+         "zone": "Zone 4 · 80–90% HRmax"
+        },
+        {
+         "label": "Rest 1/4",
+         "seconds": 20,
+         "zone": ""
+        },
+        {
+         "label": "Swings / burpees 1/4",
+         "seconds": 40,
+         "zone": "Zone 4 · 80–90% HRmax"
+        },
+        {
+         "label": "Rest 1/4",
+         "seconds": 20,
+         "zone": ""
+        },
+        {
+         "label": "High knees 1/4",
+         "seconds": 40,
+         "zone": "Zone 4 · 80–90% HRmax"
+        },
+        {
+         "label": "Rest 1/4",
+         "seconds": 60,
+         "zone": ""
+        },
+        {
+         "label": "Squat jumps 2/4",
+         "seconds": 40,
+         "zone": "Zone 4 · 80–90% HRmax"
+        },
+        {
+         "label": "Rest 2/4",
+         "seconds": 20,
+         "zone": ""
+        },
+        {
+         "label": "Mountain climbers 2/4",
+         "seconds": 40,
+         "zone": "Zone 4 · 80–90% HRmax"
+        },
+        {
+         "label": "Rest 2/4",
+         "seconds": 20,
+         "zone": ""
+        },
+        {
+         "label": "Swings / burpees 2/4",
+         "seconds": 40,
+         "zone": "Zone 4 · 80–90% HRmax"
+        },
+        {
+         "label": "Rest 2/4",
+         "seconds": 20,
+         "zone": ""
+        },
+        {
+         "label": "High knees 2/4",
+         "seconds": 40,
+         "zone": "Zone 4 · 80–90% HRmax"
+        },
+        {
+         "label": "Rest 2/4",
+         "seconds": 60,
+         "zone": ""
+        },
+        {
+         "label": "Squat jumps 3/4",
+         "seconds": 40,
+         "zone": "Zone 4 · 80–90% HRmax"
+        },
+        {
+         "label": "Rest 3/4",
+         "seconds": 20,
+         "zone": ""
+        },
+        {
+         "label": "Mountain climbers 3/4",
+         "seconds": 40,
+         "zone": "Zone 4 · 80–90% HRmax"
+        },
+        {
+         "label": "Rest 3/4",
+         "seconds": 20,
+         "zone": ""
+        },
+        {
+         "label": "Swings / burpees 3/4",
+         "seconds": 40,
+         "zone": "Zone 4 · 80–90% HRmax"
+        },
+        {
+         "label": "Rest 3/4",
+         "seconds": 20,
+         "zone": ""
+        },
+        {
+         "label": "High knees 3/4",
+         "seconds": 40,
+         "zone": "Zone 4 · 80–90% HRmax"
+        },
+        {
+         "label": "Rest 3/4",
+         "seconds": 60,
+         "zone": ""
+        },
+        {
+         "label": "Squat jumps 4/4",
+         "seconds": 40,
+         "zone": "Zone 4 · 80–90% HRmax"
+        },
+        {
+         "label": "Rest 4/4",
+         "seconds": 20,
+         "zone": ""
+        },
+        {
+         "label": "Mountain climbers 4/4",
+         "seconds": 40,
+         "zone": "Zone 4 · 80–90% HRmax"
+        },
+        {
+         "label": "Rest 4/4",
+         "seconds": 20,
+         "zone": ""
+        },
+        {
+         "label": "Swings / burpees 4/4",
+         "seconds": 40,
+         "zone": "Zone 4 · 80–90% HRmax"
+        },
+        {
+         "label": "Rest 4/4",
+         "seconds": 20,
+         "zone": ""
+        },
+        {
+         "label": "High knees 4/4",
+         "seconds": 40,
+         "zone": "Zone 4 · 80–90% HRmax"
+        },
+        {
+         "label": "Rest 4/4",
+         "seconds": 60,
+         "zone": ""
+        },
+        {
+         "label": "Cool-down",
+         "seconds": 180,
+         "zone": "Zone 1 · 50–60% HRmax"
+        }
+       ],
+       "seconds": 1600
+      }
+     ]
+    },
+    {
+     "id": "cardio__endurance",
+     "name": "Endurance & tempo",
+     "summary": "Raise your lactate threshold so you can hold faster paces for longer.",
+     "routine": false,
+     "activities": [
+      {
+       "id": "cardio__endurance__tempo_run",
+       "name": "Tempo run",
+       "equipment": "Outdoors or treadmill",
+       "level": "Intermediate",
+       "prescription": "10 min easy + 20 min tempo + 10 min easy",
+       "steps": [
+        "Warm up 10 min easy",
+        "Run 20 min at 'comfortably hard' (80–88% HRmax)",
+        "Cool down 10 min easy"
+       ],
+       "cues": [
+        "You can say a few words but not chat",
+        "Even pacing"
+       ],
+       "mistakes": [
+        "Starting too fast",
+        "Turning it into a race"
+       ],
+       "primary": [
+        "cardio_system"
+       ],
+       "secondary": [
+        "quads",
+        "glute_max",
+        "hams_bf",
+        "gastrocnemius",
+        "soleus",
+        "hip_flexors",
+        "j_hip",
+        "j_knee",
+        "j_ankle"
+       ],
+       "plan": [
+        {
+         "label": "Warm-up",
+         "seconds": 600,
+         "zone": "Zone 2 · 60–70% HRmax"
+        },
+        {
+         "label": "Tempo",
+         "seconds": 1200,
+         "zone": "80–88% HRmax"
+        },
+        {
+         "label": "Cool-down",
+         "seconds": 600,
+         "zone": "Zone 1 · 50–60% HRmax"
+        }
+       ],
+       "seconds": 2400
+      },
+      {
+       "id": "cardio__endurance__threshold_intervals",
+       "name": "Threshold intervals",
+       "equipment": "Any cardio",
+       "level": "Intermediate",
+       "prescription": "3 × 10 min threshold / 2 min easy",
+       "steps": [
+        "Warm up 10 min",
+        "10 min at threshold (hard but steady)",
+        "2 min easy",
+        "Repeat 3 times"
+       ],
+       "cues": [
+        "Consistent effort",
+        "Relax shoulders"
+       ],
+       "mistakes": [
+        "Going above threshold"
+       ],
+       "primary": [
+        "cardio_system"
+       ],
+       "secondary": [
+        "quads",
+        "glute_max",
+        "hams_bf",
+        "gastrocnemius",
+        "soleus",
+        "hip_flexors",
+        "j_hip",
+        "j_knee",
+        "j_ankle"
+       ],
+       "plan": [
+        {
+         "label": "Warm-up",
+         "seconds": 600,
+         "zone": "Zone 2 · 60–70% HRmax"
+        },
+        {
+         "label": "Threshold 1/3",
+         "seconds": 600,
+         "zone": "Zone 4 · 80–90% HRmax"
+        },
+        {
+         "label": "Easy 1/3",
+         "seconds": 120,
+         "zone": "Zone 1 · 50–60% HRmax"
+        },
+        {
+         "label": "Threshold 2/3",
+         "seconds": 600,
+         "zone": "Zone 4 · 80–90% HRmax"
+        },
+        {
+         "label": "Easy 2/3",
+         "seconds": 120,
+         "zone": "Zone 1 · 50–60% HRmax"
+        },
+        {
+         "label": "Threshold 3/3",
+         "seconds": 600,
+         "zone": "Zone 4 · 80–90% HRmax"
+        },
+        {
+         "label": "Easy 3/3",
+         "seconds": 120,
+         "zone": "Zone 1 · 50–60% HRmax"
+        },
+        {
+         "label": "Cool-down",
+         "seconds": 300,
+         "zone": "Zone 1 · 50–60% HRmax"
+        }
+       ],
+       "seconds": 3060
+      },
+      {
+       "id": "cardio__endurance__long_slow_distance",
+       "name": "Long slow distance",
+       "equipment": "Run, ride or hike",
+       "level": "Beginner",
+       "prescription": "60–90 min in Zone 2",
+       "steps": [
+        "Pick an easy route",
+        "Keep heart rate in Zone 2",
+        "Fuel and hydrate on sessions over 60 min"
+       ],
+       "cues": [
+        "Time on feet matters more than speed",
+        "Once per week"
+       ],
+       "mistakes": [
+        "Pace creeping up"
+       ],
+       "primary": [
+        "cardio_system"
+       ],
+       "secondary": [
+        "quads",
+        "glute_max",
+        "hams_bf",
+        "gastrocnemius",
+        "soleus",
+        "hip_flexors",
+        "j_hip",
+        "j_knee",
+        "j_ankle"
+       ],
+       "seconds": 4500
+      }
+     ]
+    },
+    {
+     "id": "cardio__anaerobic",
+     "name": "Speed & power",
+     "summary": "Short, all-out efforts with full rest to build speed and anaerobic power.",
+     "routine": false,
+     "activities": [
+      {
+       "id": "cardio__anaerobic__hill_sprints",
+       "name": "Hill sprints",
+       "equipment": "Steep hill",
+       "level": "Intermediate",
+       "prescription": "8 × 10 s sprint / walk-back recovery",
+       "steps": [
+        "Warm up 10 min plus drills",
+        "Sprint 10 s up a steep hill at max effort",
+        "Walk down and rest fully (~2 min)"
+       ],
+       "cues": [
+        "Full recovery each rep",
+        "Drive knees and arms"
+       ],
+       "mistakes": [
+        "Sprinting tired",
+        "Skipping warm-up"
+       ],
+       "primary": [
+        "cardio_system",
+        "glute_max",
+        "hams_bf"
+       ],
+       "secondary": [
+        "quads",
+        "gastrocnemius",
+        "hip_flexors",
+        "j_hip",
+        "j_knee",
+        "j_ankle"
+       ],
+       "plan": [
+        {
+         "label": "Warm-up",
+         "seconds": 600,
+         "zone": "Zone 2 · 60–70% HRmax"
+        },
+        {
+         "label": "Sprint 1/8",
+         "seconds": 10,
+         "zone": "All-out effort"
+        },
+        {
+         "label": "Walk back 1/8",
+         "seconds": 110,
+         "zone": "Zone 1 · 50–60% HRmax"
+        },
+        {
+         "label": "Sprint 2/8",
+         "seconds": 10,
+         "zone": "All-out effort"
+        },
+        {
+         "label": "Walk back 2/8",
+         "seconds": 110,
+         "zone": "Zone 1 · 50–60% HRmax"
+        },
+        {
+         "label": "Sprint 3/8",
+         "seconds": 10,
+         "zone": "All-out effort"
+        },
+        {
+         "label": "Walk back 3/8",
+         "seconds": 110,
+         "zone": "Zone 1 · 50–60% HRmax"
+        },
+        {
+         "label": "Sprint 4/8",
+         "seconds": 10,
+         "zone": "All-out effort"
+        },
+        {
+         "label": "Walk back 4/8",
+         "seconds": 110,
+         "zone": "Zone 1 · 50–60% HRmax"
+        },
+        {
+         "label": "Sprint 5/8",
+         "seconds": 10,
+         "zone": "All-out effort"
+        },
+        {
+         "label": "Walk back 5/8",
+         "seconds": 110,
+         "zone": "Zone 1 · 50–60% HRmax"
+        },
+        {
+         "label": "Sprint 6/8",
+         "seconds": 10,
+         "zone": "All-out effort"
+        },
+        {
+         "label": "Walk back 6/8",
+         "seconds": 110,
+         "zone": "Zone 1 · 50–60% HRmax"
+        },
+        {
+         "label": "Sprint 7/8",
+         "seconds": 10,
+         "zone": "All-out effort"
+        },
+        {
+         "label": "Walk back 7/8",
+         "seconds": 110,
+         "zone": "Zone 1 · 50–60% HRmax"
+        },
+        {
+         "label": "Sprint 8/8",
+         "seconds": 10,
+         "zone": "All-out effort"
+        },
+        {
+         "label": "Walk back 8/8",
+         "seconds": 110,
+         "zone": "Zone 1 · 50–60% HRmax"
+        },
+        {
+         "label": "Cool-down",
+         "seconds": 300,
+         "zone": "Zone 1 · 50–60% HRmax"
+        }
+       ],
+       "seconds": 1860
+      },
+      {
+       "id": "cardio__anaerobic__bike_sprints",
+       "name": "Bike sprints",
+       "equipment": "Stationary bike",
+       "level": "Intermediate",
+       "prescription": "6 × 30 s all-out / 4 min easy",
+       "steps": [
+        "Warm up 10 min",
+        "30 s maximal effort with high resistance",
+        "4 min very easy",
+        "Repeat 6 times"
+       ],
+       "cues": [
+        "Stay seated or stand — be consistent",
+        "Hydrate"
+       ],
+       "mistakes": [
+        "Too little recovery"
+       ],
+       "primary": [
+        "cardio_system",
+        "quads",
+        "glute_max"
+       ],
+       "secondary": [
+        "hams_bf",
+        "gastrocnemius",
+        "j_knee",
+        "j_hip"
+       ],
+       "plan": [
+        {
+         "label": "Warm-up",
+         "seconds": 600,
+         "zone": "Zone 2 · 60–70% HRmax"
+        },
+        {
+         "label": "Sprint 1/6",
+         "seconds": 30,
+         "zone": "All-out effort"
+        },
+        {
+         "label": "Easy 1/6",
+         "seconds": 240,
+         "zone": "Zone 1 · 50–60% HRmax"
+        },
+        {
+         "label": "Sprint 2/6",
+         "seconds": 30,
+         "zone": "All-out effort"
+        },
+        {
+         "label": "Easy 2/6",
+         "seconds": 240,
+         "zone": "Zone 1 · 50–60% HRmax"
+        },
+        {
+         "label": "Sprint 3/6",
+         "seconds": 30,
+         "zone": "All-out effort"
+        },
+        {
+         "label": "Easy 3/6",
+         "seconds": 240,
+         "zone": "Zone 1 · 50–60% HRmax"
+        },
+        {
+         "label": "Sprint 4/6",
+         "seconds": 30,
+         "zone": "All-out effort"
+        },
+        {
+         "label": "Easy 4/6",
+         "seconds": 240,
+         "zone": "Zone 1 · 50–60% HRmax"
+        },
+        {
+         "label": "Sprint 5/6",
+         "seconds": 30,
+         "zone": "All-out effort"
+        },
+        {
+         "label": "Easy 5/6",
+         "seconds": 240,
+         "zone": "Zone 1 · 50–60% HRmax"
+        },
+        {
+         "label": "Sprint 6/6",
+         "seconds": 30,
+         "zone": "All-out effort"
+        },
+        {
+         "label": "Easy 6/6",
+         "seconds": 240,
+         "zone": "Zone 1 · 50–60% HRmax"
+        },
+        {
+         "label": "Cool-down",
+         "seconds": 300,
+         "zone": "Zone 1 · 50–60% HRmax"
+        }
+       ],
+       "seconds": 2520
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "mobility",
+   "name": "Mobility",
+   "tagline": "Joint-by-joint drills and daily flows",
+   "icon": "mobility",
+   "groups": [
+    {
+     "id": "mobility__mob_neck",
+     "name": "Neck",
+     "summary": "Cervical spine mobility for desk posture and stiffness.",
+     "routine": true,
+     "activities": [
+      {
+       "id": "mobility__mob_neck__neck_cars_controlled_circles",
+       "name": "Neck CARs (controlled circles)",
+       "equipment": "Bodyweight",
+       "level": "Beginner",
+       "prescription": "3 slow circles each way",
+       "steps": [
+        "Sit tall",
+        "Slowly draw the biggest pain-free circle with your head",
+        "Reverse direction"
+       ],
+       "cues": [
+        "Move slowly, no forcing",
+        "Keep shoulders still"
+       ],
+       "mistakes": [],
+       "primary": [
+        "neck"
+       ],
+       "secondary": [
+        "upper_traps",
+        "j_cervical"
+       ],
+       "seconds": 60
+      },
+      {
+       "id": "mobility__mob_neck__chin_tucks",
+       "name": "Chin tucks",
+       "equipment": "Bodyweight",
+       "level": "Beginner",
+       "prescription": "10 reps, 2 s hold",
+       "steps": [
+        "Sit or stand tall",
+        "Glide chin straight back (double chin)",
+        "Hold 2 s, release"
+       ],
+       "cues": [
+        "Don't nod down",
+        "Eyes level"
+       ],
+       "mistakes": [],
+       "primary": [
+        "neck"
+       ],
+       "secondary": [
+        "j_cervical"
+       ],
+       "seconds": 45
+      },
+      {
+       "id": "mobility__mob_neck__upper_trap_stretch",
+       "name": "Upper trap stretch",
+       "equipment": "Bodyweight",
+       "level": "Beginner",
+       "prescription": "30 s / side",
+       "steps": [
+        "Sit on one hand",
+        "Tilt ear toward the opposite shoulder",
+        "Gently assist with the other hand"
+       ],
+       "cues": [
+        "Gentle pressure only",
+        "Breathe"
+       ],
+       "mistakes": [],
+       "primary": [
+        "upper_traps"
+       ],
+       "secondary": [
+        "neck",
+        "j_cervical"
+       ],
+       "seconds": 60
+      }
+     ]
+    },
+    {
+     "id": "mobility__mob_shoulders",
+     "name": "Shoulders & shoulder blades",
+     "summary": "Overhead range and healthy scapular movement.",
+     "routine": true,
+     "activities": [
+      {
+       "id": "mobility__mob_shoulders__shoulder_cars",
+       "name": "Shoulder CARs",
+       "equipment": "Bodyweight",
+       "level": "Beginner",
+       "prescription": "3 slow circles / arm",
+       "steps": [
+        "Stand tall, fist clenched",
+        "Draw the biggest possible circle with a straight arm",
+        "Reverse"
+       ],
+       "cues": [
+        "Ribs down, body still",
+        "Slow and controlled"
+       ],
+       "mistakes": [],
+       "primary": [
+        "rotator_cuff",
+        "front_delt",
+        "rear_delt"
+       ],
+       "secondary": [
+        "j_shoulder"
+       ],
+       "seconds": 60
+      },
+      {
+       "id": "mobility__mob_shoulders__wall_slides",
+       "name": "Wall slides",
+       "equipment": "Bodyweight",
+       "level": "Beginner",
+       "prescription": "2 × 10",
+       "steps": [
+        "Back, head and forearms on a wall",
+        "Slide arms up keeping contact",
+        "Slide back down"
+       ],
+       "cues": [
+        "Low back stays flat",
+        "Pull blades down at the bottom"
+       ],
+       "mistakes": [],
+       "primary": [
+        "lower_traps",
+        "serratus"
+       ],
+       "secondary": [
+        "rotator_cuff",
+        "j_shoulder",
+        "j_scapula"
+       ],
+       "seconds": 60
+      },
+      {
+       "id": "mobility__mob_shoulders__band_dislocates",
+       "name": "Band dislocates",
+       "equipment": "Band or broomstick",
+       "level": "Beginner",
+       "prescription": "10–15 reps",
+       "steps": [
+        "Hold a band wide",
+        "Raise it overhead and behind with straight arms",
+        "Return"
+       ],
+       "cues": [
+        "Grip wide enough to keep arms straight",
+        "Slow"
+       ],
+       "mistakes": [],
+       "primary": [
+        "rotator_cuff",
+        "rear_delt"
+       ],
+       "secondary": [
+        "upper_chest",
+        "j_shoulder"
+       ],
+       "seconds": 45
+      },
+      {
+       "id": "mobility__mob_shoulders__scapular_push_ups",
+       "name": "Scapular push-ups",
+       "equipment": "Bodyweight",
+       "level": "Beginner",
+       "prescription": "2 × 10",
+       "steps": [
+        "Push-up position, arms straight",
+        "Let chest sink between blades",
+        "Push floor away to round upper back"
+       ],
+       "cues": [
+        "Arms stay locked",
+        "Small range"
+       ],
+       "mistakes": [],
+       "primary": [
+        "serratus"
+       ],
+       "secondary": [
+        "rhomboids",
+        "j_scapula"
+       ],
+       "seconds": 45
+      }
+     ]
+    },
+    {
+     "id": "mobility__mob_thoracic",
+     "name": "Thoracic spine (upper back)",
+     "summary": "Rotation and extension for posture, pressing and breathing.",
+     "routine": true,
+     "activities": [
+      {
+       "id": "mobility__mob_thoracic__open_book",
+       "name": "Open book",
+       "equipment": "Bodyweight",
+       "level": "Beginner",
+       "prescription": "8 / side",
+       "steps": [
+        "Lie on side, knees bent at 90°",
+        "Rotate top arm open across to the other side",
+        "Follow hand with eyes, return"
+       ],
+       "cues": [
+        "Knees stay together",
+        "Exhale as you open"
+       ],
+       "mistakes": [],
+       "primary": [
+        "upper_chest",
+        "obliques"
+       ],
+       "secondary": [
+        "j_thoracic",
+        "j_shoulder"
+       ],
+       "seconds": 60
+      },
+      {
+       "id": "mobility__mob_thoracic__thread_the_needle",
+       "name": "Thread the needle",
+       "equipment": "Bodyweight",
+       "level": "Beginner",
+       "prescription": "8 / side",
+       "steps": [
+        "On hands and knees",
+        "Reach one arm under the body, rotating",
+        "Then reach it up to the ceiling"
+       ],
+       "cues": [
+        "Hips stay over knees",
+        "Smooth"
+       ],
+       "mistakes": [],
+       "primary": [
+        "rhomboids",
+        "obliques"
+       ],
+       "secondary": [
+        "rear_delt",
+        "j_thoracic",
+        "j_scapula"
+       ],
+       "seconds": 60
+      },
+      {
+       "id": "mobility__mob_thoracic__foam_roller_thoracic_extension",
+       "name": "Foam roller thoracic extension",
+       "equipment": "Foam roller",
+       "level": "Beginner",
+       "prescription": "8–10 reps",
+       "steps": [
+        "Roller across mid-back, hands behind head",
+        "Extend back over roller",
+        "Move roller up a few cm and repeat"
+       ],
+       "cues": [
+        "Ribs down",
+        "Don't roll the lower back"
+       ],
+       "mistakes": [],
+       "primary": [
+        "erectors"
+       ],
+       "secondary": [
+        "j_thoracic"
+       ],
+       "seconds": 60
+      },
+      {
+       "id": "mobility__mob_thoracic__cat_cow",
+       "name": "Cat–cow",
+       "equipment": "Bodyweight",
+       "level": "Beginner",
+       "prescription": "10 slow reps",
+       "steps": [
+        "On hands and knees",
+        "Round the spine up (cat)",
+        "Arch and lift chest (cow)"
+       ],
+       "cues": [
+        "Move one segment at a time",
+        "Breathe with the movement"
+       ],
+       "mistakes": [],
+       "primary": [
+        "erectors",
+        "rectus_abdominis"
+       ],
+       "secondary": [
+        "j_thoracic",
+        "j_lumbar",
+        "j_cervical"
+       ],
+       "seconds": 60
+      }
+     ]
+    },
+    {
+     "id": "mobility__mob_wrists",
+     "name": "Elbows & wrists",
+     "summary": "Healthy wrists for push-ups, pressing and desk work.",
+     "routine": true,
+     "activities": [
+      {
+       "id": "mobility__mob_wrists__wrist_circles_cars",
+       "name": "Wrist circles & CARs",
+       "equipment": "Bodyweight",
+       "level": "Beginner",
+       "prescription": "10 each way",
+       "steps": [
+        "Interlace fingers or make fists",
+        "Circle wrists slowly through full range",
+        "Reverse"
+       ],
+       "cues": [
+        "Slow, full circles"
+       ],
+       "mistakes": [],
+       "primary": [
+        "forearm_flexors",
+        "forearm_extensors"
+       ],
+       "secondary": [
+        "j_wrist"
+       ],
+       "seconds": 45
+      },
+      {
+       "id": "mobility__mob_wrists__kneeling_wrist_rocks",
+       "name": "Kneeling wrist rocks",
+       "equipment": "Bodyweight",
+       "level": "Beginner",
+       "prescription": "10 forward/back, palms down and up",
+       "steps": [
+        "Kneel, palms on floor, fingers forward",
+        "Rock body forward and back",
+        "Repeat with palms facing up"
+       ],
+       "cues": [
+        "Gentle loading",
+        "Pain-free range"
+       ],
+       "mistakes": [],
+       "primary": [
+        "forearm_flexors",
+        "forearm_extensors"
+       ],
+       "secondary": [
+        "j_wrist",
+        "j_elbow"
+       ],
+       "seconds": 60
+      },
+      {
+       "id": "mobility__mob_wrists__prayer_reverse_prayer_stretch",
+       "name": "Prayer & reverse prayer stretch",
+       "equipment": "Bodyweight",
+       "level": "Beginner",
+       "prescription": "30 s each",
+       "steps": [
+        "Palms together at chest, lower hands to stretch",
+        "Then backs of hands together, raise hands"
+       ],
+       "cues": [
+        "Elbows level",
+        "Breathe"
+       ],
+       "mistakes": [],
+       "primary": [
+        "forearm_flexors",
+        "forearm_extensors"
+       ],
+       "secondary": [
+        "j_wrist"
+       ],
+       "seconds": 60
+      }
+     ]
+    },
+    {
+     "id": "mobility__mob_lumbar",
+     "name": "Lower back & core",
+     "summary": "Gentle spinal mobility and control.",
+     "routine": true,
+     "activities": [
+      {
+       "id": "mobility__mob_lumbar__pelvic_tilts",
+       "name": "Pelvic tilts",
+       "equipment": "Bodyweight",
+       "level": "Beginner",
+       "prescription": "12 reps",
+       "steps": [
+        "Lie on back, knees bent",
+        "Flatten back into the floor, then gently arch",
+        "Move slowly"
+       ],
+       "cues": [
+        "Small range",
+        "Breathe"
+       ],
+       "mistakes": [],
+       "primary": [
+        "tva",
+        "rectus_abdominis"
+       ],
+       "secondary": [
+        "erectors",
+        "j_lumbar"
+       ],
+       "seconds": 45
+      },
+      {
+       "id": "mobility__mob_lumbar__supine_knee_to_chest",
+       "name": "Supine knee-to-chest",
+       "equipment": "Bodyweight",
+       "level": "Beginner",
+       "prescription": "30 s / side",
+       "steps": [
+        "Lie on back",
+        "Hug one knee to chest",
+        "Switch"
+       ],
+       "cues": [
+        "Relax shoulders",
+        "Keep other leg long"
+       ],
+       "mistakes": [],
+       "primary": [
+        "glute_max",
+        "erectors"
+       ],
+       "secondary": [
+        "j_lumbar",
+        "j_hip"
+       ],
+       "seconds": 60
+      },
+      {
+       "id": "mobility__mob_lumbar__child_s_pose_with_side_reach",
+       "name": "Child's pose with side reach",
+       "equipment": "Bodyweight",
+       "level": "Beginner",
+       "prescription": "20 s centre + 20 s each side",
+       "steps": [
+        "Kneel, sit hips back, arms forward",
+        "Walk hands to one side, then the other"
+       ],
+       "cues": [
+        "Breathe into the back",
+        "Relax"
+       ],
+       "mistakes": [],
+       "primary": [
+        "lats",
+        "erectors"
+       ],
+       "secondary": [
+        "obliques",
+        "j_lumbar",
+        "j_shoulder"
+       ],
+       "seconds": 60
+      }
+     ]
+    },
+    {
+     "id": "mobility__mob_hips",
+     "name": "Hips",
+     "summary": "Rotation, flexion and extension for squats, deadlifts and running.",
+     "routine": true,
+     "activities": [
+      {
+       "id": "mobility__mob_hips__90_90_hip_switches",
+       "name": "90/90 hip switches",
+       "equipment": "Bodyweight",
+       "level": "Beginner",
+       "prescription": "8 / side",
+       "steps": [
+        "Sit with both knees bent at 90°",
+        "Rotate both knees to the other side",
+        "Keep chest tall"
+       ],
+       "cues": [
+        "Use hands for support at first",
+        "Slow"
+       ],
+       "mistakes": [],
+       "primary": [
+        "hip_rotators",
+        "glute_med"
+       ],
+       "secondary": [
+        "adductors",
+        "j_hip"
+       ],
+       "seconds": 60
+      },
+      {
+       "id": "mobility__mob_hips__hip_cars",
+       "name": "Hip CARs",
+       "equipment": "Bodyweight",
+       "level": "Beginner",
+       "prescription": "3 slow circles / leg",
+       "steps": [
+        "Stand holding a support",
+        "Lift knee, rotate it out, open and back, then around",
+        "Reverse"
+       ],
+       "cues": [
+        "Only the hip moves",
+        "Brace the core"
+       ],
+       "mistakes": [],
+       "primary": [
+        "hip_flexors",
+        "glute_med",
+        "hip_rotators"
+       ],
+       "secondary": [
+        "adductors",
+        "j_hip"
+       ],
+       "seconds": 60
+      },
+      {
+       "id": "mobility__mob_hips__world_s_greatest_stretch",
+       "name": "World's greatest stretch",
+       "equipment": "Bodyweight",
+       "level": "Beginner",
+       "prescription": "5 / side",
+       "steps": [
+        "Lunge forward, hand inside front foot",
+        "Rotate and reach the other arm to the ceiling",
+        "Return, switch"
+       ],
+       "cues": [
+        "Back knee off the floor",
+        "Follow the hand with eyes"
+       ],
+       "mistakes": [],
+       "primary": [
+        "hip_flexors",
+        "adductors",
+        "hams_bf"
+       ],
+       "secondary": [
+        "obliques",
+        "j_hip",
+        "j_thoracic"
+       ],
+       "seconds": 60
+      },
+      {
+       "id": "mobility__mob_hips__half_kneeling_hip_flexor_stretch",
+       "name": "Half-kneeling hip flexor stretch",
+       "equipment": "Bodyweight",
+       "level": "Beginner",
+       "prescription": "30 s / side",
+       "steps": [
+        "Kneel on one knee",
+        "Tuck pelvis and squeeze glute of back leg",
+        "Shift slightly forward"
+       ],
+       "cues": [
+        "Small tilt beats big lunge",
+        "Arm overhead to deepen"
+       ],
+       "mistakes": [],
+       "primary": [
+        "hip_flexors",
+        "rectus_femoris"
+       ],
+       "secondary": [
+        "j_hip"
+       ],
+       "seconds": 60
+      },
+      {
+       "id": "mobility__mob_hips__deep_squat_hold",
+       "name": "Deep squat hold",
+       "equipment": "Bodyweight",
+       "level": "Beginner",
+       "prescription": "30–60 s",
+       "steps": [
+        "Feet shoulder width, toes slightly out",
+        "Sit as deep as possible",
+        "Push knees out with elbows"
+       ],
+       "cues": [
+        "Heels down (elevate if needed)",
+        "Chest tall"
+       ],
+       "mistakes": [],
+       "primary": [
+        "adductors",
+        "glute_max"
+       ],
+       "secondary": [
+        "soleus",
+        "j_hip",
+        "j_knee",
+        "j_ankle"
+       ],
+       "seconds": 60
+      }
+     ]
+    },
+    {
+     "id": "mobility__mob_knees",
+     "name": "Knees",
+     "summary": "Knee control, terminal extension and quad flexibility.",
+     "routine": true,
+     "activities": [
+      {
+       "id": "mobility__mob_knees__heel_slides",
+       "name": "Heel slides",
+       "equipment": "Bodyweight",
+       "level": "Beginner",
+       "prescription": "12 / side",
+       "steps": [
+        "Lie on back",
+        "Slide heel toward glute, bending knee",
+        "Slide back out"
+       ],
+       "cues": [
+        "Smooth, pain-free"
+       ],
+       "mistakes": [],
+       "primary": [
+        "hams_medial",
+        "hams_bf"
+       ],
+       "secondary": [
+        "j_knee"
+       ],
+       "seconds": 45
+      },
+      {
+       "id": "mobility__mob_knees__couch_stretch",
+       "name": "Couch stretch",
+       "equipment": "Bodyweight",
+       "level": "Beginner",
+       "prescription": "30 s / side",
+       "steps": [
+        "Back knee against wall/couch, shin vertical",
+        "Front foot forward in lunge",
+        "Tuck pelvis, rise tall"
+       ],
+       "cues": [
+        "Squeeze glute",
+        "Gentle"
+       ],
+       "mistakes": [],
+       "primary": [
+        "rectus_femoris",
+        "hip_flexors"
+       ],
+       "secondary": [
+        "j_knee",
+        "j_hip"
+       ],
+       "seconds": 60
+      },
+      {
+       "id": "mobility__mob_knees__spanish_squat_hold",
+       "name": "Spanish squat hold",
+       "equipment": "Heavy band",
+       "level": "Beginner",
+       "prescription": "2 × 30 s",
+       "steps": [
+        "Band behind knees anchored in front",
+        "Sit back with vertical shins",
+        "Hold"
+       ],
+       "cues": [
+        "Knee-friendly quad loading"
+       ],
+       "mistakes": [],
+       "primary": [
+        "vastus_medialis",
+        "vastus_lateralis"
+       ],
+       "secondary": [
+        "j_knee"
+       ],
+       "seconds": 60
+      }
+     ]
+    },
+    {
+     "id": "mobility__mob_ankles",
+     "name": "Ankles & feet",
+     "summary": "Ankle dorsiflexion for squats, lunges and running.",
+     "routine": true,
+     "activities": [
+      {
+       "id": "mobility__mob_ankles__knee_to_wall_ankle_mobilisation",
+       "name": "Knee-to-wall ankle mobilisation",
+       "equipment": "Bodyweight",
+       "level": "Beginner",
+       "prescription": "10 / side",
+       "steps": [
+        "Foot ~10 cm from wall",
+        "Drive knee to touch the wall, heel down",
+        "Move foot back as it gets easier"
+       ],
+       "cues": [
+        "Knee tracks over 2nd toe",
+        "Heel stays down"
+       ],
+       "mistakes": [],
+       "primary": [
+        "soleus",
+        "gastrocnemius"
+       ],
+       "secondary": [
+        "j_ankle"
+       ],
+       "seconds": 60
+      },
+      {
+       "id": "mobility__mob_ankles__ankle_cars",
+       "name": "Ankle CARs",
+       "equipment": "Bodyweight",
+       "level": "Beginner",
+       "prescription": "5 circles each way / side",
+       "steps": [
+        "Lift one foot",
+        "Draw slow full circles with the toes",
+        "Reverse"
+       ],
+       "cues": [
+        "Only the ankle moves"
+       ],
+       "mistakes": [],
+       "primary": [
+        "tibialis",
+        "gastrocnemius"
+       ],
+       "secondary": [
+        "j_ankle"
+       ],
+       "seconds": 45
+      },
+      {
+       "id": "mobility__mob_ankles__toe_yoga_big_toe_stretch",
+       "name": "Toe yoga & big-toe stretch",
+       "equipment": "Bodyweight",
+       "level": "Beginner",
+       "prescription": "10 reps",
+       "steps": [
+        "Stand barefoot",
+        "Lift big toe while others stay down, then reverse",
+        "Finish with big-toe extension stretch"
+       ],
+       "cues": [
+        "Strong arch"
+       ],
+       "mistakes": [],
+       "primary": [
+        "tibialis"
+       ],
+       "secondary": [
+        "j_ankle"
+       ],
+       "seconds": 45
+      }
+     ]
+    },
+    {
+     "id": "mobility__mob_daily",
+     "name": "Daily 10-minute flow",
+     "summary": "A full-body routine for every day — hits all the major joints.",
+     "routine": true,
+     "activities": [
+      {
+       "id": "mobility__mob_daily__cat_cow",
+       "name": "Cat–cow",
+       "equipment": "Bodyweight",
+       "level": "Beginner",
+       "prescription": "10 reps",
+       "steps": [
+        "On hands and knees",
+        "Alternate rounding and arching the spine"
+       ],
+       "cues": [
+        "Slow, breathe"
+       ],
+       "mistakes": [],
+       "primary": [
+        "erectors",
+        "rectus_abdominis"
+       ],
+       "secondary": [
+        "j_thoracic",
+        "j_lumbar"
+       ],
+       "seconds": 60
+      },
+      {
+       "id": "mobility__mob_daily__thread_the_needle",
+       "name": "Thread the needle",
+       "equipment": "Bodyweight",
+       "level": "Beginner",
+       "prescription": "6 / side",
+       "steps": [
+        "On hands and knees",
+        "Reach under, then up to the ceiling"
+       ],
+       "cues": [
+        "Hips stay square"
+       ],
+       "mistakes": [],
+       "primary": [
+        "rhomboids",
+        "obliques"
+       ],
+       "secondary": [
+        "j_thoracic"
+       ],
+       "seconds": 60
+      },
+      {
+       "id": "mobility__mob_daily__world_s_greatest_stretch",
+       "name": "World's greatest stretch",
+       "equipment": "Bodyweight",
+       "level": "Beginner",
+       "prescription": "5 / side",
+       "steps": [
+        "Lunge, hand inside foot",
+        "Rotate and reach up",
+        "Switch"
+       ],
+       "cues": [
+        "Back knee up"
+       ],
+       "mistakes": [],
+       "primary": [
+        "hip_flexors",
+        "adductors",
+        "hams_bf"
+       ],
+       "secondary": [
+        "j_hip",
+        "j_thoracic"
+       ],
+       "seconds": 90
+      },
+      {
+       "id": "mobility__mob_daily__90_90_hip_switches",
+       "name": "90/90 hip switches",
+       "equipment": "Bodyweight",
+       "level": "Beginner",
+       "prescription": "8 / side",
+       "steps": [
+        "Sit 90/90",
+        "Rotate knees side to side"
+       ],
+       "cues": [
+        "Chest tall"
+       ],
+       "mistakes": [],
+       "primary": [
+        "hip_rotators",
+        "glute_med"
+       ],
+       "secondary": [
+        "j_hip"
+       ],
+       "seconds": 60
+      },
+      {
+       "id": "mobility__mob_daily__deep_squat_hold",
+       "name": "Deep squat hold",
+       "equipment": "Bodyweight",
+       "level": "Beginner",
+       "prescription": "60 s",
+       "steps": [
+        "Sit deep in a squat",
+        "Push knees out"
+       ],
+       "cues": [
+        "Heels down"
+       ],
+       "mistakes": [],
+       "primary": [
+        "adductors",
+        "glute_max"
+       ],
+       "secondary": [
+        "j_hip",
+        "j_knee",
+        "j_ankle"
+       ],
+       "seconds": 60
+      },
+      {
+       "id": "mobility__mob_daily__knee_to_wall_ankle_mobilisation",
+       "name": "Knee-to-wall ankle mobilisation",
+       "equipment": "Bodyweight",
+       "level": "Beginner",
+       "prescription": "10 / side",
+       "steps": [
+        "Drive knee over toes to the wall"
+       ],
+       "cues": [
+        "Heel down"
+       ],
+       "mistakes": [],
+       "primary": [
+        "soleus"
+       ],
+       "secondary": [
+        "j_ankle"
+       ],
+       "seconds": 60
+      },
+      {
+       "id": "mobility__mob_daily__wall_slides",
+       "name": "Wall slides",
+       "equipment": "Bodyweight",
+       "level": "Beginner",
+       "prescription": "10 reps",
+       "steps": [
+        "Back against wall",
+        "Slide arms up and down"
+       ],
+       "cues": [
+        "Ribs down"
+       ],
+       "mistakes": [],
+       "primary": [
+        "lower_traps",
+        "serratus"
+       ],
+       "secondary": [
+        "j_shoulder",
+        "j_scapula"
+       ],
+       "seconds": 60
+      },
+      {
+       "id": "mobility__mob_daily__neck_cars",
+       "name": "Neck CARs",
+       "equipment": "Bodyweight",
+       "level": "Beginner",
+       "prescription": "3 / direction",
+       "steps": [
+        "Slow circles with the head"
+       ],
+       "cues": [
+        "Pain-free"
+       ],
+       "mistakes": [],
+       "primary": [
+        "neck"
+       ],
+       "secondary": [
+        "j_cervical"
+       ],
+       "seconds": 45
+      },
+      {
+       "id": "mobility__mob_daily__child_s_pose_breathing",
+       "name": "Child's pose breathing",
+       "equipment": "Bodyweight",
+       "level": "Beginner",
+       "prescription": "6 slow breaths",
+       "steps": [
+        "Sit hips back, arms forward",
+        "Breathe into your back"
+       ],
+       "cues": [
+        "Long exhales"
+       ],
+       "mistakes": [],
+       "primary": [
+        "lats",
+        "erectors"
+       ],
+       "secondary": [
+        "j_lumbar",
+        "j_shoulder"
+       ],
+       "seconds": 60
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "warmup",
+   "name": "Warm-up",
+   "tagline": "Guided routines before you train",
+   "icon": "warmup",
+   "groups": [
+    {
+     "id": "warmup__wu_upper",
+     "name": "Upper body day",
+     "summary": "Raise → mobilise → activate → ramp-up. About 8–10 min before chest, back, shoulder or arm training.",
+     "routine": true,
+     "activities": [
+      {
+       "id": "warmup__wu_upper__light_row_or_bike",
+       "name": "Light row or bike",
+       "equipment": "Rower or bike",
+       "level": "Beginner",
+       "prescription": "3 min easy",
+       "steps": [
+        "Easy pace to raise heart rate and body temperature"
+       ],
+       "cues": [
+        "Should feel warm, not tired"
+       ],
+       "mistakes": [],
+       "primary": [
+        "cardio_system"
+       ],
+       "secondary": [
+        "lats",
+        "quads"
+       ],
+       "seconds": 180
+      },
+      {
+       "id": "warmup__wu_upper__arm_circles",
+       "name": "Arm circles",
+       "equipment": "Bodyweight",
+       "level": "Beginner",
+       "prescription": "10 forward + 10 back",
+       "steps": [
+        "Arms out to the sides",
+        "Small to big circles",
+        "Reverse"
+       ],
+       "cues": [
+        "Relaxed shoulders"
+       ],
+       "mistakes": [],
+       "primary": [
+        "front_delt",
+        "side_delt",
+        "rear_delt"
+       ],
+       "secondary": [
+        "j_shoulder"
+       ],
+       "seconds": 45
+      },
+      {
+       "id": "warmup__wu_upper__band_dislocates",
+       "name": "Band dislocates",
+       "equipment": "Band or stick",
+       "level": "Beginner",
+       "prescription": "10–15 reps",
+       "steps": [
+        "Wide grip band",
+        "Over the head and behind",
+        "Return"
+       ],
+       "cues": [
+        "Straight arms"
+       ],
+       "mistakes": [],
+       "primary": [
+        "rotator_cuff",
+        "rear_delt"
+       ],
+       "secondary": [
+        "j_shoulder"
+       ],
+       "seconds": 45
+      },
+      {
+       "id": "warmup__wu_upper__thread_the_needle",
+       "name": "Thread the needle",
+       "equipment": "Bodyweight",
+       "level": "Beginner",
+       "prescription": "5 / side",
+       "steps": [
+        "On all fours",
+        "Reach under then up"
+       ],
+       "cues": [
+        "Follow hand with eyes"
+       ],
+       "mistakes": [],
+       "primary": [
+        "rhomboids",
+        "obliques"
+       ],
+       "secondary": [
+        "j_thoracic"
+       ],
+       "seconds": 45
+      },
+      {
+       "id": "warmup__wu_upper__band_pull_aparts",
+       "name": "Band pull-aparts",
+       "equipment": "Band",
+       "level": "Beginner",
+       "prescription": "15–20 reps",
+       "steps": [
+        "Hold band at chest height",
+        "Pull apart to chest",
+        "Return slowly"
+       ],
+       "cues": [
+        "Squeeze blades"
+       ],
+       "mistakes": [],
+       "primary": [
+        "rear_delt",
+        "mid_traps",
+        "rhomboids"
+       ],
+       "secondary": [
+        "j_scapula"
+       ],
+       "seconds": 45
+      },
+      {
+       "id": "warmup__wu_upper__scapular_push_ups",
+       "name": "Scapular push-ups",
+       "equipment": "Bodyweight",
+       "level": "Beginner",
+       "prescription": "10 reps",
+       "steps": [
+        "Push-up position",
+        "Let chest sink, then push away"
+       ],
+       "cues": [
+        "Arms straight"
+       ],
+       "mistakes": [],
+       "primary": [
+        "serratus"
+       ],
+       "secondary": [
+        "j_scapula"
+       ],
+       "seconds": 45
+      },
+      {
+       "id": "warmup__wu_upper__band_external_rotation",
+       "name": "Band external rotation",
+       "equipment": "Band",
+       "level": "Beginner",
+       "prescription": "12 / side",
+       "steps": [
+        "Elbow at side",
+        "Rotate out against band"
+       ],
+       "cues": [
+        "Elbow fixed"
+       ],
+       "mistakes": [],
+       "primary": [
+        "rotator_cuff"
+       ],
+       "secondary": [
+        "j_shoulder"
+       ],
+       "seconds": 45
+      },
+      {
+       "id": "warmup__wu_upper__ramp_up_sets_of_first_lift",
+       "name": "Ramp-up sets of first lift",
+       "equipment": "Your first exercise",
+       "level": "Beginner",
+       "prescription": "2 sets: 50% × 8, 70% × 4",
+       "steps": [
+        "Do your first exercise with light weight",
+        "Increase load, fewer reps"
+       ],
+       "cues": [
+        "Don't fatigue yourself"
+       ],
+       "mistakes": [],
+       "primary": [
+        "mid_chest",
+        "lats"
+       ],
+       "secondary": [
+        "j_shoulder",
+        "j_elbow"
+       ],
+       "seconds": 120
+      }
+     ]
+    },
+    {
+     "id": "warmup__wu_lower",
+     "name": "Lower body day",
+     "summary": "About 8–10 min before squats, deadlifts or leg training.",
+     "routine": true,
+     "activities": [
+      {
+       "id": "warmup__wu_lower__easy_bike",
+       "name": "Easy bike",
+       "equipment": "Bike",
+       "level": "Beginner",
+       "prescription": "3 min easy",
+       "steps": [
+        "Spin easily to warm up the legs"
+       ],
+       "cues": [
+        "Light resistance"
+       ],
+       "mistakes": [],
+       "primary": [
+        "cardio_system"
+       ],
+       "secondary": [
+        "quads",
+        "glute_max"
+       ],
+       "seconds": 180
+      },
+      {
+       "id": "warmup__wu_lower__leg_swings_front_back",
+       "name": "Leg swings (front/back)",
+       "equipment": "Bodyweight",
+       "level": "Beginner",
+       "prescription": "10 / leg",
+       "steps": [
+        "Hold support",
+        "Swing leg forward and back"
+       ],
+       "cues": [
+        "Tall torso, relaxed swing"
+       ],
+       "mistakes": [],
+       "primary": [
+        "hip_flexors",
+        "hams_bf",
+        "glute_max"
+       ],
+       "secondary": [
+        "j_hip"
+       ],
+       "seconds": 45
+      },
+      {
+       "id": "warmup__wu_lower__leg_swings_side_to_side",
+       "name": "Leg swings (side to side)",
+       "equipment": "Bodyweight",
+       "level": "Beginner",
+       "prescription": "10 / leg",
+       "steps": [
+        "Face support",
+        "Swing leg across body and out"
+       ],
+       "cues": [
+        "Hips square"
+       ],
+       "mistakes": [],
+       "primary": [
+        "adductors",
+        "glute_med"
+       ],
+       "secondary": [
+        "j_hip"
+       ],
+       "seconds": 45
+      },
+      {
+       "id": "warmup__wu_lower__world_s_greatest_stretch",
+       "name": "World's greatest stretch",
+       "equipment": "Bodyweight",
+       "level": "Beginner",
+       "prescription": "4 / side",
+       "steps": [
+        "Lunge, rotate, reach up"
+       ],
+       "cues": [
+        "Back knee off floor"
+       ],
+       "mistakes": [],
+       "primary": [
+        "hip_flexors",
+        "adductors",
+        "hams_bf"
+       ],
+       "secondary": [
+        "j_hip",
+        "j_thoracic"
+       ],
+       "seconds": 60
+      },
+      {
+       "id": "warmup__wu_lower__knee_to_wall_ankle_mobilisation",
+       "name": "Knee-to-wall ankle mobilisation",
+       "equipment": "Bodyweight",
+       "level": "Beginner",
+       "prescription": "8 / side",
+       "steps": [
+        "Drive knee to the wall, heel down"
+       ],
+       "cues": [
+        "Knee over toes"
+       ],
+       "mistakes": [],
+       "primary": [
+        "soleus"
+       ],
+       "secondary": [
+        "j_ankle"
+       ],
+       "seconds": 45
+      },
+      {
+       "id": "warmup__wu_lower__glute_bridges",
+       "name": "Glute bridges",
+       "equipment": "Bodyweight",
+       "level": "Beginner",
+       "prescription": "15 reps",
+       "steps": [
+        "Lie on back",
+        "Drive hips up, squeeze glutes"
+       ],
+       "cues": [
+        "Ribs down"
+       ],
+       "mistakes": [],
+       "primary": [
+        "glute_max"
+       ],
+       "secondary": [
+        "hams_bf",
+        "j_hip"
+       ],
+       "seconds": 45
+      },
+      {
+       "id": "warmup__wu_lower__banded_lateral_walk",
+       "name": "Banded lateral walk",
+       "equipment": "Mini band",
+       "level": "Beginner",
+       "prescription": "10 steps each way",
+       "steps": [
+        "Band above knees",
+        "Step sideways staying low"
+       ],
+       "cues": [
+        "Knees out"
+       ],
+       "mistakes": [],
+       "primary": [
+        "glute_med"
+       ],
+       "secondary": [
+        "j_hip",
+        "j_knee"
+       ],
+       "seconds": 45
+      },
+      {
+       "id": "warmup__wu_lower__bodyweight_squats",
+       "name": "Bodyweight squats",
+       "equipment": "Bodyweight",
+       "level": "Beginner",
+       "prescription": "10–15 reps",
+       "steps": [
+        "Feet shoulder width",
+        "Squat deep, stand up"
+       ],
+       "cues": [
+        "Heels down, chest up"
+       ],
+       "mistakes": [],
+       "primary": [
+        "vastus_lateralis",
+        "vastus_medialis",
+        "glute_max"
+       ],
+       "secondary": [
+        "j_hip",
+        "j_knee",
+        "j_ankle"
+       ],
+       "seconds": 45
+      },
+      {
+       "id": "warmup__wu_lower__ramp_up_sets_of_first_lift",
+       "name": "Ramp-up sets of first lift",
+       "equipment": "Your first exercise",
+       "level": "Beginner",
+       "prescription": "2–3 sets: bar × 8, 50% × 5, 70% × 3",
+       "steps": [
+        "Build up to your working weight gradually"
+       ],
+       "cues": [
+        "Smooth reps"
+       ],
+       "mistakes": [],
+       "primary": [
+        "glute_max",
+        "vastus_lateralis"
+       ],
+       "secondary": [
+        "j_hip",
+        "j_knee"
+       ],
+       "seconds": 120
+      }
+     ]
+    },
+    {
+     "id": "warmup__wu_full",
+     "name": "Full body",
+     "summary": "About 7 min before a full-body or circuit session.",
+     "routine": true,
+     "activities": [
+      {
+       "id": "warmup__wu_full__jumping_jacks",
+       "name": "Jumping jacks",
+       "equipment": "Bodyweight",
+       "level": "Beginner",
+       "prescription": "60 s",
+       "steps": [
+        "Jump feet out and arms up",
+        "Return"
+       ],
+       "cues": [
+        "Light on the feet"
+       ],
+       "mistakes": [],
+       "primary": [
+        "cardio_system"
+       ],
+       "secondary": [
+        "gastrocnemius",
+        "side_delt",
+        "j_ankle",
+        "j_shoulder"
+       ],
+       "seconds": 60
+      },
+      {
+       "id": "warmup__wu_full__inchworms",
+       "name": "Inchworms",
+       "equipment": "Bodyweight",
+       "level": "Beginner",
+       "prescription": "5 reps",
+       "steps": [
+        "Fold forward, walk hands out to a plank",
+        "Walk feet to hands"
+       ],
+       "cues": [
+        "Soft knees if hamstrings are tight"
+       ],
+       "mistakes": [],
+       "primary": [
+        "hams_bf",
+        "tva"
+       ],
+       "secondary": [
+        "front_delt",
+        "j_shoulder",
+        "j_hip"
+       ],
+       "seconds": 60
+      },
+      {
+       "id": "warmup__wu_full__world_s_greatest_stretch",
+       "name": "World's greatest stretch",
+       "equipment": "Bodyweight",
+       "level": "Beginner",
+       "prescription": "3 / side",
+       "steps": [
+        "Lunge, rotate, reach up"
+       ],
+       "cues": [
+        "Smooth"
+       ],
+       "mistakes": [],
+       "primary": [
+        "hip_flexors",
+        "adductors"
+       ],
+       "secondary": [
+        "j_hip",
+        "j_thoracic"
+       ],
+       "seconds": 60
+      },
+      {
+       "id": "warmup__wu_full__arm_circles",
+       "name": "Arm circles",
+       "equipment": "Bodyweight",
+       "level": "Beginner",
+       "prescription": "10 each way",
+       "steps": [
+        "Small to big circles"
+       ],
+       "cues": [
+        "Relaxed"
+       ],
+       "mistakes": [],
+       "primary": [
+        "front_delt",
+        "side_delt"
+       ],
+       "secondary": [
+        "j_shoulder"
+       ],
+       "seconds": 30
+      },
+      {
+       "id": "warmup__wu_full__glute_bridges",
+       "name": "Glute bridges",
+       "equipment": "Bodyweight",
+       "level": "Beginner",
+       "prescription": "12 reps",
+       "steps": [
+        "Drive hips up"
+       ],
+       "cues": [
+        "Squeeze glutes"
+       ],
+       "mistakes": [],
+       "primary": [
+        "glute_max"
+       ],
+       "secondary": [
+        "j_hip"
+       ],
+       "seconds": 45
+      },
+      {
+       "id": "warmup__wu_full__bodyweight_squats",
+       "name": "Bodyweight squats",
+       "equipment": "Bodyweight",
+       "level": "Beginner",
+       "prescription": "10 reps",
+       "steps": [
+        "Squat deep, stand tall"
+       ],
+       "cues": [
+        "Heels down"
+       ],
+       "mistakes": [],
+       "primary": [
+        "vastus_lateralis",
+        "glute_max"
+       ],
+       "secondary": [
+        "j_knee",
+        "j_hip",
+        "j_ankle"
+       ],
+       "seconds": 45
+      },
+      {
+       "id": "warmup__wu_full__push_ups_easy",
+       "name": "Push-ups (easy)",
+       "equipment": "Bodyweight",
+       "level": "Beginner",
+       "prescription": "8 reps",
+       "steps": [
+        "Easy push-ups or knee push-ups"
+       ],
+       "cues": [
+        "Full range"
+       ],
+       "mistakes": [],
+       "primary": [
+        "mid_chest",
+        "triceps_lateral"
+       ],
+       "secondary": [
+        "j_shoulder",
+        "j_elbow"
+       ],
+       "seconds": 45
+      }
+     ]
+    },
+    {
+     "id": "warmup__wu_run",
+     "name": "Running & cardio",
+     "summary": "About 8 min before runs, intervals or sports.",
+     "routine": true,
+     "activities": [
+      {
+       "id": "warmup__wu_run__brisk_walk_easy_jog",
+       "name": "Brisk walk / easy jog",
+       "equipment": "Outdoors or treadmill",
+       "level": "Beginner",
+       "prescription": "3 min",
+       "steps": [
+        "Walk briskly or jog very easily"
+       ],
+       "cues": [
+        "Gradual build"
+       ],
+       "mistakes": [],
+       "primary": [
+        "cardio_system"
+       ],
+       "secondary": [
+        "gastrocnemius",
+        "glute_max"
+       ],
+       "seconds": 180
+      },
+      {
+       "id": "warmup__wu_run__leg_swings_front_back",
+       "name": "Leg swings (front/back)",
+       "equipment": "Bodyweight",
+       "level": "Beginner",
+       "prescription": "10 / leg",
+       "steps": [
+        "Swing leg forward and back"
+       ],
+       "cues": [
+        "Relaxed"
+       ],
+       "mistakes": [],
+       "primary": [
+        "hip_flexors",
+        "hams_bf"
+       ],
+       "secondary": [
+        "j_hip"
+       ],
+       "seconds": 45
+      },
+      {
+       "id": "warmup__wu_run__walking_lunges_with_reach",
+       "name": "Walking lunges with reach",
+       "equipment": "Bodyweight",
+       "level": "Beginner",
+       "prescription": "6 / side",
+       "steps": [
+        "Lunge forward, reach arms overhead"
+       ],
+       "cues": [
+        "Tall torso"
+       ],
+       "mistakes": [],
+       "primary": [
+        "hip_flexors",
+        "glute_max",
+        "vastus_lateralis"
+       ],
+       "secondary": [
+        "j_hip",
+        "j_knee"
+       ],
+       "seconds": 45
+      },
+      {
+       "id": "warmup__wu_run__a_skips",
+       "name": "A-skips",
+       "equipment": "Bodyweight",
+       "level": "Beginner",
+       "prescription": "2 × 15 m",
+       "steps": [
+        "Skip, driving one knee up to hip height",
+        "Land on the ball of the foot"
+       ],
+       "cues": [
+        "Arms opposite to legs"
+       ],
+       "mistakes": [],
+       "primary": [
+        "hip_flexors",
+        "gastrocnemius"
+       ],
+       "secondary": [
+        "j_hip",
+        "j_ankle"
+       ],
+       "seconds": 30
+      },
+      {
+       "id": "warmup__wu_run__high_knees",
+       "name": "High knees",
+       "equipment": "Bodyweight",
+       "level": "Beginner",
+       "prescription": "2 × 15 m",
+       "steps": [
+        "Quick steps driving knees high"
+       ],
+       "cues": [
+        "Stay tall"
+       ],
+       "mistakes": [],
+       "primary": [
+        "hip_flexors",
+        "rectus_femoris"
+       ],
+       "secondary": [
+        "j_hip"
+       ],
+       "seconds": 30
+      },
+      {
+       "id": "warmup__wu_run__butt_kicks",
+       "name": "Butt kicks",
+       "equipment": "Bodyweight",
+       "level": "Beginner",
+       "prescription": "2 × 15 m",
+       "steps": [
+        "Quick steps kicking heels toward glutes"
+       ],
+       "cues": [
+        "Light and quick"
+       ],
+       "mistakes": [],
+       "primary": [
+        "hams_bf",
+        "hams_medial"
+       ],
+       "secondary": [
+        "j_knee"
+       ],
+       "seconds": 30
+      },
+      {
+       "id": "warmup__wu_run__ankle_hops",
+       "name": "Ankle hops",
+       "equipment": "Bodyweight",
+       "level": "Beginner",
+       "prescription": "2 × 15 hops",
+       "steps": [
+        "Small quick bounces on the balls of the feet"
+       ],
+       "cues": [
+        "Stiff ankles, springy"
+       ],
+       "mistakes": [],
+       "primary": [
+        "gastrocnemius",
+        "soleus"
+       ],
+       "secondary": [
+        "j_ankle"
+       ],
+       "seconds": 30
+      },
+      {
+       "id": "warmup__wu_run__strides",
+       "name": "Strides",
+       "equipment": "Bodyweight",
+       "level": "Beginner",
+       "prescription": "3 × 15 s at ~80% speed",
+       "steps": [
+        "Accelerate smoothly to fast-but-relaxed",
+        "Walk back"
+       ],
+       "cues": [
+        "Relaxed face and shoulders"
+       ],
+       "mistakes": [],
+       "primary": [
+        "glute_max",
+        "hams_bf",
+        "hip_flexors",
+        "cardio_system"
+       ],
+       "secondary": [
+        "j_hip",
+        "j_knee",
+        "j_ankle"
+       ],
+       "seconds": 60
+      }
+     ]
+    },
+    {
+     "id": "warmup__wu_quick",
+     "name": "Quick 5-minute warm-up",
+     "summary": "When you're short on time.",
+     "routine": true,
+     "activities": [
+      {
+       "id": "warmup__wu_quick__jumping_jacks",
+       "name": "Jumping jacks",
+       "equipment": "Bodyweight",
+       "level": "Beginner",
+       "prescription": "60 s",
+       "steps": [
+        "Jump feet out, arms up"
+       ],
+       "cues": [
+        "Easy pace"
+       ],
+       "mistakes": [],
+       "primary": [
+        "cardio_system"
+       ],
+       "secondary": [
+        "j_ankle",
+        "j_shoulder"
+       ],
+       "seconds": 60
+      },
+      {
+       "id": "warmup__wu_quick__arm_circles",
+       "name": "Arm circles",
+       "equipment": "Bodyweight",
+       "level": "Beginner",
+       "prescription": "10 each way",
+       "steps": [
+        "Small to big circles"
+       ],
+       "cues": [
+        "Relaxed"
+       ],
+       "mistakes": [],
+       "primary": [
+        "front_delt",
+        "side_delt"
+       ],
+       "secondary": [
+        "j_shoulder"
+       ],
+       "seconds": 30
+      },
+      {
+       "id": "warmup__wu_quick__leg_swings",
+       "name": "Leg swings",
+       "equipment": "Bodyweight",
+       "level": "Beginner",
+       "prescription": "10 / leg each direction",
+       "steps": [
+        "Front-back, then side-to-side"
+       ],
+       "cues": [
+        "Hold support"
+       ],
+       "mistakes": [],
+       "primary": [
+        "hip_flexors",
+        "hams_bf",
+        "adductors"
+       ],
+       "secondary": [
+        "j_hip"
+       ],
+       "seconds": 60
+      },
+      {
+       "id": "warmup__wu_quick__inchworms",
+       "name": "Inchworms",
+       "equipment": "Bodyweight",
+       "level": "Beginner",
+       "prescription": "4 reps",
+       "steps": [
+        "Walk hands out to plank and back"
+       ],
+       "cues": [
+        "Smooth"
+       ],
+       "mistakes": [],
+       "primary": [
+        "hams_bf",
+        "tva"
+       ],
+       "secondary": [
+        "j_hip",
+        "j_shoulder"
+       ],
+       "seconds": 60
+      },
+      {
+       "id": "warmup__wu_quick__bodyweight_squats",
+       "name": "Bodyweight squats",
+       "equipment": "Bodyweight",
+       "level": "Beginner",
+       "prescription": "10 reps",
+       "steps": [
+        "Deep squats"
+       ],
+       "cues": [
+        "Heels down"
+       ],
+       "mistakes": [],
+       "primary": [
+        "glute_max",
+        "vastus_lateralis"
+       ],
+       "secondary": [
+        "j_knee",
+        "j_hip"
+       ],
+       "seconds": 45
+      },
+      {
+       "id": "warmup__wu_quick__glute_bridges",
+       "name": "Glute bridges",
+       "equipment": "Bodyweight",
+       "level": "Beginner",
+       "prescription": "12 reps",
+       "steps": [
+        "Drive hips up"
+       ],
+       "cues": [
+        "Squeeze"
+       ],
+       "mistakes": [],
+       "primary": [
+        "glute_max"
+       ],
+       "secondary": [
+        "j_hip"
+       ],
+       "seconds": 45
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "cooldown",
+   "name": "Cool-down",
+   "tagline": "Stretch, breathe and recover",
+   "icon": "cooldown",
+   "groups": [
+    {
+     "id": "cooldown__cd_upper",
+     "name": "After upper body",
+     "summary": "About 8 min. Bring heart rate down, then stretch chest, shoulders, back and arms.",
+     "routine": true,
+     "activities": [
+      {
+       "id": "cooldown__cd_upper__easy_walk",
+       "name": "Easy walk",
+       "equipment": "None",
+       "level": "Beginner",
+       "prescription": "3 min",
+       "steps": [
+        "Walk slowly and breathe deeply"
+       ],
+       "cues": [
+        "Let heart rate drop"
+       ],
+       "mistakes": [],
+       "primary": [
+        "cardio_system"
+       ],
+       "secondary": [],
+       "seconds": 180
+      },
+      {
+       "id": "cooldown__cd_upper__doorway_pec_stretch",
+       "name": "Doorway pec stretch",
+       "equipment": "Doorway",
+       "level": "Beginner",
+       "prescription": "30 s / side",
+       "steps": [
+        "Forearm on door frame, elbow at shoulder height",
+        "Step through gently"
+       ],
+       "cues": [
+        "Gentle stretch, no pain"
+       ],
+       "mistakes": [],
+       "primary": [
+        "mid_chest",
+        "upper_chest",
+        "front_delt"
+       ],
+       "secondary": [
+        "j_shoulder"
+       ],
+       "seconds": 60
+      },
+      {
+       "id": "cooldown__cd_upper__cross_body_shoulder_stretch",
+       "name": "Cross-body shoulder stretch",
+       "equipment": "Bodyweight",
+       "level": "Beginner",
+       "prescription": "30 s / side",
+       "steps": [
+        "Pull one arm across the chest"
+       ],
+       "cues": [
+        "Shoulder down"
+       ],
+       "mistakes": [],
+       "primary": [
+        "rear_delt"
+       ],
+       "secondary": [
+        "rhomboids",
+        "j_shoulder"
+       ],
+       "seconds": 60
+      },
+      {
+       "id": "cooldown__cd_upper__overhead_triceps_stretch",
+       "name": "Overhead triceps stretch",
+       "equipment": "Bodyweight",
+       "level": "Beginner",
+       "prescription": "30 s / side",
+       "steps": [
+        "Reach hand down your back",
+        "Gently push elbow with other hand"
+       ],
+       "cues": [
+        "Stand tall"
+       ],
+       "mistakes": [],
+       "primary": [
+        "triceps_long"
+       ],
+       "secondary": [
+        "lats",
+        "j_shoulder",
+        "j_elbow"
+       ],
+       "seconds": 60
+      },
+      {
+       "id": "cooldown__cd_upper__biceps_wall_stretch",
+       "name": "Biceps wall stretch",
+       "equipment": "Wall",
+       "level": "Beginner",
+       "prescription": "30 s / side",
+       "steps": [
+        "Palm on wall behind you at shoulder height, thumb up",
+        "Turn body away"
+       ],
+       "cues": [
+        "Gentle"
+       ],
+       "mistakes": [],
+       "primary": [
+        "biceps_long",
+        "biceps_short"
+       ],
+       "secondary": [
+        "front_delt",
+        "j_shoulder",
+        "j_elbow"
+       ],
+       "seconds": 60
+      },
+      {
+       "id": "cooldown__cd_upper__child_s_pose",
+       "name": "Child's pose",
+       "equipment": "Bodyweight",
+       "level": "Beginner",
+       "prescription": "60 s",
+       "steps": [
+        "Sit hips back, arms long"
+       ],
+       "cues": [
+        "Breathe into the back"
+       ],
+       "mistakes": [],
+       "primary": [
+        "lats",
+        "erectors"
+       ],
+       "secondary": [
+        "j_shoulder",
+        "j_lumbar"
+       ],
+       "seconds": 60
+      },
+      {
+       "id": "cooldown__cd_upper__wrist_flexor_extensor_stretch",
+       "name": "Wrist flexor & extensor stretch",
+       "equipment": "Bodyweight",
+       "level": "Beginner",
+       "prescription": "15 s each, both arms",
+       "steps": [
+        "Arm straight, gently pull fingers back, then down"
+       ],
+       "cues": [
+        "Gentle"
+       ],
+       "mistakes": [],
+       "primary": [
+        "forearm_flexors",
+        "forearm_extensors"
+       ],
+       "secondary": [
+        "j_wrist",
+        "j_elbow"
+       ],
+       "seconds": 60
+      },
+      {
+       "id": "cooldown__cd_upper__box_breathing",
+       "name": "Box breathing",
+       "equipment": "Bodyweight",
+       "level": "Beginner",
+       "prescription": "4 rounds",
+       "steps": [
+        "Inhale 4 s",
+        "Hold 4 s",
+        "Exhale 4 s",
+        "Hold 4 s"
+       ],
+       "cues": [
+        "Calms the nervous system"
+       ],
+       "mistakes": [],
+       "primary": [
+        "tva"
+       ],
+       "secondary": [],
+       "seconds": 60
+      }
+     ]
+    },
+    {
+     "id": "cooldown__cd_lower",
+     "name": "After lower body",
+     "summary": "About 9 min. Stretch quads, hamstrings, glutes, hips and calves.",
+     "routine": true,
+     "activities": [
+      {
+       "id": "cooldown__cd_lower__easy_walk_or_spin",
+       "name": "Easy walk or spin",
+       "equipment": "None",
+       "level": "Beginner",
+       "prescription": "3 min",
+       "steps": [
+        "Walk or spin very easily"
+       ],
+       "cues": [
+        "Let heart rate drop"
+       ],
+       "mistakes": [],
+       "primary": [
+        "cardio_system"
+       ],
+       "secondary": [],
+       "seconds": 180
+      },
+      {
+       "id": "cooldown__cd_lower__half_kneeling_hip_flexor_stretch",
+       "name": "Half-kneeling hip flexor stretch",
+       "equipment": "Bodyweight",
+       "level": "Beginner",
+       "prescription": "30 s / side",
+       "steps": [
+        "Kneel, tuck pelvis, squeeze glute"
+       ],
+       "cues": [
+        "Small tilt"
+       ],
+       "mistakes": [],
+       "primary": [
+        "hip_flexors",
+        "rectus_femoris"
+       ],
+       "secondary": [
+        "j_hip"
+       ],
+       "seconds": 60
+      },
+      {
+       "id": "cooldown__cd_lower__standing_quad_stretch",
+       "name": "Standing quad stretch",
+       "equipment": "Bodyweight",
+       "level": "Beginner",
+       "prescription": "30 s / side",
+       "steps": [
+        "Hold ankle behind you",
+        "Knees together, hips forward"
+       ],
+       "cues": [
+        "Hold support"
+       ],
+       "mistakes": [],
+       "primary": [
+        "rectus_femoris",
+        "vastus_lateralis"
+       ],
+       "secondary": [
+        "j_knee"
+       ],
+       "seconds": 60
+      },
+      {
+       "id": "cooldown__cd_lower__seated_hamstring_stretch",
+       "name": "Seated hamstring stretch",
+       "equipment": "Bodyweight",
+       "level": "Beginner",
+       "prescription": "30 s / side",
+       "steps": [
+        "Sit, one leg straight",
+        "Hinge forward from the hips"
+       ],
+       "cues": [
+        "Flat back"
+       ],
+       "mistakes": [],
+       "primary": [
+        "hams_bf",
+        "hams_medial"
+       ],
+       "secondary": [
+        "gastrocnemius",
+        "j_hip",
+        "j_knee"
+       ],
+       "seconds": 60
+      },
+      {
+       "id": "cooldown__cd_lower__figure_4_stretch",
+       "name": "Figure-4 stretch",
+       "equipment": "Bodyweight",
+       "level": "Beginner",
+       "prescription": "30 s / side",
+       "steps": [
+        "Lie on back, ankle over opposite knee",
+        "Pull thigh toward chest"
+       ],
+       "cues": [
+        "Relax shoulders"
+       ],
+       "mistakes": [],
+       "primary": [
+        "glute_max",
+        "hip_rotators"
+       ],
+       "secondary": [
+        "j_hip"
+       ],
+       "seconds": 60
+      },
+      {
+       "id": "cooldown__cd_lower__butterfly_stretch",
+       "name": "Butterfly stretch",
+       "equipment": "Bodyweight",
+       "level": "Beginner",
+       "prescription": "45 s",
+       "steps": [
+        "Sit, soles together",
+        "Let knees fall out"
+       ],
+       "cues": [
+        "Tall spine"
+       ],
+       "mistakes": [],
+       "primary": [
+        "adductors"
+       ],
+       "secondary": [
+        "j_hip"
+       ],
+       "seconds": 45
+      },
+      {
+       "id": "cooldown__cd_lower__wall_calf_stretch",
+       "name": "Wall calf stretch",
+       "equipment": "Wall",
+       "level": "Beginner",
+       "prescription": "15 s straight + 15 s bent knee / side",
+       "steps": [
+        "Hands on wall, back leg straight (gastrocnemius)",
+        "Then bend back knee (soleus)"
+       ],
+       "cues": [
+        "Heel down"
+       ],
+       "mistakes": [],
+       "primary": [
+        "gastrocnemius",
+        "soleus"
+       ],
+       "secondary": [
+        "j_ankle"
+       ],
+       "seconds": 60
+      },
+      {
+       "id": "cooldown__cd_lower__diaphragmatic_breathing",
+       "name": "Diaphragmatic breathing",
+       "equipment": "Bodyweight",
+       "level": "Beginner",
+       "prescription": "6–8 slow breaths",
+       "steps": [
+        "Lie on back, hand on belly",
+        "Breathe in through nose, belly rises",
+        "Long exhale"
+       ],
+       "cues": [
+        "Exhale longer than inhale"
+       ],
+       "mistakes": [],
+       "primary": [
+        "tva"
+       ],
+       "secondary": [],
+       "seconds": 60
+      }
+     ]
+    },
+    {
+     "id": "cooldown__cd_run",
+     "name": "After running & cardio",
+     "summary": "About 8 min. Flush the legs and restore range.",
+     "routine": true,
+     "activities": [
+      {
+       "id": "cooldown__cd_run__walk",
+       "name": "Walk",
+       "equipment": "None",
+       "level": "Beginner",
+       "prescription": "4 min",
+       "steps": [
+        "Walk until breathing is normal"
+       ],
+       "cues": [
+        "Gradual slow-down"
+       ],
+       "mistakes": [],
+       "primary": [
+        "cardio_system"
+       ],
+       "secondary": [],
+       "seconds": 240
+      },
+      {
+       "id": "cooldown__cd_run__standing_quad_stretch",
+       "name": "Standing quad stretch",
+       "equipment": "Bodyweight",
+       "level": "Beginner",
+       "prescription": "20 s / side",
+       "steps": [
+        "Hold ankle behind you"
+       ],
+       "cues": [
+        "Knees together"
+       ],
+       "mistakes": [],
+       "primary": [
+        "rectus_femoris"
+       ],
+       "secondary": [
+        "j_knee"
+       ],
+       "seconds": 45
+      },
+      {
+       "id": "cooldown__cd_run__wall_calf_stretch",
+       "name": "Wall calf stretch",
+       "equipment": "Bodyweight",
+       "level": "Beginner",
+       "prescription": "15 s straight + 15 s bent / side",
+       "steps": [
+        "Straight then bent back knee"
+       ],
+       "cues": [
+        "Heel down"
+       ],
+       "mistakes": [],
+       "primary": [
+        "gastrocnemius",
+        "soleus"
+       ],
+       "secondary": [
+        "j_ankle"
+       ],
+       "seconds": 60
+      },
+      {
+       "id": "cooldown__cd_run__standing_hamstring_stretch",
+       "name": "Standing hamstring stretch",
+       "equipment": "Bodyweight",
+       "level": "Beginner",
+       "prescription": "20 s / side",
+       "steps": [
+        "Heel on low step, hinge forward"
+       ],
+       "cues": [
+        "Flat back"
+       ],
+       "mistakes": [],
+       "primary": [
+        "hams_bf",
+        "hams_medial"
+       ],
+       "secondary": [
+        "j_hip"
+       ],
+       "seconds": 45
+      },
+      {
+       "id": "cooldown__cd_run__half_kneeling_hip_flexor_stretch",
+       "name": "Half-kneeling hip flexor stretch",
+       "equipment": "Bodyweight",
+       "level": "Beginner",
+       "prescription": "30 s / side",
+       "steps": [
+        "Kneel, tuck pelvis"
+       ],
+       "cues": [
+        "Squeeze glute"
+       ],
+       "mistakes": [],
+       "primary": [
+        "hip_flexors"
+       ],
+       "secondary": [
+        "j_hip"
+       ],
+       "seconds": 60
+      },
+      {
+       "id": "cooldown__cd_run__figure_4_stretch",
+       "name": "Figure-4 stretch",
+       "equipment": "Bodyweight",
+       "level": "Beginner",
+       "prescription": "30 s / side",
+       "steps": [
+        "Ankle over knee, pull thigh in"
+       ],
+       "cues": [
+        "Relax"
+       ],
+       "mistakes": [],
+       "primary": [
+        "glute_max",
+        "hip_rotators"
+       ],
+       "secondary": [
+        "j_hip"
+       ],
+       "seconds": 60
+      }
+     ]
+    },
+    {
+     "id": "cooldown__cd_recovery",
+     "name": "Full-body recovery & relax",
+     "summary": "About 10 min on rest days or before bed.",
+     "routine": true,
+     "activities": [
+      {
+       "id": "cooldown__cd_recovery__foam_roll_quads_it_band_area",
+       "name": "Foam roll quads & IT band area",
+       "equipment": "Foam roller",
+       "level": "Beginner",
+       "prescription": "45 s / side",
+       "steps": [
+        "Roll slowly from hip to above knee"
+       ],
+       "cues": [
+        "Pause on tight spots"
+       ],
+       "mistakes": [],
+       "primary": [
+        "vastus_lateralis",
+        "rectus_femoris"
+       ],
+       "secondary": [],
+       "seconds": 90
+      },
+      {
+       "id": "cooldown__cd_recovery__foam_roll_upper_back",
+       "name": "Foam roll upper back",
+       "equipment": "Foam roller",
+       "level": "Beginner",
+       "prescription": "60 s",
+       "steps": [
+        "Roller across mid-back",
+        "Roll from mid to upper back"
+       ],
+       "cues": [
+        "Support head"
+       ],
+       "mistakes": [],
+       "primary": [
+        "rhomboids",
+        "mid_traps",
+        "erectors"
+       ],
+       "secondary": [
+        "j_thoracic"
+       ],
+       "seconds": 60
+      },
+      {
+       "id": "cooldown__cd_recovery__foam_roll_lats",
+       "name": "Foam roll lats",
+       "equipment": "Foam roller",
+       "level": "Beginner",
+       "prescription": "30 s / side",
+       "steps": [
+        "Lie on side, roller under armpit",
+        "Roll down along the ribs"
+       ],
+       "cues": [
+        "Small movements"
+       ],
+       "mistakes": [],
+       "primary": [
+        "lats"
+       ],
+       "secondary": [
+        "j_shoulder"
+       ],
+       "seconds": 60
+      },
+      {
+       "id": "cooldown__cd_recovery__supine_twist",
+       "name": "Supine twist",
+       "equipment": "Bodyweight",
+       "level": "Beginner",
+       "prescription": "30 s / side",
+       "steps": [
+        "Lie on back, drop knees to one side",
+        "Arms out wide"
+       ],
+       "cues": [
+        "Shoulders stay down"
+       ],
+       "mistakes": [],
+       "primary": [
+        "obliques",
+        "erectors"
+       ],
+       "secondary": [
+        "j_lumbar",
+        "j_thoracic"
+       ],
+       "seconds": 60
+      },
+      {
+       "id": "cooldown__cd_recovery__happy_baby",
+       "name": "Happy baby",
+       "equipment": "Bodyweight",
+       "level": "Beginner",
+       "prescription": "45 s",
+       "steps": [
+        "Lie on back, hold outside of feet",
+        "Knees toward armpits"
+       ],
+       "cues": [
+        "Gentle rocking"
+       ],
+       "mistakes": [],
+       "primary": [
+        "adductors",
+        "glute_max"
+       ],
+       "secondary": [
+        "j_hip"
+       ],
+       "seconds": 45
+      },
+      {
+       "id": "cooldown__cd_recovery__legs_up_the_wall",
+       "name": "Legs up the wall",
+       "equipment": "Wall",
+       "level": "Beginner",
+       "prescription": "2 min",
+       "steps": [
+        "Lie with legs resting up a wall",
+        "Relax completely"
+       ],
+       "cues": [
+        "Slow breathing"
+       ],
+       "mistakes": [],
+       "primary": [
+        "hams_bf"
+       ],
+       "secondary": [],
+       "seconds": 120
+      },
+      {
+       "id": "cooldown__cd_recovery__box_breathing",
+       "name": "Box breathing",
+       "equipment": "Bodyweight",
+       "level": "Beginner",
+       "prescription": "6 rounds",
+       "steps": [
+        "Inhale 4",
+        "Hold 4",
+        "Exhale 4",
+        "Hold 4"
+       ],
+       "cues": [
+        "Relaxed jaw and shoulders"
+       ],
+       "mistakes": [],
+       "primary": [
+        "tva"
+       ],
+       "secondary": [],
+       "seconds": 90
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}
