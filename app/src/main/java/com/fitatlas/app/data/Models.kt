@@ -56,6 +56,12 @@ data class Exercise(
     val secondary: List<String> = emptyList(),
     val seconds: Int? = null,
     val plan: List<PlanStep> = emptyList(),
+    /** Animation pattern id (see ui/anim/AnimationPatterns). */
+    val anim: String = "breathing",
+    /** Equipment tags: barbell, dumbbell, kettlebell, cable, machine, band, bar, bench, bodyweight, gym, pool, bike… */
+    val equip: List<String> = emptyList(),
+    /** Multi-joint lift (used to order plan sessions and pick rep ranges). */
+    val compound: Boolean = false,
 )
 
 @Serializable

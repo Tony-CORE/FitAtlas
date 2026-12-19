@@ -1,6 +1,12 @@
 import json, re, sys
 from content_strength import STRENGTH
 from content_other import CARDIO, MOBILITY, WARMUP, COOLDOWN
+from content_v2 import EXTRA_STRENGTH, RACE_GROUPS, equip_tags, is_compound, anim_for
+
+# merge v2 home exercises into their sub-muscles
+for g in STRENGTH:
+    for t in g.get('targets', []):
+        t['activities'].extend(EXTRA_STRENGTH.get((g['id'], t['id']), []))
 
 BP = {}
 def bp(type_, pairs):
@@ -31,6 +37,7 @@ CATEGORIES = [
     ("mobility", "Mobility", "Joint-by-joint drills and daily flows", "mobility", MOBILITY),
     ("warmup", "Warm-up", "Guided routines before you train", "warmup", WARMUP),
     ("cooldown", "Cool-down", "Stretch, breathe and recover", "cooldown", COOLDOWN),
+    ("race", "Endurance & Race", "Run, bike, swim, bricks and HYROX", "race", RACE_GROUPS),
 ]
 
 def slug(s):
@@ -39,8 +46,11 @@ def slug(s):
 used = set()
 errors = []
 
-def fix(acts, prefix):
+def fix(acts, prefix, cid):
     for a in acts:
+        a["equip"] = equip_tags(a["equipment"])
+        a["compound"] = cid == "strength" and is_compound(a["name"])
+        a["anim"] = anim_for(a["name"], cid, a["equip"])
         base = f"{prefix}__{slug(a['name'])}"
         i, aid = 2, base
         while aid in used:
@@ -66,16 +76,19 @@ for cid, name, tagline, icon, groups in CATEGORIES:
         g["id"] = g_id
         for t in g.get("targets", []):
             t["id"] = f"{g_id}__{t['id']}"
-            fix(t["activities"], t["id"]); total += len(t["activities"])
+            fix(t["activities"], t["id"], cid); total += len(t["activities"])
         if g.get("activities"):
-            fix(g["activities"], g_id); total += len(g["activities"])
+            fix(g["activities"], g_id, cid); total += len(g["activities"])
     cats.append(dict(id=cid, name=name, tagline=tagline, icon=icon, groups=groups))
 
 if errors:
     print("\n".join(errors)); sys.exit(1)
 
-out = dict(version=1, bodyParts=[dict(id=k, name=v[0], type=v[1]) for k, v in BP.items()], categories=cats)
+out = dict(version=2, bodyParts=[dict(id=k, name=v[0], type=v[1]) for k, v in BP.items()], categories=cats)
 path = sys.argv[1]
 with open(path, "w", encoding="utf-8") as f:
     json.dump(out, f, ensure_ascii=False, indent=1)
+import collections
+anims = collections.Counter(a["anim"] for c in cats for g in c["groups"] for a in g.get("activities", []) + [x for t in g.get("targets", []) for x in t["activities"]])
+print("anims:", dict(anims))
 print("activities:", total, "groups:", sum(len(c["groups"]) for c in cats))

@@ -2,11 +2,11 @@ package com.fitatlas.app.ui
 
 import androidx.compose.foundation.layout.padding
 import androidx.compose.material.icons.Icons
-import androidx.compose.material.icons.rounded.FavoriteBorder
-import androidx.compose.material.icons.rounded.History
+import androidx.compose.material.icons.rounded.DateRange
+import androidx.compose.material.icons.rounded.FitnessCenter
 import androidx.compose.material.icons.rounded.Home
 import androidx.compose.material.icons.rounded.Person
-import androidx.compose.material.icons.rounded.Search
+import androidx.compose.material.icons.rounded.Restaurant
 import androidx.compose.material3.Icon
 import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.NavigationBar
@@ -15,7 +15,12 @@ import androidx.compose.material3.NavigationBarItemDefaults
 import androidx.compose.material3.Scaffold
 import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
+import androidx.compose.runtime.LaunchedEffect
 import androidx.compose.runtime.getValue
+import androidx.compose.runtime.mutableStateOf
+import androidx.compose.runtime.saveable.rememberSaveable
+import androidx.compose.runtime.setValue
+import androidx.lifecycle.compose.collectAsStateWithLifecycle
 import androidx.compose.runtime.remember
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.graphics.vector.ImageVector
@@ -32,19 +37,31 @@ import com.fitatlas.app.ui.screens.ExerciseDetailScreen
 import com.fitatlas.app.ui.screens.FavoritesScreen
 import com.fitatlas.app.ui.screens.GroupScreen
 import com.fitatlas.app.ui.screens.HistoryScreen
-import com.fitatlas.app.ui.screens.HomeScreen
-import com.fitatlas.app.ui.screens.ProfileScreen
+import com.fitatlas.app.ui.screens.LibraryScreen
+import com.fitatlas.app.ui.screens.MeScreen
+import com.fitatlas.app.ui.screens.NutritionScreen
+import com.fitatlas.app.ui.screens.OnboardingScreen
+import com.fitatlas.app.ui.screens.PlanScreen
 import com.fitatlas.app.ui.screens.SearchScreen
+import com.fitatlas.app.ui.screens.SessionScreen
+import com.fitatlas.app.ui.screens.SettingsScreen
+import com.fitatlas.app.ui.screens.TodayScreen
 import com.fitatlas.app.ui.screens.SubGroupScreen
 import com.fitatlas.app.ui.screens.TimerScreen
 import com.fitatlas.app.ui.theme.FitTheme
 
 object Routes {
-    const val HOME = "home"
+    const val TODAY = "today"
+    const val PLAN = "plan"
+    const val LIBRARY = "library"
+    const val NUTRITION = "nutrition"
+    const val ME = "me"
     const val SEARCH = "search"
     const val FAVORITES = "favorites"
     const val HISTORY = "history"
-    const val PROFILE = "profile"
+    const val SETTINGS = "settings"
+    const val ONBOARDING = "onboarding"
+    fun session(week: Int, day: Int) = "session/$week/$day"
     fun category(id: String) = "category/$id"
     fun group(id: String) = "group/$id"
     fun sub(id: String) = "sub/$id"
@@ -57,17 +74,35 @@ object Routes {
 private data class Tab(val route: String, val label: String, val icon: ImageVector)
 
 private val tabs = listOf(
-    Tab(Routes.HOME, "Home", Icons.Rounded.Home),
-    Tab(Routes.SEARCH, "Explore", Icons.Rounded.Search),
-    Tab(Routes.FAVORITES, "Saved", Icons.Rounded.FavoriteBorder),
-    Tab(Routes.HISTORY, "History", Icons.Rounded.History),
-    Tab(Routes.PROFILE, "Profile", Icons.Rounded.Person),
+    Tab(Routes.TODAY, "Today", Icons.Rounded.Home),
+    Tab(Routes.PLAN, "Plan", Icons.Rounded.DateRange),
+    Tab(Routes.LIBRARY, "Library", Icons.Rounded.FitnessCenter),
+    Tab(Routes.NUTRITION, "Nutrition", Icons.Rounded.Restaurant),
+    Tab(Routes.ME, "Me", Icons.Rounded.Person),
 )
 
 /** Navigation helper passed to screens. */
 class Nav(private val controller: NavHostController) {
     fun to(route: String) = controller.navigate(route) { launchSingleTop = true }
     fun back() { controller.popBackStack() }
+
+    /**
+     * Switch bottom-bar tab. Today is the start destination, so it is reached by popping back to it —
+     * using restoreState for the start destination would bring back the stack we just left (the old bug).
+     */
+    fun tab(route: String) {
+        if (route == Routes.TODAY) {
+            if (!controller.popBackStack(Routes.TODAY, inclusive = false)) {
+                controller.navigate(Routes.TODAY) { popUpTo(controller.graph.id) { inclusive = true }; launchSingleTop = true }
+            }
+            return
+        }
+        controller.navigate(route) {
+            popUpTo(controller.graph.findStartDestination().id) { saveState = true }
+            launchSingleTop = true
+            restoreState = true
+        }
+    }
 }
 
 @Composable
@@ -77,6 +112,14 @@ fun AppRoot(vm: AppViewModel) {
     val backStack by controller.currentBackStackEntryAsState()
     val currentRoute = backStack?.destination?.route
     val showBar = tabs.any { it.route == currentRoute }
+    val profile by vm.profile.collectAsStateWithLifecycle()
+    var askedOnboarding by rememberSaveable { mutableStateOf(false) }
+    LaunchedEffect(profile.onboarded) {
+        if (!profile.onboarded && !askedOnboarding) {
+            askedOnboarding = true
+            controller.navigate(Routes.ONBOARDING)
+        }
+    }
 
     Scaffold(
         containerColor = MaterialTheme.colorScheme.background,
@@ -86,13 +129,7 @@ fun AppRoot(vm: AppViewModel) {
                     tabs.forEach { tab ->
                         NavigationBarItem(
                             selected = currentRoute == tab.route,
-                            onClick = {
-                                controller.navigate(tab.route) {
-                                    popUpTo(controller.graph.findStartDestination().id) { saveState = true }
-                                    launchSingleTop = true
-                                    restoreState = true
-                                }
-                            },
+                            onClick = { nav.tab(tab.route) },
                             icon = { Icon(tab.icon, contentDescription = tab.label) },
                             label = { Text(tab.label) },
                             colors = NavigationBarItemDefaults.colors(
@@ -108,12 +145,29 @@ fun AppRoot(vm: AppViewModel) {
             }
         },
     ) { padding ->
-        NavHost(controller, startDestination = Routes.HOME, modifier = Modifier.padding(padding)) {
-            composable(Routes.HOME) { HomeScreen(vm, nav) }
+        NavHost(controller, startDestination = Routes.TODAY, modifier = Modifier.padding(padding)) {
+            composable(Routes.TODAY) { TodayScreen(vm, nav) }
+            composable(Routes.PLAN) { PlanScreen(vm, nav) }
+            composable(Routes.LIBRARY) { LibraryScreen(vm, nav) }
+            composable(Routes.NUTRITION) { NutritionScreen(vm, nav) }
+            composable(Routes.ME) { MeScreen(vm, nav) }
             composable(Routes.SEARCH) { SearchScreen(vm, nav) }
             composable(Routes.FAVORITES) { FavoritesScreen(vm, nav) }
-            composable(Routes.HISTORY) { HistoryScreen(vm) }
-            composable(Routes.PROFILE) { ProfileScreen(vm) }
+            composable(Routes.HISTORY) { HistoryScreen(vm, nav) }
+            composable(Routes.SETTINGS) { SettingsScreen(vm, nav) }
+            composable(Routes.ONBOARDING) {
+                OnboardingScreen(vm, nav, onDone = {
+                    controller.popBackStack(Routes.TODAY, inclusive = false)
+                    nav.tab(Routes.PLAN)
+                })
+            }
+            composable("session/{week}/{day}") {
+                SessionScreen(
+                    vm, nav,
+                    week = it.arguments?.getString("week")?.toIntOrNull() ?: 1,
+                    day = it.arguments?.getString("day")?.toIntOrNull() ?: 0,
+                )
+            }
             composable("category/{id}") { CategoryScreen(vm, nav, it.arguments?.getString("id").orEmpty()) }
             composable("group/{id}") { GroupScreen(vm, nav, it.arguments?.getString("id").orEmpty()) }
             composable("sub/{id}") { SubGroupScreen(vm, nav, it.arguments?.getString("id").orEmpty()) }

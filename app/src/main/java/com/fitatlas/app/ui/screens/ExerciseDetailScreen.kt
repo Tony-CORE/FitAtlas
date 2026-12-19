@@ -53,6 +53,8 @@ import androidx.compose.ui.unit.dp
 import androidx.lifecycle.compose.collectAsStateWithLifecycle
 import com.fitatlas.app.data.BodyPart
 import com.fitatlas.app.ui.AppViewModel
+import com.fitatlas.app.ui.anim.AnimMapping
+import com.fitatlas.app.ui.anim.ExerciseAnimation
 import com.fitatlas.app.ui.Nav
 import com.fitatlas.app.ui.Routes
 import com.fitatlas.app.ui.components.AppCard
@@ -106,6 +108,29 @@ fun ExerciseDetailScreen(vm: AppViewModel, nav: Nav, exerciseId: String) {
                         }
                     },
                 )
+            }
+            item {
+                var playing by remember { mutableStateOf(true) }
+                val mobility = ref.category.id in setOf("mobility", "warmup", "cooldown")
+                AppCard(
+                    Modifier.fillMaxWidth().padding(horizontal = 20.dp).padding(bottom = 12.dp),
+                    onClick = { playing = !playing },
+                ) {
+                    Column {
+                        ExerciseAnimation(
+                            patternId = ex.anim, accent = accent, figure = MaterialTheme.colorScheme.onSurface,
+                            modifier = Modifier.fillMaxWidth().height(220.dp).padding(12.dp),
+                            highlight = AnimMapping.segments(ex.primary),
+                            joints = if (mobility) AnimMapping.joints(ex.primary + ex.secondary) else AnimMapping.joints(ex.primary),
+                            weight = AnimMapping.weight(ex.equip), playing = playing,
+                        )
+                        Text(
+                            (if (playing) "Tap to pause" else "Paused · tap to play") + " · highlighted = muscles worked",
+                            style = MaterialTheme.typography.labelMedium, color = FitTheme.extra.muted,
+                            modifier = Modifier.padding(start = 16.dp, bottom = 12.dp),
+                        )
+                    }
+                }
             }
             item {
                 FlowRow(
@@ -299,7 +324,7 @@ fun logSummary(sets: Int?, reps: Int?, kg: Double?, durationSec: Int?): String {
 }
 
 @Composable
-private fun LogSetsDialog(onDismiss: () -> Unit, onSave: (Int?, Int?, Double?, String) -> Unit) {
+fun LogSetsDialog(onDismiss: () -> Unit, onSave: (Int?, Int?, Double?, String) -> Unit) {
     var sets by remember { mutableStateOf("3") }
     var reps by remember { mutableStateOf("10") }
     var kg by remember { mutableStateOf("") }

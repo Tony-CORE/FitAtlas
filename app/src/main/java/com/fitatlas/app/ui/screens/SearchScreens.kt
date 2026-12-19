@@ -48,7 +48,7 @@ fun SearchScreen(vm: AppViewModel, nav: Nav) {
     val primaryColor = MaterialTheme.colorScheme.primary
 
     LazyColumn(contentPadding = PaddingValues(bottom = 24.dp)) {
-        item { ScreenHeader(title = "Explore", subtitle = "Search any exercise, or browse by the muscle or joint you want to work.") }
+        item { ScreenHeader(title = "Explore", subtitle = "Search any exercise, or browse by the muscle or joint you want to work.", onBack = nav::back) }
         item {
             OutlinedTextField(
                 value = query,

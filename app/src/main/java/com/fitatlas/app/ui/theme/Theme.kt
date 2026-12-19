@@ -2,6 +2,7 @@ package com.fitatlas.app.ui.theme
 
 import androidx.compose.material.icons.Icons
 import androidx.compose.material.icons.rounded.AcUnit
+import androidx.compose.material.icons.rounded.EmojiEvents
 import androidx.compose.material.icons.rounded.FitnessCenter
 import androidx.compose.material.icons.rounded.LocalFireDepartment
 import androidx.compose.material.icons.rounded.MonitorHeart
@@ -33,6 +34,8 @@ object Accents {
     val Mobility = Color(0xFF2EC4B6)
     val Warmup = Color(0xFFFFB627)
     val Cooldown = Color(0xFF5B8CFF)
+    val Race = Color(0xFFA78BFA)
+    val Nutrition = Color(0xFF3DDC84)
 }
 
 fun accentFor(categoryId: String): Color = when (categoryId) {
@@ -41,6 +44,7 @@ fun accentFor(categoryId: String): Color = when (categoryId) {
     "mobility" -> Accents.Mobility
     "warmup" -> Accents.Warmup
     "cooldown" -> Accents.Cooldown
+    "race" -> Accents.Race
     else -> Lime
 }
 
@@ -50,6 +54,7 @@ fun iconFor(categoryId: String): ImageVector = when (categoryId) {
     "mobility" -> Icons.Rounded.SelfImprovement
     "warmup" -> Icons.Rounded.LocalFireDepartment
     "cooldown" -> Icons.Rounded.AcUnit
+    "race" -> Icons.Rounded.EmojiEvents
     else -> Icons.Rounded.FitnessCenter
 }
 

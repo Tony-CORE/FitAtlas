@@ -13,7 +13,7 @@
 
 <p align="center">
   <b>Pick a goal → pick a muscle → pick the exact sub-muscle → get the right exercises.</b><br/>
-  A native Android training library with 220+ exercises, cardio protocols, mobility drills and guided warm-up / cool-down routines — and every single one tells you which muscles and joints it works.
+  A native Android training app with personalised plans for fat loss, muscle, fitness, endurance, Ironman and HYROX, plus calorie, macro and micronutrient targets with Indian meal ideas. It includes 260+ exercises with animated guides, and every one tells you which muscles and joints it works.
 </p>
 
 <p align="center">
@@ -21,14 +21,27 @@
 </p>
 
 <p align="center">
-  <img src="docs/showcase.png" alt="FitAtlas app screens" width="100%"/>
+  <img src="docs/showcase-v2.png" alt="FitAtlas 2.0 app screens" width="100%"/>
 </p>
 
 ---
 
 ## 📱 Screenshots
 
-| Home | Muscle groups | Sub-muscles (Biceps) | Exercises (Long head) |
+### v2.0: personal plans & nutrition
+
+| Today | Choose your goal | Schedule & Day 1 | Your plan |
+|:---:|:---:|:---:|:---:|
+| <img src="docs/screenshots/v2/today.png" width="200"/> | <img src="docs/screenshots/v2/wizard-goal.png" width="200"/> | <img src="docs/screenshots/v2/wizard-schedule.png" width="200"/> | <img src="docs/screenshots/v2/plan-summary.png" width="200"/> |
+
+| Weekly plan | Session with animated guides | Calories & macros | Me & weight trend |
+|:---:|:---:|:---:|:---:|
+| <img src="docs/screenshots/v2/plan.png" width="200"/> | <img src="docs/screenshots/v2/session.png" width="200"/> | <img src="docs/screenshots/v2/nutrition.png" width="200"/> | <img src="docs/screenshots/v2/me.png" width="200"/> |
+
+<details>
+<summary><b>Exercise library (v1 screens)</b></summary>
+
+| Library | Muscle groups | Sub-muscles (Biceps) | Exercises (Long head) |
 |:---:|:---:|:---:|:---:|
 | <img src="docs/screenshots/01-home.png" width="200"/> | <img src="docs/screenshots/02-muscle-groups.png" width="200"/> | <img src="docs/screenshots/03-sub-muscles.png" width="200"/> | <img src="docs/screenshots/04-exercises.png" width="200"/> |
 
@@ -36,7 +49,27 @@
 |:---:|:---:|:---:|:---:|
 | <img src="docs/screenshots/05-cardio.png" width="200"/> | <img src="docs/screenshots/06-timer.png" width="200"/> | <img src="docs/screenshots/07-explore.png" width="200"/> | <img src="docs/screenshots/08-profile-zones.png" width="200"/> |
 
+</details>
+
+---:|:---:|:---:|:---:|
+| <img src="docs/screenshots/01-home.png" width="200"/> | <img src="docs/screenshots/02-muscle-groups.png" width="200"/> | <img src="docs/screenshots/03-sub-muscles.png" width="200"/> | <img src="docs/screenshots/04-exercises.png" width="200"/> |
+
+| Cardio by goal | Guided timer | Browse by joint & muscle | Heart-rate zones |
+|:---:|:---:|:---:|:---:|
+| <img src="docs/screenshots/05-cardio.png" width="200"/> | <img src="docs/screenshots/06-timer.png" width="200"/> | <img src="docs/screenshots/07-explore.png" width="200"/> | <img src="docs/screenshots/08-profile-zones.png" width="200"/> |
+
 ---
+
+## 🆕 What's new in v2.0
+
+- **Personal plans for 6 goals:** fat loss, muscle, overall fitness, aerobic endurance, **Ironman** (Base → Build → Peak → Taper, counted back from race day) and **HYROX**.
+- **Setup wizard:** gender, age, height, weight, level, days per week, minutes per session, equipment, cardio access, diet and joints to protect.
+- **Smart sessions:** exercises are picked from the library to fit your equipment and level, and to avoid joints you've marked as injured. Week 1 is a calibration week, every 5th week is a deload, and weight suggestions come from your logged sets.
+- **Nutrition:** calories (Mifflin-St Jeor), protein / carbs / fat, fibre, water and 14 micronutrients, plus **Indian sample meal days** for veg, egg, non-veg and vegan diets, scaled to your target.
+- **Animated exercise guides:** 54 stylised motion patterns with the trained muscles highlighted, covering every exercise.
+- **Endurance & Race section:** run, bike, swim, brick sessions, the 8 HYROX stations and HYROX workouts.
+- **Weight log:** a weekly trend that tells you when to adjust calories.
+- **New layout:** Today · Plan · Library · Nutrition · Me.
 
 ## ✨ Why FitAtlas?
 
@@ -74,12 +107,13 @@ Most fitness apps stop at "biceps" or "legs". FitAtlas goes one level deeper. It
 
 | Category | Sections | Items |
 |---|---:|---:|
-| Muscle Building | 13 muscle groups · 37 sub-muscles | 106 exercises |
+| Muscle Building | 13 muscle groups · 37 sub-muscles | 115 exercises |
 | Cardio | 6 training goals | 18 sessions |
 | Mobility | 8 joints + daily flow | 37 drills |
 | Warm-up | 5 routines | 38 drills |
 | Cool-down | 4 routines | 29 drills |
-| **Total** | | **228** |
+| Endurance & Race | 6 sections (run, bike, swim, brick, HYROX) | 27 sessions |
+| **Total** | | **264** |
 
 ## 🏗️ Architecture
 
@@ -136,7 +170,9 @@ git clone https://github.com/Tony-CORE/FitAtlas.git
 cd FitAtlas
 ./gradlew assembleDebug          # Windows PowerShell: .\gradlew.bat assembleDebug
 ```
-The APK is written to `app/build/outputs/apk/debug/app-debug.apk`. You can also open the folder in **Android Studio** and press ▶ Run.
+The APK is written to `app/build/outputs/apk/debug/app-debug.apk`.
+
+Run the unit tests (content checks, 5,800+ plan combinations, nutrition maths) with `./gradlew test`. You can also open the folder in **Android Studio** and press ▶ Run.
 
 ## ✏️ Adding or editing exercises
 
@@ -151,9 +187,9 @@ The script checks that every muscle and joint tag exists before it writes the fi
 
 ## 🗺️ Roadmap
 
-- [ ] Custom workout builder and weekly plans
+- [x] Goal-based weekly plans (v2.0)
 - [ ] Progress charts (volume and personal bests per exercise)
-- [ ] Exercise illustrations and animations
+- [x] Animated exercise guides (v2.0)
 - [ ] Interactive body map for muscle selection
 - [ ] Backup and restore of history
 

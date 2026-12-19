@@ -7,13 +7,12 @@ import kotlinx.serialization.json.Json
  * Read-only workout library. Loaded once from the bundled assets/fitness_content.json,
  * so it works fully offline. Edit that JSON file to add or change content.
  */
-class ContentRepository(context: Context) {
+class ContentRepository(jsonText: String) {
 
-    private val json = Json { ignoreUnknownKeys = true }
+    /** Production constructor: reads the bundled asset. */
+    constructor(context: Context) : this(context.assets.open("fitness_content.json").bufferedReader().use { it.readText() })
 
-    val content: Content = context.assets.open("fitness_content.json").bufferedReader().use {
-        json.decodeFromString(Content.serializer(), it.readText())
-    }
+    val content: Content = Json { ignoreUnknownKeys = true }.decodeFromString(Content.serializer(), jsonText)
 
     val bodyParts: Map<String, BodyPart> = content.bodyParts.associateBy { it.id }
 

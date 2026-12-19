@@ -5,9 +5,12 @@ import androidx.lifecycle.ViewModelProvider
 import androidx.lifecycle.viewModelScope
 import com.fitatlas.app.AppContainer
 import com.fitatlas.app.data.ContentRepository
+import com.fitatlas.app.data.PlanEngine
 import com.fitatlas.app.data.Profile
 import com.fitatlas.app.data.local.FavoriteEntity
 import com.fitatlas.app.data.local.LogEntity
+import com.fitatlas.app.data.local.WeightEntity
+import java.time.LocalDate
 import kotlinx.coroutines.flow.SharingStarted
 import kotlinx.coroutines.flow.StateFlow
 import kotlinx.coroutines.flow.map
@@ -18,6 +21,7 @@ import kotlinx.coroutines.launch
 class AppViewModel(container: AppContainer) : ViewModel() {
 
     val content: ContentRepository = container.content
+    val planEngine: PlanEngine = container.planEngine
     private val dao = container.database.dao()
     private val profileStore = container.profileStore
 
@@ -29,6 +33,28 @@ class AppViewModel(container: AppContainer) : ViewModel() {
         .stateIn(viewModelScope, SharingStarted.Eagerly, emptyList())
 
     val profile: StateFlow<Profile> = profileStore.profile
+
+    val weights: StateFlow<List<WeightEntity>> = dao.weights()
+        .stateIn(viewModelScope, SharingStarted.Eagerly, emptyList())
+
+    /** Logs a body weight for today and keeps the profile's weight (used for nutrition) in sync. */
+    fun addWeight(kg: Double) {
+        viewModelScope.launch { dao.insertWeight(WeightEntity(epochDay = LocalDate.now().toEpochDay(), kg = kg)) }
+        updateProfile(profile.value.copy(weightKg = kg.toFloat()))
+    }
+
+    fun deleteWeight(id: Long) {
+        viewModelScope.launch { dao.deleteWeight(id) }
+    }
+
+    /** Saves the wizard answers; the plan starts on the date picked in the wizard (Day 1). */
+    fun completeOnboarding(p: Profile) {
+        val fresh = p.copy(onboarded = true)
+        updateProfile(fresh)
+        if (weights.value.isEmpty()) {
+            viewModelScope.launch { dao.insertWeight(WeightEntity(epochDay = LocalDate.now().toEpochDay(), kg = p.weightKg.toDouble())) }
+        }
+    }
 
     fun toggleFavorite(id: String) {
         viewModelScope.launch {

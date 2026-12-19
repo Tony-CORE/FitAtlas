@@ -18,7 +18,9 @@ import androidx.compose.foundation.lazy.items
 import androidx.compose.foundation.shape.CircleShape
 import androidx.compose.material.icons.Icons
 import androidx.compose.material.icons.automirrored.rounded.ArrowForward
+import androidx.compose.material.icons.rounded.FavoriteBorder
 import androidx.compose.material.icons.rounded.PlayArrow
+import androidx.compose.material.icons.rounded.Search
 import androidx.compose.material3.Icon
 import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.Text
@@ -51,7 +53,7 @@ import com.fitatlas.app.ui.theme.iconFor
 private data class QuickStart(val title: String, val subtitle: String, val accent: Color, val route: String)
 
 @Composable
-fun HomeScreen(vm: AppViewModel, nav: Nav) {
+fun LibraryScreen(vm: AppViewModel, nav: Nav) {
     val repo = vm.content
     val logs by vm.logs.collectAsStateWithLifecycle()
     val favorites by vm.favorites.collectAsStateWithLifecycle()
@@ -80,9 +82,19 @@ fun HomeScreen(vm: AppViewModel, nav: Nav) {
     LazyColumn(contentPadding = PaddingValues(bottom = 24.dp)) {
         item {
             Column(Modifier.padding(horizontal = 20.dp).padding(top = 20.dp, bottom = 4.dp)) {
-                Text(greeting().uppercase(), style = EyebrowStyle, color = MaterialTheme.colorScheme.primary)
-                Spacer(Modifier.height(6.dp))
-                Text("Ready to train?", style = MaterialTheme.typography.headlineLarge)
+                Row(verticalAlignment = Alignment.CenterVertically) {
+                    Column(Modifier.weight(1f)) {
+                        Text("EXERCISE LIBRARY", style = EyebrowStyle, color = MaterialTheme.colorScheme.primary)
+                        Spacer(Modifier.height(6.dp))
+                        Text("Library", style = MaterialTheme.typography.headlineLarge)
+                    }
+                    androidx.compose.material3.IconButton(onClick = { nav.to(Routes.SEARCH) }) {
+                        Icon(androidx.compose.material.icons.Icons.Rounded.Search, "Search")
+                    }
+                    androidx.compose.material3.IconButton(onClick = { nav.to(Routes.FAVORITES) }) {
+                        Icon(androidx.compose.material.icons.Icons.Rounded.FavoriteBorder, "Saved")
+                    }
+                }
                 Spacer(Modifier.height(4.dp))
                 Text(
                     "${repo.allExercises.size} exercises, drills and routines — all offline.",

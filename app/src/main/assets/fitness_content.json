@@ -1,5 +1,5 @@
 {
- "version": 1,
+ "version": 2,
  "bodyParts": [
   {
    "id": "neck",
@@ -317,7 +317,13 @@
           "triceps_lateral",
           "j_shoulder",
           "j_elbow"
-         ]
+         ],
+         "equip": [
+          "dumbbell",
+          "bench"
+         ],
+         "compound": true,
+         "anim": "bench_press"
         },
         {
          "id": "strength__chest__upper_chest__low_to_high_cable_fly",
@@ -344,7 +350,13 @@
          "secondary": [
           "front_delt",
           "j_shoulder"
-         ]
+         ],
+         "equip": [
+          "cable",
+          "machine"
+         ],
+         "compound": false,
+         "anim": "fly"
         },
         {
          "id": "strength__chest__upper_chest__incline_barbell_press",
@@ -374,7 +386,13 @@
           "triceps_medial",
           "j_shoulder",
           "j_elbow"
-         ]
+         ],
+         "equip": [
+          "barbell",
+          "bench"
+         ],
+         "compound": true,
+         "anim": "bench_press"
         }
        ]
       },
@@ -412,7 +430,13 @@
           "j_shoulder",
           "j_elbow",
           "j_wrist"
-         ]
+         ],
+         "equip": [
+          "barbell",
+          "bench"
+         ],
+         "compound": true,
+         "anim": "bench_press"
         },
         {
          "id": "strength__chest__mid_chest__flat_dumbbell_press",
@@ -441,7 +465,13 @@
           "triceps_lateral",
           "j_shoulder",
           "j_elbow"
-         ]
+         ],
+         "equip": [
+          "dumbbell",
+          "bench"
+         ],
+         "compound": true,
+         "anim": "bench_press"
         },
         {
          "id": "strength__chest__mid_chest__push_up",
@@ -473,7 +503,12 @@
           "j_shoulder",
           "j_elbow",
           "j_wrist"
-         ]
+         ],
+         "equip": [
+          "bodyweight"
+         ],
+         "compound": true,
+         "anim": "push_up"
         },
         {
          "id": "strength__chest__mid_chest__pec_deck_machine_fly",
@@ -500,7 +535,12 @@
          "secondary": [
           "front_delt",
           "j_shoulder"
-         ]
+         ],
+         "equip": [
+          "machine"
+         ],
+         "compound": false,
+         "anim": "fly"
         }
        ]
       },
@@ -537,7 +577,12 @@
           "front_delt",
           "j_shoulder",
           "j_elbow"
-         ]
+         ],
+         "equip": [
+          "bar"
+         ],
+         "compound": true,
+         "anim": "dip"
         },
         {
          "id": "strength__chest__lower_chest__high_to_low_cable_fly",
@@ -564,7 +609,13 @@
          "secondary": [
           "mid_chest",
           "j_shoulder"
-         ]
+         ],
+         "equip": [
+          "cable",
+          "machine"
+         ],
+         "compound": false,
+         "anim": "fly"
         },
         {
          "id": "strength__chest__lower_chest__decline_bench_press",
@@ -593,7 +644,12 @@
           "front_delt",
           "j_shoulder",
           "j_elbow"
-         ]
+         ],
+         "equip": [
+          "dumbbell"
+         ],
+         "compound": true,
+         "anim": "bench_press"
         }
        ]
       }
@@ -640,7 +696,12 @@
           "grip",
           "j_shoulder",
           "j_elbow"
-         ]
+         ],
+         "equip": [
+          "bar"
+         ],
+         "compound": true,
+         "anim": "pullup"
         },
         {
          "id": "strength__back__lats__lat_pulldown",
@@ -670,7 +731,13 @@
           "rhomboids",
           "j_shoulder",
           "j_elbow"
-         ]
+         ],
+         "equip": [
+          "cable",
+          "machine"
+         ],
+         "compound": true,
+         "anim": "pulldown"
         },
         {
          "id": "strength__back__lats__single_arm_dumbbell_row",
@@ -701,7 +768,13 @@
           "biceps_long",
           "j_shoulder",
           "j_elbow"
-         ]
+         ],
+         "equip": [
+          "dumbbell",
+          "bench"
+         ],
+         "compound": true,
+         "anim": "row"
         },
         {
          "id": "strength__back__lats__straight_arm_pulldown",
@@ -729,7 +802,49 @@
           "teres_major",
           "triceps_long",
           "j_shoulder"
-         ]
+         ],
+         "equip": [
+          "cable",
+          "machine"
+         ],
+         "compound": true,
+         "anim": "pulldown"
+        },
+        {
+         "id": "strength__back__lats__towel_door_row",
+         "name": "Towel door row",
+         "equipment": "Bodyweight (towel + sturdy door)",
+         "level": "Beginner",
+         "prescription": "3 × 10–15",
+         "steps": [
+          "Loop a towel around a door handle, door closed",
+          "Lean back with arms straight, feet near the door",
+          "Row your chest toward your hands"
+         ],
+         "cues": [
+          "Squeeze shoulder blades",
+          "Walk feet closer to make it harder"
+         ],
+         "mistakes": [
+          "Door not secured",
+          "Shrugging"
+         ],
+         "primary": [
+          "lats",
+          "rhomboids"
+         ],
+         "secondary": [
+          "biceps_short",
+          "rear_delt",
+          "grip",
+          "j_shoulder",
+          "j_elbow"
+         ],
+         "equip": [
+          "bodyweight"
+         ],
+         "compound": true,
+         "anim": "row"
         }
        ]
       },
@@ -768,7 +883,13 @@
           "j_scapula",
           "j_shoulder",
           "j_elbow"
-         ]
+         ],
+         "equip": [
+          "dumbbell",
+          "bench"
+         ],
+         "compound": true,
+         "anim": "row"
         },
         {
          "id": "strength__back__upper_back__seated_cable_row_wide_grip",
@@ -799,7 +920,13 @@
           "biceps_short",
           "j_scapula",
           "j_shoulder"
-         ]
+         ],
+         "equip": [
+          "cable",
+          "machine"
+         ],
+         "compound": true,
+         "anim": "row"
         },
         {
          "id": "strength__back__upper_back__barbell_bent_over_row",
@@ -832,7 +959,12 @@
           "hams_bf",
           "j_scapula",
           "j_hip"
-         ]
+         ],
+         "equip": [
+          "barbell"
+         ],
+         "compound": true,
+         "anim": "row"
         }
        ]
       },
@@ -868,7 +1000,13 @@
           "hams_bf",
           "j_lumbar",
           "j_hip"
-         ]
+         ],
+         "equip": [
+          "bench",
+          "gym"
+         ],
+         "compound": false,
+         "anim": "hinge"
         },
         {
          "id": "strength__back__lower_back__bird_dog",
@@ -898,7 +1036,12 @@
           "obliques",
           "j_lumbar",
           "j_hip"
-         ]
+         ],
+         "equip": [
+          "bodyweight"
+         ],
+         "compound": false,
+         "anim": "bird_dog"
         },
         {
          "id": "strength__back__lower_back__conventional_deadlift",
@@ -933,7 +1076,12 @@
           "j_hip",
           "j_knee",
           "j_lumbar"
-         ]
+         ],
+         "equip": [
+          "barbell"
+         ],
+         "compound": true,
+         "anim": "hinge"
         }
        ]
       }
@@ -980,7 +1128,12 @@
           "serratus",
           "j_shoulder",
           "j_elbow"
-         ]
+         ],
+         "equip": [
+          "barbell"
+         ],
+         "compound": true,
+         "anim": "press_overhead"
         },
         {
          "id": "strength__shoulders__front_delts__seated_dumbbell_shoulder_press",
@@ -1009,7 +1162,13 @@
           "triceps_lateral",
           "j_shoulder",
           "j_elbow"
-         ]
+         ],
+         "equip": [
+          "dumbbell",
+          "bench"
+         ],
+         "compound": true,
+         "anim": "press_overhead"
         },
         {
          "id": "strength__shoulders__front_delts__dumbbell_front_raise",
@@ -1037,7 +1196,48 @@
           "upper_chest",
           "serratus",
           "j_shoulder"
-         ]
+         ],
+         "equip": [
+          "dumbbell"
+         ],
+         "compound": false,
+         "anim": "front_raise"
+        },
+        {
+         "id": "strength__shoulders__front_delts__pike_push_up",
+         "name": "Pike push-up",
+         "equipment": "Bodyweight",
+         "level": "Intermediate",
+         "prescription": "3 × 6–12",
+         "steps": [
+          "Hips high in an inverted V",
+          "Lower the top of your head toward the floor",
+          "Press back up"
+         ],
+         "cues": [
+          "Elbows ~45°",
+          "Feet on a step to progress"
+         ],
+         "mistakes": [
+          "Flaring elbows",
+          "Turning it into a regular push-up"
+         ],
+         "primary": [
+          "front_delt"
+         ],
+         "secondary": [
+          "triceps_lateral",
+          "upper_chest",
+          "serratus",
+          "j_shoulder",
+          "j_elbow",
+          "j_wrist"
+         ],
+         "equip": [
+          "bodyweight"
+         ],
+         "compound": true,
+         "anim": "push_up"
         }
        ]
       },
@@ -1072,7 +1272,12 @@
           "upper_traps",
           "front_delt",
           "j_shoulder"
-         ]
+         ],
+         "equip": [
+          "dumbbell"
+         ],
+         "compound": false,
+         "anim": "lateral_raise"
         },
         {
          "id": "strength__shoulders__side_delts__cable_lateral_raise",
@@ -1099,7 +1304,13 @@
          "secondary": [
           "upper_traps",
           "j_shoulder"
-         ]
+         ],
+         "equip": [
+          "cable",
+          "machine"
+         ],
+         "compound": false,
+         "anim": "lateral_raise"
         },
         {
          "id": "strength__shoulders__side_delts__machine_lateral_raise",
@@ -1126,7 +1337,12 @@
          "secondary": [
           "upper_traps",
           "j_shoulder"
-         ]
+         ],
+         "equip": [
+          "machine"
+         ],
+         "compound": false,
+         "anim": "lateral_raise"
         }
        ]
       },
@@ -1161,7 +1377,12 @@
           "mid_traps",
           "rhomboids",
           "j_shoulder"
-         ]
+         ],
+         "equip": [
+          "machine"
+         ],
+         "compound": false,
+         "anim": "rear_delt"
         },
         {
          "id": "strength__shoulders__rear_delts__face_pull",
@@ -1191,7 +1412,12 @@
           "rhomboids",
           "j_shoulder",
           "j_scapula"
-         ]
+         ],
+         "equip": [
+          "cable"
+         ],
+         "compound": false,
+         "anim": "rear_delt"
         },
         {
          "id": "strength__shoulders__rear_delts__bent_over_rear_delt_raise",
@@ -1219,7 +1445,12 @@
           "mid_traps",
           "rhomboids",
           "j_shoulder"
-         ]
+         ],
+         "equip": [
+          "dumbbell"
+         ],
+         "compound": false,
+         "anim": "rear_delt"
         }
        ]
       },
@@ -1253,7 +1484,12 @@
          "secondary": [
           "rear_delt",
           "j_shoulder"
-         ]
+         ],
+         "equip": [
+          "band"
+         ],
+         "compound": false,
+         "anim": "rotation"
         },
         {
          "id": "strength__shoulders__rotator_cuff__side_lying_external_rotation",
@@ -1280,7 +1516,12 @@
          "secondary": [
           "rear_delt",
           "j_shoulder"
-         ]
+         ],
+         "equip": [
+          "dumbbell"
+         ],
+         "compound": false,
+         "anim": "rotation"
         },
         {
          "id": "strength__shoulders__rotator_cuff__band_internal_rotation",
@@ -1306,7 +1547,12 @@
          ],
          "secondary": [
           "j_shoulder"
-         ]
+         ],
+         "equip": [
+          "band"
+         ],
+         "compound": false,
+         "anim": "rotation"
         }
        ]
       }
@@ -1350,7 +1596,13 @@
           "brachialis",
           "j_elbow",
           "j_shoulder"
-         ]
+         ],
+         "equip": [
+          "dumbbell",
+          "bench"
+         ],
+         "compound": false,
+         "anim": "curl"
         },
         {
          "id": "strength__biceps__biceps_long__bayesian_cable_curl",
@@ -1378,7 +1630,13 @@
           "biceps_short",
           "brachialis",
           "j_elbow"
-         ]
+         ],
+         "equip": [
+          "cable",
+          "machine"
+         ],
+         "compound": false,
+         "anim": "curl"
         },
         {
          "id": "strength__biceps__biceps_long__barbell_drag_curl",
@@ -1406,7 +1664,12 @@
           "biceps_short",
           "brachialis",
           "j_elbow"
-         ]
+         ],
+         "equip": [
+          "barbell"
+         ],
+         "compound": false,
+         "anim": "curl"
         }
        ]
       },
@@ -1441,7 +1704,12 @@
           "biceps_long",
           "brachialis",
           "j_elbow"
-         ]
+         ],
+         "equip": [
+          "dumbbell"
+         ],
+         "compound": false,
+         "anim": "curl"
         },
         {
          "id": "strength__biceps__biceps_short__spider_curl",
@@ -1469,7 +1737,12 @@
           "biceps_long",
           "brachialis",
           "j_elbow"
-         ]
+         ],
+         "equip": [
+          "dumbbell"
+         ],
+         "compound": false,
+         "anim": "curl"
         },
         {
          "id": "strength__biceps__biceps_short__concentration_curl",
@@ -1496,7 +1769,45 @@
          "secondary": [
           "brachialis",
           "j_elbow"
-         ]
+         ],
+         "equip": [
+          "dumbbell"
+         ],
+         "compound": false,
+         "anim": "curl"
+        },
+        {
+         "id": "strength__biceps__biceps_short__band_curl",
+         "name": "Band curl",
+         "equipment": "Resistance band",
+         "level": "Beginner",
+         "prescription": "3 × 15–20",
+         "steps": [
+          "Stand on the band, handles at sides",
+          "Curl up keeping elbows still",
+          "Lower slowly"
+         ],
+         "cues": [
+          "Squeeze at top",
+          "Constant tension"
+         ],
+         "mistakes": [
+          "Swinging",
+          "Elbows drifting"
+         ],
+         "primary": [
+          "biceps_short",
+          "biceps_long"
+         ],
+         "secondary": [
+          "brachialis",
+          "j_elbow"
+         ],
+         "equip": [
+          "band"
+         ],
+         "compound": false,
+         "anim": "curl"
         }
        ]
       },
@@ -1532,7 +1843,12 @@
           "biceps_long",
           "j_elbow",
           "j_wrist"
-         ]
+         ],
+         "equip": [
+          "dumbbell"
+         ],
+         "compound": false,
+         "anim": "curl"
         },
         {
          "id": "strength__biceps__brachialis__cross_body_hammer_curl",
@@ -1559,7 +1875,12 @@
          "secondary": [
           "brachioradialis",
           "j_elbow"
-         ]
+         ],
+         "equip": [
+          "dumbbell"
+         ],
+         "compound": false,
+         "anim": "curl"
         },
         {
          "id": "strength__biceps__brachialis__reverse_grip_ez_curl",
@@ -1588,7 +1909,12 @@
           "forearm_extensors",
           "j_elbow",
           "j_wrist"
-         ]
+         ],
+         "equip": [
+          "barbell"
+         ],
+         "compound": false,
+         "anim": "curl"
         }
        ]
       }
@@ -1632,7 +1958,12 @@
           "triceps_medial",
           "j_elbow",
           "j_shoulder"
-         ]
+         ],
+         "equip": [
+          "cable"
+         ],
+         "compound": false,
+         "anim": "overhead_ext"
         },
         {
          "id": "strength__triceps__triceps_long__dumbbell_overhead_extension",
@@ -1660,7 +1991,12 @@
           "triceps_medial",
           "j_elbow",
           "j_shoulder"
-         ]
+         ],
+         "equip": [
+          "dumbbell"
+         ],
+         "compound": false,
+         "anim": "overhead_ext"
         },
         {
          "id": "strength__triceps__triceps_long__ez_bar_skull_crusher_to_behind_head",
@@ -1688,7 +2024,13 @@
           "triceps_lateral",
           "triceps_medial",
           "j_elbow"
-         ]
+         ],
+         "equip": [
+          "barbell",
+          "bench"
+         ],
+         "compound": false,
+         "anim": "overhead_ext"
         }
        ]
       },
@@ -1722,7 +2064,12 @@
          "secondary": [
           "triceps_medial",
           "j_elbow"
-         ]
+         ],
+         "equip": [
+          "cable"
+         ],
+         "compound": false,
+         "anim": "pushdown"
         },
         {
          "id": "strength__triceps__triceps_lateral__close_grip_bench_press",
@@ -1753,7 +2100,13 @@
           "j_elbow",
           "j_shoulder",
           "j_wrist"
-         ]
+         ],
+         "equip": [
+          "barbell",
+          "bench"
+         ],
+         "compound": true,
+         "anim": "bench_press"
         },
         {
          "id": "strength__triceps__triceps_lateral__bench_parallel_bar_dip_upright",
@@ -1783,7 +2136,47 @@
           "front_delt",
           "j_elbow",
           "j_shoulder"
-         ]
+         ],
+         "equip": [
+          "bar"
+         ],
+         "compound": true,
+         "anim": "dip"
+        },
+        {
+         "id": "strength__triceps__triceps_lateral__chair_dip",
+         "name": "Chair dip",
+         "equipment": "Bodyweight (sturdy chair or bench)",
+         "level": "Beginner",
+         "prescription": "3 × 8–15",
+         "steps": [
+          "Hands on the chair edge behind you, legs out",
+          "Lower until elbows reach ~90°",
+          "Press back up"
+         ],
+         "cues": [
+          "Shoulders down",
+          "Keep hips close to the chair"
+         ],
+         "mistakes": [
+          "Going too deep",
+          "Shrugging"
+         ],
+         "primary": [
+          "triceps_lateral",
+          "triceps_medial"
+         ],
+         "secondary": [
+          "front_delt",
+          "lower_chest",
+          "j_elbow",
+          "j_shoulder"
+         ],
+         "equip": [
+          "bodyweight"
+         ],
+         "compound": true,
+         "anim": "dip"
         }
        ]
       },
@@ -1818,7 +2211,12 @@
           "triceps_lateral",
           "forearm_flexors",
           "j_elbow"
-         ]
+         ],
+         "equip": [
+          "cable"
+         ],
+         "compound": false,
+         "anim": "pushdown"
         },
         {
          "id": "strength__triceps__triceps_medial__diamond_push_up",
@@ -1848,7 +2246,12 @@
           "front_delt",
           "j_elbow",
           "j_wrist"
-         ]
+         ],
+         "equip": [
+          "bodyweight"
+         ],
+         "compound": true,
+         "anim": "push_up"
         }
        ]
       }
@@ -1890,7 +2293,12 @@
          "secondary": [
           "grip",
           "j_wrist"
-         ]
+         ],
+         "equip": [
+          "dumbbell"
+         ],
+         "compound": false,
+         "anim": "curl"
         },
         {
          "id": "strength__forearms__forearm_flexors__behind_the_back_wrist_curl",
@@ -1917,7 +2325,12 @@
          "secondary": [
           "grip",
           "j_wrist"
-         ]
+         ],
+         "equip": [
+          "barbell"
+         ],
+         "compound": false,
+         "anim": "curl"
         }
        ]
       },
@@ -1950,7 +2363,12 @@
          ],
          "secondary": [
           "j_wrist"
-         ]
+         ],
+         "equip": [
+          "dumbbell"
+         ],
+         "compound": false,
+         "anim": "curl"
         },
         {
          "id": "strength__forearms__forearm_extensors__wrist_roller",
@@ -1979,7 +2397,12 @@
           "grip",
           "front_delt",
           "j_wrist"
-         ]
+         ],
+         "equip": [
+          "ball"
+         ],
+         "compound": false,
+         "anim": "curl"
         }
        ]
       },
@@ -2014,7 +2437,12 @@
           "brachialis",
           "forearm_extensors",
           "j_elbow"
-         ]
+         ],
+         "equip": [
+          "barbell"
+         ],
+         "compound": false,
+         "anim": "curl"
         },
         {
          "id": "strength__forearms__brachioradialis__zottman_curl",
@@ -2044,7 +2472,12 @@
           "forearm_extensors",
           "j_elbow",
           "j_wrist"
-         ]
+         ],
+         "equip": [
+          "dumbbell"
+         ],
+         "compound": false,
+         "anim": "curl"
         }
        ]
       },
@@ -2082,7 +2515,12 @@
           "tva",
           "j_wrist",
           "j_shoulder"
-         ]
+         ],
+         "equip": [
+          "dumbbell"
+         ],
+         "compound": true,
+         "anim": "carry"
         },
         {
          "id": "strength__forearms__grip__dead_hang",
@@ -2110,7 +2548,12 @@
           "forearm_flexors",
           "lats",
           "j_shoulder"
-         ]
+         ],
+         "equip": [
+          "bar"
+         ],
+         "compound": false,
+         "anim": "hang"
         },
         {
          "id": "strength__forearms__grip__plate_pinch",
@@ -2137,7 +2580,12 @@
          "secondary": [
           "forearm_flexors",
           "j_wrist"
-         ]
+         ],
+         "equip": [
+          "plates"
+         ],
+         "compound": false,
+         "anim": "carry"
         }
        ]
       }
@@ -2180,7 +2628,12 @@
           "grip",
           "forearm_flexors",
           "j_scapula"
-         ]
+         ],
+         "equip": [
+          "barbell"
+         ],
+         "compound": false,
+         "anim": "shrug"
         },
         {
          "id": "strength__traps__upper_traps__dumbbell_shrug",
@@ -2207,7 +2660,12 @@
          "secondary": [
           "grip",
           "j_scapula"
-         ]
+         ],
+         "equip": [
+          "dumbbell"
+         ],
+         "compound": false,
+         "anim": "shrug"
         }
        ]
       },
@@ -2242,7 +2700,13 @@
           "rhomboids",
           "rear_delt",
           "j_scapula"
-         ]
+         ],
+         "equip": [
+          "dumbbell",
+          "bench"
+         ],
+         "compound": false,
+         "anim": "lateral_raise"
         },
         {
          "id": "strength__traps__mid_traps__wide_grip_seated_row_elbows_out",
@@ -2271,7 +2735,13 @@
           "rear_delt",
           "j_scapula",
           "j_shoulder"
-         ]
+         ],
+         "equip": [
+          "cable",
+          "machine"
+         ],
+         "compound": true,
+         "anim": "row"
         }
        ]
       },
@@ -2307,7 +2777,13 @@
           "side_delt",
           "j_scapula",
           "j_shoulder"
-         ]
+         ],
+         "equip": [
+          "dumbbell",
+          "bench"
+         ],
+         "compound": false,
+         "anim": "lateral_raise"
         },
         {
          "id": "strength__traps__lower_traps__scapular_pull_up",
@@ -2334,7 +2810,12 @@
          "secondary": [
           "lats",
           "j_scapula"
-         ]
+         ],
+         "equip": [
+          "bar"
+         ],
+         "compound": true,
+         "anim": "pullup"
         },
         {
          "id": "strength__traps__lower_traps__cable_y_raise",
@@ -2362,7 +2843,48 @@
           "side_delt",
           "j_scapula",
           "j_shoulder"
-         ]
+         ],
+         "equip": [
+          "cable",
+          "machine"
+         ],
+         "compound": false,
+         "anim": "lateral_raise"
+        },
+        {
+         "id": "strength__traps__lower_traps__prone_y_t_w_raise",
+         "name": "Prone Y-T-W raise",
+         "equipment": "Bodyweight",
+         "level": "Beginner",
+         "prescription": "2–3 × 8 of each letter",
+         "steps": [
+          "Lie face down, forehead on a towel",
+          "Lift arms into a Y, then T, then W shape",
+          "Hold each 2 s"
+         ],
+         "cues": [
+          "Thumbs up",
+          "Blades down and back"
+         ],
+         "mistakes": [
+          "Arching the neck",
+          "Shrugging"
+         ],
+         "primary": [
+          "lower_traps",
+          "mid_traps"
+         ],
+         "secondary": [
+          "rear_delt",
+          "rotator_cuff",
+          "j_scapula",
+          "j_shoulder"
+         ],
+         "equip": [
+          "bodyweight"
+         ],
+         "compound": false,
+         "anim": "lateral_raise"
         }
        ]
       }
@@ -2404,7 +2926,12 @@
          "secondary": [
           "obliques",
           "j_lumbar"
-         ]
+         ],
+         "equip": [
+          "cable"
+         ],
+         "compound": false,
+         "anim": "crunch"
         },
         {
          "id": "strength__core__rectus_abdominis__hanging_knee_leg_raise",
@@ -2433,7 +2960,12 @@
           "obliques",
           "grip",
           "j_hip"
-         ]
+         ],
+         "equip": [
+          "bar"
+         ],
+         "compound": false,
+         "anim": "leg_raise"
         },
         {
          "id": "strength__core__rectus_abdominis__ab_wheel_rollout",
@@ -2462,7 +2994,12 @@
           "lats",
           "obliques",
           "j_shoulder"
-         ]
+         ],
+         "equip": [
+          "ball"
+         ],
+         "compound": false,
+         "anim": "crunch"
         }
        ]
       },
@@ -2497,7 +3034,12 @@
           "glute_med",
           "tva",
           "j_shoulder"
-         ]
+         ],
+         "equip": [
+          "bodyweight"
+         ],
+         "compound": false,
+         "anim": "plank"
         },
         {
          "id": "strength__core__obliques__cable_woodchop",
@@ -2526,7 +3068,13 @@
           "tva",
           "j_thoracic",
           "j_hip"
-         ]
+         ],
+         "equip": [
+          "cable",
+          "machine"
+         ],
+         "compound": false,
+         "anim": "twist"
         },
         {
          "id": "strength__core__obliques__pallof_press",
@@ -2554,7 +3102,13 @@
          "secondary": [
           "rectus_abdominis",
           "glute_med"
-         ]
+         ],
+         "equip": [
+          "cable",
+          "band"
+         ],
+         "compound": false,
+         "anim": "plank"
         }
        ]
       },
@@ -2589,7 +3143,12 @@
           "rectus_abdominis",
           "hip_flexors",
           "j_lumbar"
-         ]
+         ],
+         "equip": [
+          "bodyweight"
+         ],
+         "compound": false,
+         "anim": "dead_bug"
         },
         {
          "id": "strength__core__tva__front_plank",
@@ -2618,7 +3177,12 @@
           "obliques",
           "front_delt",
           "glute_max"
-         ]
+         ],
+         "equip": [
+          "bodyweight"
+         ],
+         "compound": false,
+         "anim": "plank"
         },
         {
          "id": "strength__core__tva__stomach_vacuum",
@@ -2642,7 +3206,12 @@
          "primary": [
           "tva"
          ],
-         "secondary": []
+         "secondary": [],
+         "equip": [
+          "bodyweight"
+         ],
+         "compound": false,
+         "anim": "breathing"
         }
        ]
       }
@@ -2685,7 +3254,13 @@
           "hams_bf",
           "glute_med",
           "j_hip"
-         ]
+         ],
+         "equip": [
+          "barbell",
+          "bench"
+         ],
+         "compound": true,
+         "anim": "bridge"
         },
         {
          "id": "strength__glutes__glute_max__romanian_deadlift",
@@ -2715,7 +3290,12 @@
           "erectors",
           "grip",
           "j_hip"
-         ]
+         ],
+         "equip": [
+          "dumbbell"
+         ],
+         "compound": true,
+         "anim": "hinge"
         },
         {
          "id": "strength__glutes__glute_max__bulgarian_split_squat_glute_bias",
@@ -2746,7 +3326,13 @@
           "glute_med",
           "j_hip",
           "j_knee"
-         ]
+         ],
+         "equip": [
+          "dumbbell",
+          "bench"
+         ],
+         "compound": true,
+         "anim": "lunge"
         },
         {
          "id": "strength__glutes__glute_max__glute_bridge",
@@ -2773,7 +3359,45 @@
          "secondary": [
           "hams_bf",
           "j_hip"
-         ]
+         ],
+         "equip": [
+          "bodyweight"
+         ],
+         "compound": false,
+         "anim": "bridge"
+        },
+        {
+         "id": "strength__glutes__glute_max__single_leg_glute_bridge",
+         "name": "Single-leg glute bridge",
+         "equipment": "Bodyweight",
+         "level": "Beginner",
+         "prescription": "3 × 12 / side",
+         "steps": [
+          "Lie on back, one foot planted, other leg up",
+          "Drive hips up through the planted heel",
+          "Lower slowly"
+         ],
+         "cues": [
+          "Hips level",
+          "Squeeze at the top"
+         ],
+         "mistakes": [
+          "Hips rotating",
+          "Pushing through toes"
+         ],
+         "primary": [
+          "glute_max"
+         ],
+         "secondary": [
+          "hams_bf",
+          "glute_med",
+          "j_hip"
+         ],
+         "equip": [
+          "bodyweight"
+         ],
+         "compound": false,
+         "anim": "bridge"
         }
        ]
       },
@@ -2806,7 +3430,12 @@
          ],
          "secondary": [
           "j_hip"
-         ]
+         ],
+         "equip": [
+          "bodyweight"
+         ],
+         "compound": false,
+         "anim": "abduction"
         },
         {
          "id": "strength__glutes__glute_med__banded_lateral_walk",
@@ -2835,7 +3464,12 @@
           "vastus_lateralis",
           "j_hip",
           "j_knee"
-         ]
+         ],
+         "equip": [
+          "band"
+         ],
+         "compound": false,
+         "anim": "abduction"
         },
         {
          "id": "strength__glutes__glute_med__cable_hip_abduction",
@@ -2861,7 +3495,12 @@
          ],
          "secondary": [
           "j_hip"
-         ]
+         ],
+         "equip": [
+          "cable"
+         ],
+         "compound": false,
+         "anim": "abduction"
         }
        ]
       }
@@ -2904,7 +3543,12 @@
          ],
          "secondary": [
           "j_knee"
-         ]
+         ],
+         "equip": [
+          "machine"
+         ],
+         "compound": false,
+         "anim": "leg_extension"
         },
         {
          "id": "strength__quads__rectus_femoris__reverse_nordic",
@@ -2933,7 +3577,12 @@
           "vastus_medialis",
           "hip_flexors",
           "j_knee"
-         ]
+         ],
+         "equip": [
+          "bodyweight"
+         ],
+         "compound": false,
+         "anim": "leg_extension"
         },
         {
          "id": "strength__quads__rectus_femoris__sissy_squat",
@@ -2962,7 +3611,12 @@
           "vastus_lateralis",
           "j_knee",
           "j_ankle"
-         ]
+         ],
+         "equip": [
+          "bodyweight"
+         ],
+         "compound": true,
+         "anim": "squat"
         }
        ]
       },
@@ -3002,7 +3656,13 @@
           "j_knee",
           "j_hip",
           "j_ankle"
-         ]
+         ],
+         "equip": [
+          "barbell",
+          "gym"
+         ],
+         "compound": true,
+         "anim": "squat"
         },
         {
          "id": "strength__quads__vastus_lateralis__leg_press",
@@ -3032,7 +3692,12 @@
           "adductors",
           "j_knee",
           "j_hip"
-         ]
+         ],
+         "equip": [
+          "machine"
+         ],
+         "compound": true,
+         "anim": "squat"
         },
         {
          "id": "strength__quads__vastus_lateralis__hack_squat",
@@ -3061,7 +3726,48 @@
          "secondary": [
           "glute_max",
           "j_knee"
-         ]
+         ],
+         "equip": [
+          "machine"
+         ],
+         "compound": true,
+         "anim": "squat"
+        },
+        {
+         "id": "strength__quads__vastus_lateralis__tempo_bodyweight_squat",
+         "name": "Tempo bodyweight squat",
+         "equipment": "Bodyweight",
+         "level": "Beginner",
+         "prescription": "3 × 15–20 (3 s down)",
+         "steps": [
+          "Feet shoulder width",
+          "Squat down over 3 seconds",
+          "Stand up smoothly"
+         ],
+         "cues": [
+          "Heels down, chest up",
+          "Full depth you can control"
+         ],
+         "mistakes": [
+          "Knees caving",
+          "Rushing"
+         ],
+         "primary": [
+          "vastus_lateralis",
+          "vastus_medialis"
+         ],
+         "secondary": [
+          "glute_max",
+          "adductors",
+          "j_knee",
+          "j_hip",
+          "j_ankle"
+         ],
+         "equip": [
+          "bodyweight"
+         ],
+         "compound": true,
+         "anim": "squat"
         }
        ]
       },
@@ -3098,7 +3804,12 @@
           "glute_max",
           "j_knee",
           "j_ankle"
-         ]
+         ],
+         "equip": [
+          "dumbbell"
+         ],
+         "compound": true,
+         "anim": "squat"
         },
         {
          "id": "strength__quads__vastus_medialis__spanish_squat",
@@ -3126,7 +3837,12 @@
          "secondary": [
           "rectus_femoris",
           "j_knee"
-         ]
+         ],
+         "equip": [
+          "band"
+         ],
+         "compound": true,
+         "anim": "squat"
         },
         {
          "id": "strength__quads__vastus_medialis__terminal_knee_extension",
@@ -3152,7 +3868,48 @@
          ],
          "secondary": [
           "j_knee"
-         ]
+         ],
+         "equip": [
+          "band"
+         ],
+         "compound": false,
+         "anim": "leg_extension"
+        },
+        {
+         "id": "strength__quads__vastus_medialis__reverse_lunge",
+         "name": "Reverse lunge",
+         "equipment": "Bodyweight or dumbbells",
+         "level": "Beginner",
+         "prescription": "3 × 10 / side",
+         "steps": [
+          "Stand tall",
+          "Step back and lower the back knee",
+          "Drive through the front heel to return"
+         ],
+         "cues": [
+          "Front shin near vertical",
+          "Tall torso"
+         ],
+         "mistakes": [
+          "Front knee caving",
+          "Short steps"
+         ],
+         "primary": [
+          "vastus_medialis",
+          "glute_max"
+         ],
+         "secondary": [
+          "vastus_lateralis",
+          "adductors",
+          "glute_med",
+          "j_knee",
+          "j_hip"
+         ],
+         "equip": [
+          "bodyweight"
+         ],
+         "compound": true,
+         "anim": "lunge"
         }
        ]
       }
@@ -3195,7 +3952,12 @@
          "secondary": [
           "gastrocnemius",
           "j_knee"
-         ]
+         ],
+         "equip": [
+          "machine"
+         ],
+         "compound": false,
+         "anim": "leg_curl"
         },
         {
          "id": "strength__hamstrings__hams_bf__single_leg_romanian_deadlift",
@@ -3225,7 +3987,12 @@
           "erectors",
           "j_hip",
           "j_ankle"
-         ]
+         ],
+         "equip": [
+          "dumbbell"
+         ],
+         "compound": true,
+         "anim": "hinge"
         }
        ]
       },
@@ -3260,7 +4027,12 @@
          "secondary": [
           "gastrocnemius",
           "j_knee"
-         ]
+         ],
+         "equip": [
+          "machine"
+         ],
+         "compound": false,
+         "anim": "leg_curl"
         },
         {
          "id": "strength__hamstrings__hams_medial__nordic_hamstring_curl",
@@ -3289,7 +4061,12 @@
           "gastrocnemius",
           "glute_max",
           "j_knee"
-         ]
+         ],
+         "equip": [
+          "bodyweight"
+         ],
+         "compound": true,
+         "anim": "leg_curl"
         },
         {
          "id": "strength__hamstrings__hams_medial__stability_ball_leg_curl",
@@ -3317,7 +4094,45 @@
          "secondary": [
           "glute_max",
           "j_knee"
-         ]
+         ],
+         "equip": [
+          "ball"
+         ],
+         "compound": false,
+         "anim": "leg_curl"
+        },
+        {
+         "id": "strength__hamstrings__hams_medial__sliding_leg_curl_towel",
+         "name": "Sliding leg curl (towel)",
+         "equipment": "Bodyweight (towel on smooth floor)",
+         "level": "Intermediate",
+         "prescription": "3 × 8–12",
+         "steps": [
+          "Lie on back, heels on a towel, hips up",
+          "Slide heels toward glutes",
+          "Slide back out slowly"
+         ],
+         "cues": [
+          "Hips stay high",
+          "Slow lowering"
+         ],
+         "mistakes": [
+          "Hips dropping",
+          "Rushing"
+         ],
+         "primary": [
+          "hams_medial",
+          "hams_bf"
+         ],
+         "secondary": [
+          "glute_max",
+          "j_knee"
+         ],
+         "equip": [
+          "bodyweight"
+         ],
+         "compound": false,
+         "anim": "leg_curl"
         }
        ]
       }
@@ -3359,7 +4174,13 @@
          "secondary": [
           "soleus",
           "j_ankle"
-         ]
+         ],
+         "equip": [
+          "barbell",
+          "machine"
+         ],
+         "compound": false,
+         "anim": "calf_raise"
         },
         {
          "id": "strength__calves__gastrocnemius__single_leg_dumbbell_calf_raise",
@@ -3386,7 +4207,12 @@
          "secondary": [
           "soleus",
           "j_ankle"
-         ]
+         ],
+         "equip": [
+          "dumbbell"
+         ],
+         "compound": false,
+         "anim": "calf_raise"
         }
        ]
       },
@@ -3420,7 +4246,12 @@
          "secondary": [
           "gastrocnemius",
           "j_ankle"
-         ]
+         ],
+         "equip": [
+          "machine"
+         ],
+         "compound": false,
+         "anim": "calf_raise"
         },
         {
          "id": "strength__calves__soleus__bent_knee_wall_calf_raise",
@@ -3447,7 +4278,12 @@
          "secondary": [
           "gastrocnemius",
           "j_ankle"
-         ]
+         ],
+         "equip": [
+          "bodyweight"
+         ],
+         "compound": false,
+         "anim": "calf_raise"
         }
        ]
       },
@@ -3480,7 +4316,12 @@
          ],
          "secondary": [
           "j_ankle"
-         ]
+         ],
+         "equip": [
+          "bodyweight"
+         ],
+         "compound": false,
+         "anim": "calf_raise"
         },
         {
          "id": "strength__calves__tibialis__heel_walk",
@@ -3506,7 +4347,12 @@
          ],
          "secondary": [
           "j_ankle"
-         ]
+         ],
+         "equip": [
+          "bodyweight"
+         ],
+         "compound": false,
+         "anim": "calf_raise"
         }
        ]
       }
@@ -3549,7 +4395,12 @@
           "obliques",
           "glute_med",
           "j_hip"
-         ]
+         ],
+         "equip": [
+          "bench"
+         ],
+         "compound": false,
+         "anim": "plank"
         },
         {
          "id": "strength__hips_adductors__adductors__cossack_squat",
@@ -3579,7 +4430,12 @@
           "j_hip",
           "j_knee",
           "j_ankle"
-         ]
+         ],
+         "equip": [
+          "bodyweight"
+         ],
+         "compound": true,
+         "anim": "lunge"
         },
         {
          "id": "strength__hips_adductors__adductors__machine_hip_adduction",
@@ -3605,7 +4461,12 @@
          ],
          "secondary": [
           "j_hip"
-         ]
+         ],
+         "equip": [
+          "machine"
+         ],
+         "compound": false,
+         "anim": "abduction"
         }
        ]
       },
@@ -3639,7 +4500,12 @@
          "secondary": [
           "rectus_abdominis",
           "j_hip"
-         ]
+         ],
+         "equip": [
+          "bar"
+         ],
+         "compound": false,
+         "anim": "leg_raise"
         },
         {
          "id": "strength__hips_adductors__hip_flexors__standing_banded_march",
@@ -3666,7 +4532,12 @@
          "secondary": [
           "glute_med",
           "j_hip"
-         ]
+         ],
+         "equip": [
+          "band"
+         ],
+         "compound": false,
+         "anim": "walk"
         }
        ]
       }
@@ -3772,6 +4643,11 @@
          "zone": "Zone 1 · 50–60% HRmax"
         }
        ],
+       "equip": [
+        "bodyweight"
+       ],
+       "compound": false,
+       "anim": "run",
        "seconds": 2580
       },
       {
@@ -3940,6 +4816,11 @@
          "zone": "Zone 1 · 50–60% HRmax"
         }
        ],
+       "equip": [
+        "bodyweight"
+       ],
+       "compound": false,
+       "anim": "run",
        "seconds": 1620
       },
       {
@@ -4037,6 +4918,11 @@
          "zone": "Zone 1 · 50–60% HRmax"
         }
        ],
+       "equip": [
+        "bodyweight"
+       ],
+       "compound": false,
+       "anim": "run",
        "seconds": 2700
       }
      ]
@@ -4080,7 +4966,12 @@
         "j_knee",
         "j_ankle"
        ],
-       "seconds": 2700
+       "seconds": 2700,
+       "equip": [
+        "bodyweight"
+       ],
+       "compound": false,
+       "anim": "run"
       },
       {
        "id": "cardio__zone2__zone_2_cycling",
@@ -4112,7 +5003,13 @@
         "j_knee",
         "j_hip"
        ],
-       "seconds": 3600
+       "seconds": 3600,
+       "equip": [
+        "gym",
+        "bike"
+       ],
+       "compound": false,
+       "anim": "bike"
       },
       {
        "id": "cardio__zone2__incline_treadmill_walk",
@@ -4144,7 +5041,12 @@
         "j_hip",
         "j_ankle"
        ],
-       "seconds": 2400
+       "seconds": 2400,
+       "equip": [
+        "gym"
+       ],
+       "compound": false,
+       "anim": "walk"
       },
       {
        "id": "cardio__zone2__steady_rowing",
@@ -4179,7 +5081,13 @@
         "j_knee",
         "j_shoulder"
        ],
-       "seconds": 1800
+       "seconds": 1800,
+       "equip": [
+        "machine",
+        "gym"
+       ],
+       "compound": false,
+       "anim": "erg"
       }
      ]
     },
@@ -4218,7 +5126,12 @@
         "j_knee",
         "j_ankle"
        ],
-       "seconds": 1500
+       "seconds": 1500,
+       "equip": [
+        "bodyweight"
+       ],
+       "compound": false,
+       "anim": "walk"
       },
       {
        "id": "cardio__recovery__easy_spin",
@@ -4247,7 +5160,13 @@
         "j_knee",
         "j_hip"
        ],
-       "seconds": 1200
+       "seconds": 1200,
+       "equip": [
+        "gym",
+        "bike"
+       ],
+       "compound": false,
+       "anim": "bike"
       },
       {
        "id": "cardio__recovery__easy_swim",
@@ -4276,7 +5195,12 @@
         "rotator_cuff",
         "j_shoulder"
        ],
-       "seconds": 1200
+       "seconds": 1200,
+       "equip": [
+        "pool"
+       ],
+       "compound": false,
+       "anim": "swim"
       }
      ]
     },
@@ -4316,7 +5240,12 @@
         "j_hip",
         "j_ankle"
        ],
-       "seconds": 2400
+       "seconds": 2400,
+       "equip": [
+        "gym"
+       ],
+       "compound": false,
+       "anim": "walk"
       },
       {
        "id": "cardio__fat_loss__sprint_intervals_hiit",
@@ -4444,6 +5373,11 @@
          "zone": "Zone 1 · 50–60% HRmax"
         }
        ],
+       "equip": [
+        "bodyweight"
+       ],
+       "compound": false,
+       "anim": "run",
        "seconds": 1560
       },
       {
@@ -4652,6 +5586,11 @@
          "zone": "Zone 1 · 50–60% HRmax"
         }
        ],
+       "equip": [
+        "bodyweight"
+       ],
+       "compound": false,
+       "anim": "jump",
        "seconds": 1600
       }
      ]
@@ -4712,6 +5651,11 @@
          "zone": "Zone 1 · 50–60% HRmax"
         }
        ],
+       "equip": [
+        "bodyweight"
+       ],
+       "compound": false,
+       "anim": "run",
        "seconds": 2400
       },
       {
@@ -4789,6 +5733,11 @@
          "zone": "Zone 1 · 50–60% HRmax"
         }
        ],
+       "equip": [
+        "bodyweight"
+       ],
+       "compound": false,
+       "anim": "run",
        "seconds": 3060
       },
       {
@@ -4823,7 +5772,12 @@
         "j_knee",
         "j_ankle"
        ],
-       "seconds": 4500
+       "seconds": 4500,
+       "equip": [
+        "bodyweight"
+       ],
+       "compound": false,
+       "anim": "run"
       }
      ]
     },
@@ -4957,6 +5911,11 @@
          "zone": "Zone 1 · 50–60% HRmax"
         }
        ],
+       "equip": [
+        "bodyweight"
+       ],
+       "compound": false,
+       "anim": "run",
        "seconds": 1860
       },
       {
@@ -5061,6 +6020,12 @@
          "zone": "Zone 1 · 50–60% HRmax"
         }
        ],
+       "equip": [
+        "gym",
+        "bike"
+       ],
+       "compound": false,
+       "anim": "bike",
        "seconds": 2520
       }
      ]
@@ -5102,7 +6067,12 @@
         "upper_traps",
         "j_cervical"
        ],
-       "seconds": 60
+       "seconds": 60,
+       "equip": [
+        "bodyweight"
+       ],
+       "compound": false,
+       "anim": "neck"
       },
       {
        "id": "mobility__mob_neck__chin_tucks",
@@ -5126,7 +6096,12 @@
        "secondary": [
         "j_cervical"
        ],
-       "seconds": 45
+       "seconds": 45,
+       "equip": [
+        "bodyweight"
+       ],
+       "compound": false,
+       "anim": "neck"
       },
       {
        "id": "mobility__mob_neck__upper_trap_stretch",
@@ -5151,7 +6126,12 @@
         "neck",
         "j_cervical"
        ],
-       "seconds": 60
+       "seconds": 60,
+       "equip": [
+        "bodyweight"
+       ],
+       "compound": false,
+       "anim": "neck"
       }
      ]
     },
@@ -5185,7 +6165,12 @@
        "secondary": [
         "j_shoulder"
        ],
-       "seconds": 60
+       "seconds": 60,
+       "equip": [
+        "bodyweight"
+       ],
+       "compound": false,
+       "anim": "arm_circle"
       },
       {
        "id": "mobility__mob_shoulders__wall_slides",
@@ -5212,7 +6197,12 @@
         "j_shoulder",
         "j_scapula"
        ],
-       "seconds": 60
+       "seconds": 60,
+       "equip": [
+        "bodyweight"
+       ],
+       "compound": false,
+       "anim": "lateral_raise"
       },
       {
        "id": "mobility__mob_shoulders__band_dislocates",
@@ -5238,7 +6228,12 @@
         "upper_chest",
         "j_shoulder"
        ],
-       "seconds": 45
+       "seconds": 45,
+       "equip": [
+        "band"
+       ],
+       "compound": false,
+       "anim": "arm_circle"
       },
       {
        "id": "mobility__mob_shoulders__scapular_push_ups",
@@ -5263,7 +6258,12 @@
         "rhomboids",
         "j_scapula"
        ],
-       "seconds": 45
+       "seconds": 45,
+       "equip": [
+        "bodyweight"
+       ],
+       "compound": false,
+       "anim": "push_up"
       }
      ]
     },
@@ -5297,7 +6297,12 @@
         "j_thoracic",
         "j_shoulder"
        ],
-       "seconds": 60
+       "seconds": 60,
+       "equip": [
+        "bodyweight"
+       ],
+       "compound": false,
+       "anim": "twist"
       },
       {
        "id": "mobility__mob_thoracic__thread_the_needle",
@@ -5324,7 +6329,12 @@
         "j_thoracic",
         "j_scapula"
        ],
-       "seconds": 60
+       "seconds": 60,
+       "equip": [
+        "bodyweight"
+       ],
+       "compound": false,
+       "anim": "twist"
       },
       {
        "id": "mobility__mob_thoracic__foam_roller_thoracic_extension",
@@ -5348,7 +6358,12 @@
        "secondary": [
         "j_thoracic"
        ],
-       "seconds": 60
+       "seconds": 60,
+       "equip": [
+        "roller"
+       ],
+       "compound": false,
+       "anim": "floor_stretch"
       },
       {
        "id": "mobility__mob_thoracic__cat_cow",
@@ -5375,7 +6390,12 @@
         "j_lumbar",
         "j_cervical"
        ],
-       "seconds": 60
+       "seconds": 60,
+       "equip": [
+        "bodyweight"
+       ],
+       "compound": false,
+       "anim": "cat_cow"
       }
      ]
     },
@@ -5407,7 +6427,12 @@
        "secondary": [
         "j_wrist"
        ],
-       "seconds": 45
+       "seconds": 45,
+       "equip": [
+        "bodyweight"
+       ],
+       "compound": false,
+       "anim": "arm_circle"
       },
       {
        "id": "mobility__mob_wrists__kneeling_wrist_rocks",
@@ -5433,7 +6458,12 @@
         "j_wrist",
         "j_elbow"
        ],
-       "seconds": 60
+       "seconds": 60,
+       "equip": [
+        "bodyweight"
+       ],
+       "compound": false,
+       "anim": "arm_stretch"
       },
       {
        "id": "mobility__mob_wrists__prayer_reverse_prayer_stretch",
@@ -5457,7 +6487,12 @@
        "secondary": [
         "j_wrist"
        ],
-       "seconds": 60
+       "seconds": 60,
+       "equip": [
+        "bodyweight"
+       ],
+       "compound": false,
+       "anim": "arm_stretch"
       }
      ]
     },
@@ -5491,7 +6526,12 @@
         "erectors",
         "j_lumbar"
        ],
-       "seconds": 45
+       "seconds": 45,
+       "equip": [
+        "bodyweight"
+       ],
+       "compound": false,
+       "anim": "cat_cow"
       },
       {
        "id": "mobility__mob_lumbar__supine_knee_to_chest",
@@ -5517,7 +6557,12 @@
         "j_lumbar",
         "j_hip"
        ],
-       "seconds": 60
+       "seconds": 60,
+       "equip": [
+        "bodyweight"
+       ],
+       "compound": false,
+       "anim": "floor_stretch"
       },
       {
        "id": "mobility__mob_lumbar__child_s_pose_with_side_reach",
@@ -5543,7 +6588,12 @@
         "j_lumbar",
         "j_shoulder"
        ],
-       "seconds": 60
+       "seconds": 60,
+       "equip": [
+        "bodyweight"
+       ],
+       "compound": false,
+       "anim": "child_pose"
       }
      ]
     },
@@ -5577,7 +6627,12 @@
         "adductors",
         "j_hip"
        ],
-       "seconds": 60
+       "seconds": 60,
+       "equip": [
+        "bodyweight"
+       ],
+       "compound": false,
+       "anim": "floor_stretch"
       },
       {
        "id": "mobility__mob_hips__hip_cars",
@@ -5604,7 +6659,12 @@
         "adductors",
         "j_hip"
        ],
-       "seconds": 60
+       "seconds": 60,
+       "equip": [
+        "bodyweight"
+       ],
+       "compound": false,
+       "anim": "leg_swing"
       },
       {
        "id": "mobility__mob_hips__world_s_greatest_stretch",
@@ -5632,7 +6692,12 @@
         "j_hip",
         "j_thoracic"
        ],
-       "seconds": 60
+       "seconds": 60,
+       "equip": [
+        "bodyweight"
+       ],
+       "compound": false,
+       "anim": "lunge"
       },
       {
        "id": "mobility__mob_hips__half_kneeling_hip_flexor_stretch",
@@ -5657,7 +6722,12 @@
        "secondary": [
         "j_hip"
        ],
-       "seconds": 60
+       "seconds": 60,
+       "equip": [
+        "bodyweight"
+       ],
+       "compound": false,
+       "anim": "lunge_stretch"
       },
       {
        "id": "mobility__mob_hips__deep_squat_hold",
@@ -5685,7 +6755,12 @@
         "j_knee",
         "j_ankle"
        ],
-       "seconds": 60
+       "seconds": 60,
+       "equip": [
+        "bodyweight"
+       ],
+       "compound": false,
+       "anim": "squat_hold"
       }
      ]
     },
@@ -5717,7 +6792,12 @@
        "secondary": [
         "j_knee"
        ],
-       "seconds": 45
+       "seconds": 45,
+       "equip": [
+        "bodyweight"
+       ],
+       "compound": false,
+       "anim": "floor_stretch"
       },
       {
        "id": "mobility__mob_knees__couch_stretch",
@@ -5743,7 +6823,12 @@
         "j_knee",
         "j_hip"
        ],
-       "seconds": 60
+       "seconds": 60,
+       "equip": [
+        "bodyweight"
+       ],
+       "compound": false,
+       "anim": "lunge_stretch"
       },
       {
        "id": "mobility__mob_knees__spanish_squat_hold",
@@ -5767,7 +6852,12 @@
        "secondary": [
         "j_knee"
        ],
-       "seconds": 60
+       "seconds": 60,
+       "equip": [
+        "band"
+       ],
+       "compound": false,
+       "anim": "squat_hold"
       }
      ]
     },
@@ -5800,7 +6890,12 @@
        "secondary": [
         "j_ankle"
        ],
-       "seconds": 60
+       "seconds": 60,
+       "equip": [
+        "bodyweight"
+       ],
+       "compound": false,
+       "anim": "floor_stretch"
       },
       {
        "id": "mobility__mob_ankles__ankle_cars",
@@ -5824,7 +6919,12 @@
        "secondary": [
         "j_ankle"
        ],
-       "seconds": 45
+       "seconds": 45,
+       "equip": [
+        "bodyweight"
+       ],
+       "compound": false,
+       "anim": "calf_raise"
       },
       {
        "id": "mobility__mob_ankles__toe_yoga_big_toe_stretch",
@@ -5847,7 +6947,12 @@
        "secondary": [
         "j_ankle"
        ],
-       "seconds": 45
+       "seconds": 45,
+       "equip": [
+        "bodyweight"
+       ],
+       "compound": false,
+       "anim": "calf_raise"
       }
      ]
     },
@@ -5879,7 +6984,12 @@
         "j_thoracic",
         "j_lumbar"
        ],
-       "seconds": 60
+       "seconds": 60,
+       "equip": [
+        "bodyweight"
+       ],
+       "compound": false,
+       "anim": "cat_cow"
       },
       {
        "id": "mobility__mob_daily__thread_the_needle",
@@ -5902,7 +7012,12 @@
        "secondary": [
         "j_thoracic"
        ],
-       "seconds": 60
+       "seconds": 60,
+       "equip": [
+        "bodyweight"
+       ],
+       "compound": false,
+       "anim": "twist"
       },
       {
        "id": "mobility__mob_daily__world_s_greatest_stretch",
@@ -5928,7 +7043,12 @@
         "j_hip",
         "j_thoracic"
        ],
-       "seconds": 90
+       "seconds": 90,
+       "equip": [
+        "bodyweight"
+       ],
+       "compound": false,
+       "anim": "lunge"
       },
       {
        "id": "mobility__mob_daily__90_90_hip_switches",
@@ -5951,7 +7071,12 @@
        "secondary": [
         "j_hip"
        ],
-       "seconds": 60
+       "seconds": 60,
+       "equip": [
+        "bodyweight"
+       ],
+       "compound": false,
+       "anim": "floor_stretch"
       },
       {
        "id": "mobility__mob_daily__deep_squat_hold",
@@ -5976,7 +7101,12 @@
         "j_knee",
         "j_ankle"
        ],
-       "seconds": 60
+       "seconds": 60,
+       "equip": [
+        "bodyweight"
+       ],
+       "compound": false,
+       "anim": "squat_hold"
       },
       {
        "id": "mobility__mob_daily__knee_to_wall_ankle_mobilisation",
@@ -5997,7 +7127,12 @@
        "secondary": [
         "j_ankle"
        ],
-       "seconds": 60
+       "seconds": 60,
+       "equip": [
+        "bodyweight"
+       ],
+       "compound": false,
+       "anim": "floor_stretch"
       },
       {
        "id": "mobility__mob_daily__wall_slides",
@@ -6021,7 +7156,12 @@
         "j_shoulder",
         "j_scapula"
        ],
-       "seconds": 60
+       "seconds": 60,
+       "equip": [
+        "bodyweight"
+       ],
+       "compound": false,
+       "anim": "lateral_raise"
       },
       {
        "id": "mobility__mob_daily__neck_cars",
@@ -6042,7 +7182,12 @@
        "secondary": [
         "j_cervical"
        ],
-       "seconds": 45
+       "seconds": 45,
+       "equip": [
+        "bodyweight"
+       ],
+       "compound": false,
+       "anim": "neck"
       },
       {
        "id": "mobility__mob_daily__child_s_pose_breathing",
@@ -6066,7 +7211,12 @@
         "j_lumbar",
         "j_shoulder"
        ],
-       "seconds": 60
+       "seconds": 60,
+       "equip": [
+        "bodyweight"
+       ],
+       "compound": false,
+       "anim": "child_pose"
       }
      ]
     }
@@ -6104,7 +7254,13 @@
         "lats",
         "quads"
        ],
-       "seconds": 180
+       "seconds": 180,
+       "equip": [
+        "gym",
+        "bike"
+       ],
+       "compound": false,
+       "anim": "erg"
       },
       {
        "id": "warmup__wu_upper__arm_circles",
@@ -6129,7 +7285,12 @@
        "secondary": [
         "j_shoulder"
        ],
-       "seconds": 45
+       "seconds": 45,
+       "equip": [
+        "bodyweight"
+       ],
+       "compound": false,
+       "anim": "arm_circle"
       },
       {
        "id": "warmup__wu_upper__band_dislocates",
@@ -6153,7 +7314,12 @@
        "secondary": [
         "j_shoulder"
        ],
-       "seconds": 45
+       "seconds": 45,
+       "equip": [
+        "band"
+       ],
+       "compound": false,
+       "anim": "arm_circle"
       },
       {
        "id": "warmup__wu_upper__thread_the_needle",
@@ -6176,7 +7342,12 @@
        "secondary": [
         "j_thoracic"
        ],
-       "seconds": 45
+       "seconds": 45,
+       "equip": [
+        "bodyweight"
+       ],
+       "compound": false,
+       "anim": "twist"
       },
       {
        "id": "warmup__wu_upper__band_pull_aparts",
@@ -6201,7 +7372,12 @@
        "secondary": [
         "j_scapula"
        ],
-       "seconds": 45
+       "seconds": 45,
+       "equip": [
+        "band"
+       ],
+       "compound": false,
+       "anim": "rear_delt"
       },
       {
        "id": "warmup__wu_upper__scapular_push_ups",
@@ -6223,7 +7399,12 @@
        "secondary": [
         "j_scapula"
        ],
-       "seconds": 45
+       "seconds": 45,
+       "equip": [
+        "bodyweight"
+       ],
+       "compound": false,
+       "anim": "push_up"
       },
       {
        "id": "warmup__wu_upper__band_external_rotation",
@@ -6245,7 +7426,12 @@
        "secondary": [
         "j_shoulder"
        ],
-       "seconds": 45
+       "seconds": 45,
+       "equip": [
+        "band"
+       ],
+       "compound": false,
+       "anim": "rotation"
       },
       {
        "id": "warmup__wu_upper__ramp_up_sets_of_first_lift",
@@ -6269,7 +7455,12 @@
         "j_shoulder",
         "j_elbow"
        ],
-       "seconds": 120
+       "seconds": 120,
+       "equip": [
+        "gym"
+       ],
+       "compound": false,
+       "anim": "squat"
       }
      ]
     },
@@ -6299,7 +7490,12 @@
         "quads",
         "glute_max"
        ],
-       "seconds": 180
+       "seconds": 180,
+       "equip": [
+        "bike"
+       ],
+       "compound": false,
+       "anim": "bike"
       },
       {
        "id": "warmup__wu_lower__leg_swings_front_back",
@@ -6323,7 +7519,12 @@
        "secondary": [
         "j_hip"
        ],
-       "seconds": 45
+       "seconds": 45,
+       "equip": [
+        "bodyweight"
+       ],
+       "compound": false,
+       "anim": "leg_swing"
       },
       {
        "id": "warmup__wu_lower__leg_swings_side_to_side",
@@ -6346,7 +7547,12 @@
        "secondary": [
         "j_hip"
        ],
-       "seconds": 45
+       "seconds": 45,
+       "equip": [
+        "bodyweight"
+       ],
+       "compound": false,
+       "anim": "abduction"
       },
       {
        "id": "warmup__wu_lower__world_s_greatest_stretch",
@@ -6370,7 +7576,12 @@
         "j_hip",
         "j_thoracic"
        ],
-       "seconds": 60
+       "seconds": 60,
+       "equip": [
+        "bodyweight"
+       ],
+       "compound": false,
+       "anim": "lunge"
       },
       {
        "id": "warmup__wu_lower__knee_to_wall_ankle_mobilisation",
@@ -6391,7 +7602,12 @@
        "secondary": [
         "j_ankle"
        ],
-       "seconds": 45
+       "seconds": 45,
+       "equip": [
+        "bodyweight"
+       ],
+       "compound": false,
+       "anim": "floor_stretch"
       },
       {
        "id": "warmup__wu_lower__glute_bridges",
@@ -6414,7 +7630,12 @@
         "hams_bf",
         "j_hip"
        ],
-       "seconds": 45
+       "seconds": 45,
+       "equip": [
+        "bodyweight"
+       ],
+       "compound": false,
+       "anim": "bridge"
       },
       {
        "id": "warmup__wu_lower__banded_lateral_walk",
@@ -6437,7 +7658,12 @@
         "j_hip",
         "j_knee"
        ],
-       "seconds": 45
+       "seconds": 45,
+       "equip": [
+        "band"
+       ],
+       "compound": false,
+       "anim": "abduction"
       },
       {
        "id": "warmup__wu_lower__bodyweight_squats",
@@ -6463,7 +7689,12 @@
         "j_knee",
         "j_ankle"
        ],
-       "seconds": 45
+       "seconds": 45,
+       "equip": [
+        "bodyweight"
+       ],
+       "compound": false,
+       "anim": "squat"
       },
       {
        "id": "warmup__wu_lower__ramp_up_sets_of_first_lift",
@@ -6486,7 +7717,12 @@
         "j_hip",
         "j_knee"
        ],
-       "seconds": 120
+       "seconds": 120,
+       "equip": [
+        "gym"
+       ],
+       "compound": false,
+       "anim": "squat"
       }
      ]
     },
@@ -6519,7 +7755,12 @@
         "j_ankle",
         "j_shoulder"
        ],
-       "seconds": 60
+       "seconds": 60,
+       "equip": [
+        "bodyweight"
+       ],
+       "compound": false,
+       "anim": "jumping_jack"
       },
       {
        "id": "warmup__wu_full__inchworms",
@@ -6544,7 +7785,12 @@
         "j_shoulder",
         "j_hip"
        ],
-       "seconds": 60
+       "seconds": 60,
+       "equip": [
+        "bodyweight"
+       ],
+       "compound": false,
+       "anim": "hinge"
       },
       {
        "id": "warmup__wu_full__world_s_greatest_stretch",
@@ -6567,7 +7813,12 @@
         "j_hip",
         "j_thoracic"
        ],
-       "seconds": 60
+       "seconds": 60,
+       "equip": [
+        "bodyweight"
+       ],
+       "compound": false,
+       "anim": "lunge"
       },
       {
        "id": "warmup__wu_full__arm_circles",
@@ -6589,7 +7840,12 @@
        "secondary": [
         "j_shoulder"
        ],
-       "seconds": 30
+       "seconds": 30,
+       "equip": [
+        "bodyweight"
+       ],
+       "compound": false,
+       "anim": "arm_circle"
       },
       {
        "id": "warmup__wu_full__glute_bridges",
@@ -6610,7 +7866,12 @@
        "secondary": [
         "j_hip"
        ],
-       "seconds": 45
+       "seconds": 45,
+       "equip": [
+        "bodyweight"
+       ],
+       "compound": false,
+       "anim": "bridge"
       },
       {
        "id": "warmup__wu_full__bodyweight_squats",
@@ -6634,7 +7895,12 @@
         "j_hip",
         "j_ankle"
        ],
-       "seconds": 45
+       "seconds": 45,
+       "equip": [
+        "bodyweight"
+       ],
+       "compound": false,
+       "anim": "squat"
       },
       {
        "id": "warmup__wu_full__push_ups_easy",
@@ -6657,7 +7923,12 @@
         "j_shoulder",
         "j_elbow"
        ],
-       "seconds": 45
+       "seconds": 45,
+       "equip": [
+        "bodyweight"
+       ],
+       "compound": false,
+       "anim": "push_up"
       }
      ]
     },
@@ -6687,7 +7958,12 @@
         "gastrocnemius",
         "glute_max"
        ],
-       "seconds": 180
+       "seconds": 180,
+       "equip": [
+        "bodyweight"
+       ],
+       "compound": false,
+       "anim": "walk"
       },
       {
        "id": "warmup__wu_run__leg_swings_front_back",
@@ -6709,7 +7985,12 @@
        "secondary": [
         "j_hip"
        ],
-       "seconds": 45
+       "seconds": 45,
+       "equip": [
+        "bodyweight"
+       ],
+       "compound": false,
+       "anim": "leg_swing"
       },
       {
        "id": "warmup__wu_run__walking_lunges_with_reach",
@@ -6733,7 +8014,12 @@
         "j_hip",
         "j_knee"
        ],
-       "seconds": 45
+       "seconds": 45,
+       "equip": [
+        "bodyweight"
+       ],
+       "compound": false,
+       "anim": "lunge"
       },
       {
        "id": "warmup__wu_run__a_skips",
@@ -6757,7 +8043,12 @@
         "j_hip",
         "j_ankle"
        ],
-       "seconds": 30
+       "seconds": 30,
+       "equip": [
+        "bodyweight"
+       ],
+       "compound": false,
+       "anim": "run"
       },
       {
        "id": "warmup__wu_run__high_knees",
@@ -6779,7 +8070,12 @@
        "secondary": [
         "j_hip"
        ],
-       "seconds": 30
+       "seconds": 30,
+       "equip": [
+        "bodyweight"
+       ],
+       "compound": false,
+       "anim": "run"
       },
       {
        "id": "warmup__wu_run__butt_kicks",
@@ -6801,7 +8097,12 @@
        "secondary": [
         "j_knee"
        ],
-       "seconds": 30
+       "seconds": 30,
+       "equip": [
+        "bodyweight"
+       ],
+       "compound": false,
+       "anim": "run"
       },
       {
        "id": "warmup__wu_run__ankle_hops",
@@ -6823,7 +8124,12 @@
        "secondary": [
         "j_ankle"
        ],
-       "seconds": 30
+       "seconds": 30,
+       "equip": [
+        "bodyweight"
+       ],
+       "compound": false,
+       "anim": "jump"
       },
       {
        "id": "warmup__wu_run__strides",
@@ -6850,7 +8156,12 @@
         "j_knee",
         "j_ankle"
        ],
-       "seconds": 60
+       "seconds": 60,
+       "equip": [
+        "bodyweight"
+       ],
+       "compound": false,
+       "anim": "run"
       }
      ]
     },
@@ -6880,7 +8191,12 @@
         "j_ankle",
         "j_shoulder"
        ],
-       "seconds": 60
+       "seconds": 60,
+       "equip": [
+        "bodyweight"
+       ],
+       "compound": false,
+       "anim": "jumping_jack"
       },
       {
        "id": "warmup__wu_quick__arm_circles",
@@ -6902,7 +8218,12 @@
        "secondary": [
         "j_shoulder"
        ],
-       "seconds": 30
+       "seconds": 30,
+       "equip": [
+        "bodyweight"
+       ],
+       "compound": false,
+       "anim": "arm_circle"
       },
       {
        "id": "warmup__wu_quick__leg_swings",
@@ -6925,7 +8246,12 @@
        "secondary": [
         "j_hip"
        ],
-       "seconds": 60
+       "seconds": 60,
+       "equip": [
+        "bodyweight"
+       ],
+       "compound": false,
+       "anim": "leg_swing"
       },
       {
        "id": "warmup__wu_quick__inchworms",
@@ -6948,7 +8274,12 @@
         "j_hip",
         "j_shoulder"
        ],
-       "seconds": 60
+       "seconds": 60,
+       "equip": [
+        "bodyweight"
+       ],
+       "compound": false,
+       "anim": "hinge"
       },
       {
        "id": "warmup__wu_quick__bodyweight_squats",
@@ -6971,7 +8302,12 @@
         "j_knee",
         "j_hip"
        ],
-       "seconds": 45
+       "seconds": 45,
+       "equip": [
+        "bodyweight"
+       ],
+       "compound": false,
+       "anim": "squat"
       },
       {
        "id": "warmup__wu_quick__glute_bridges",
@@ -6992,7 +8328,12 @@
        "secondary": [
         "j_hip"
        ],
-       "seconds": 45
+       "seconds": 45,
+       "equip": [
+        "bodyweight"
+       ],
+       "compound": false,
+       "anim": "bridge"
       }
      ]
     }
@@ -7027,7 +8368,12 @@
         "cardio_system"
        ],
        "secondary": [],
-       "seconds": 180
+       "seconds": 180,
+       "equip": [
+        "bodyweight"
+       ],
+       "compound": false,
+       "anim": "walk"
       },
       {
        "id": "cooldown__cd_upper__doorway_pec_stretch",
@@ -7051,7 +8397,12 @@
        "secondary": [
         "j_shoulder"
        ],
-       "seconds": 60
+       "seconds": 60,
+       "equip": [
+        "bodyweight"
+       ],
+       "compound": false,
+       "anim": "fly"
       },
       {
        "id": "cooldown__cd_upper__cross_body_shoulder_stretch",
@@ -7073,7 +8424,12 @@
         "rhomboids",
         "j_shoulder"
        ],
-       "seconds": 60
+       "seconds": 60,
+       "equip": [
+        "bodyweight"
+       ],
+       "compound": false,
+       "anim": "arm_stretch"
       },
       {
        "id": "cooldown__cd_upper__overhead_triceps_stretch",
@@ -7097,7 +8453,12 @@
         "j_shoulder",
         "j_elbow"
        ],
-       "seconds": 60
+       "seconds": 60,
+       "equip": [
+        "bodyweight"
+       ],
+       "compound": false,
+       "anim": "overhead_ext"
       },
       {
        "id": "cooldown__cd_upper__biceps_wall_stretch",
@@ -7122,7 +8483,12 @@
         "j_shoulder",
         "j_elbow"
        ],
-       "seconds": 60
+       "seconds": 60,
+       "equip": [
+        "bodyweight"
+       ],
+       "compound": false,
+       "anim": "arm_stretch"
       },
       {
        "id": "cooldown__cd_upper__child_s_pose",
@@ -7145,7 +8511,12 @@
         "j_shoulder",
         "j_lumbar"
        ],
-       "seconds": 60
+       "seconds": 60,
+       "equip": [
+        "bodyweight"
+       ],
+       "compound": false,
+       "anim": "child_pose"
       },
       {
        "id": "cooldown__cd_upper__wrist_flexor_extensor_stretch",
@@ -7168,7 +8539,12 @@
         "j_wrist",
         "j_elbow"
        ],
-       "seconds": 60
+       "seconds": 60,
+       "equip": [
+        "bodyweight"
+       ],
+       "compound": false,
+       "anim": "arm_stretch"
       },
       {
        "id": "cooldown__cd_upper__box_breathing",
@@ -7190,7 +8566,12 @@
         "tva"
        ],
        "secondary": [],
-       "seconds": 60
+       "seconds": 60,
+       "equip": [
+        "bodyweight"
+       ],
+       "compound": false,
+       "anim": "breathing"
       }
      ]
     },
@@ -7217,7 +8598,12 @@
         "cardio_system"
        ],
        "secondary": [],
-       "seconds": 180
+       "seconds": 180,
+       "equip": [
+        "bodyweight"
+       ],
+       "compound": false,
+       "anim": "bike"
       },
       {
        "id": "cooldown__cd_lower__half_kneeling_hip_flexor_stretch",
@@ -7239,7 +8625,12 @@
        "secondary": [
         "j_hip"
        ],
-       "seconds": 60
+       "seconds": 60,
+       "equip": [
+        "bodyweight"
+       ],
+       "compound": false,
+       "anim": "lunge_stretch"
       },
       {
        "id": "cooldown__cd_lower__standing_quad_stretch",
@@ -7262,7 +8653,12 @@
        "secondary": [
         "j_knee"
        ],
-       "seconds": 60
+       "seconds": 60,
+       "equip": [
+        "bodyweight"
+       ],
+       "compound": false,
+       "anim": "quad_stretch"
       },
       {
        "id": "cooldown__cd_lower__seated_hamstring_stretch",
@@ -7287,7 +8683,12 @@
         "j_hip",
         "j_knee"
        ],
-       "seconds": 60
+       "seconds": 60,
+       "equip": [
+        "bodyweight"
+       ],
+       "compound": false,
+       "anim": "hinge_stretch"
       },
       {
        "id": "cooldown__cd_lower__figure_4_stretch",
@@ -7310,7 +8711,12 @@
        "secondary": [
         "j_hip"
        ],
-       "seconds": 60
+       "seconds": 60,
+       "equip": [
+        "bodyweight"
+       ],
+       "compound": false,
+       "anim": "floor_stretch"
       },
       {
        "id": "cooldown__cd_lower__butterfly_stretch",
@@ -7332,7 +8738,12 @@
        "secondary": [
         "j_hip"
        ],
-       "seconds": 45
+       "seconds": 45,
+       "equip": [
+        "bodyweight"
+       ],
+       "compound": false,
+       "anim": "floor_stretch"
       },
       {
        "id": "cooldown__cd_lower__wall_calf_stretch",
@@ -7355,7 +8766,12 @@
        "secondary": [
         "j_ankle"
        ],
-       "seconds": 60
+       "seconds": 60,
+       "equip": [
+        "bodyweight"
+       ],
+       "compound": false,
+       "anim": "lunge_stretch"
       },
       {
        "id": "cooldown__cd_lower__diaphragmatic_breathing",
@@ -7376,7 +8792,12 @@
         "tva"
        ],
        "secondary": [],
-       "seconds": 60
+       "seconds": 60,
+       "equip": [
+        "bodyweight"
+       ],
+       "compound": false,
+       "anim": "breathing"
       }
      ]
     },
@@ -7403,7 +8824,12 @@
         "cardio_system"
        ],
        "secondary": [],
-       "seconds": 240
+       "seconds": 240,
+       "equip": [
+        "bodyweight"
+       ],
+       "compound": false,
+       "anim": "walk"
       },
       {
        "id": "cooldown__cd_run__standing_quad_stretch",
@@ -7424,7 +8850,12 @@
        "secondary": [
         "j_knee"
        ],
-       "seconds": 45
+       "seconds": 45,
+       "equip": [
+        "bodyweight"
+       ],
+       "compound": false,
+       "anim": "quad_stretch"
       },
       {
        "id": "cooldown__cd_run__wall_calf_stretch",
@@ -7446,7 +8877,12 @@
        "secondary": [
         "j_ankle"
        ],
-       "seconds": 60
+       "seconds": 60,
+       "equip": [
+        "bodyweight"
+       ],
+       "compound": false,
+       "anim": "lunge_stretch"
       },
       {
        "id": "cooldown__cd_run__standing_hamstring_stretch",
@@ -7468,7 +8904,12 @@
        "secondary": [
         "j_hip"
        ],
-       "seconds": 45
+       "seconds": 45,
+       "equip": [
+        "bodyweight"
+       ],
+       "compound": false,
+       "anim": "lunge_stretch"
       },
       {
        "id": "cooldown__cd_run__half_kneeling_hip_flexor_stretch",
@@ -7489,7 +8930,12 @@
        "secondary": [
         "j_hip"
        ],
-       "seconds": 60
+       "seconds": 60,
+       "equip": [
+        "bodyweight"
+       ],
+       "compound": false,
+       "anim": "lunge_stretch"
       },
       {
        "id": "cooldown__cd_run__figure_4_stretch",
@@ -7511,7 +8957,12 @@
        "secondary": [
         "j_hip"
        ],
-       "seconds": 60
+       "seconds": 60,
+       "equip": [
+        "bodyweight"
+       ],
+       "compound": false,
+       "anim": "floor_stretch"
       }
      ]
     },
@@ -7539,7 +8990,12 @@
         "rectus_femoris"
        ],
        "secondary": [],
-       "seconds": 90
+       "seconds": 90,
+       "equip": [
+        "roller"
+       ],
+       "compound": false,
+       "anim": "floor_stretch"
       },
       {
        "id": "cooldown__cd_recovery__foam_roll_upper_back",
@@ -7563,7 +9019,12 @@
        "secondary": [
         "j_thoracic"
        ],
-       "seconds": 60
+       "seconds": 60,
+       "equip": [
+        "roller"
+       ],
+       "compound": false,
+       "anim": "floor_stretch"
       },
       {
        "id": "cooldown__cd_recovery__foam_roll_lats",
@@ -7585,7 +9046,12 @@
        "secondary": [
         "j_shoulder"
        ],
-       "seconds": 60
+       "seconds": 60,
+       "equip": [
+        "roller"
+       ],
+       "compound": false,
+       "anim": "floor_stretch"
       },
       {
        "id": "cooldown__cd_recovery__supine_twist",
@@ -7609,7 +9075,12 @@
         "j_lumbar",
         "j_thoracic"
        ],
-       "seconds": 60
+       "seconds": 60,
+       "equip": [
+        "bodyweight"
+       ],
+       "compound": false,
+       "anim": "twist"
       },
       {
        "id": "cooldown__cd_recovery__happy_baby",
@@ -7632,7 +9103,12 @@
        "secondary": [
         "j_hip"
        ],
-       "seconds": 45
+       "seconds": 45,
+       "equip": [
+        "bodyweight"
+       ],
+       "compound": false,
+       "anim": "floor_stretch"
       },
       {
        "id": "cooldown__cd_recovery__legs_up_the_wall",
@@ -7652,7 +9128,12 @@
         "hams_bf"
        ],
        "secondary": [],
-       "seconds": 120
+       "seconds": 120,
+       "equip": [
+        "bodyweight"
+       ],
+       "compound": false,
+       "anim": "floor_stretch"
       },
       {
        "id": "cooldown__cd_recovery__box_breathing",
@@ -7674,7 +9155,1567 @@
         "tva"
        ],
        "secondary": [],
-       "seconds": 90
+       "seconds": 90,
+       "equip": [
+        "bodyweight"
+       ],
+       "compound": false,
+       "anim": "breathing"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "race",
+   "name": "Endurance & Race",
+   "tagline": "Run, bike, swim, bricks and HYROX",
+   "icon": "race",
+   "groups": [
+    {
+     "id": "race__run",
+     "name": "Running",
+     "summary": "Run sessions for triathlon, HYROX and general endurance.",
+     "routine": false,
+     "activities": [
+      {
+       "id": "race__run__easy_run",
+       "name": "Easy run",
+       "equipment": "Outdoors or treadmill",
+       "level": "Beginner",
+       "prescription": "30–60 min in Zone 2",
+       "steps": [
+        "Start slowly",
+        "Hold a conversational pace",
+        "Finish feeling you could do more"
+       ],
+       "cues": [
+        "Short, quick steps",
+        "Relaxed shoulders"
+       ],
+       "mistakes": [
+        "Running easy days too hard"
+       ],
+       "primary": [
+        "cardio_system"
+       ],
+       "secondary": [
+        "glute_max",
+        "hams_bf",
+        "gastrocnemius",
+        "soleus",
+        "hip_flexors",
+        "vastus_lateralis",
+        "j_hip",
+        "j_knee",
+        "j_ankle"
+       ],
+       "seconds": 2400,
+       "equip": [
+        "bodyweight"
+       ],
+       "compound": false,
+       "anim": "run"
+      },
+      {
+       "id": "race__run__long_run",
+       "name": "Long run",
+       "equipment": "Outdoors or treadmill",
+       "level": "Intermediate",
+       "prescription": "60–150 min in Zone 2",
+       "steps": [
+        "Easy start for 10 min",
+        "Settle into Zone 2",
+        "Fuel every 30–45 min after the first hour"
+       ],
+       "cues": [
+        "Practise race nutrition",
+        "Walk breaks are fine"
+       ],
+       "mistakes": [
+        "Pace creeping into Zone 3"
+       ],
+       "primary": [
+        "cardio_system"
+       ],
+       "secondary": [
+        "glute_max",
+        "hams_bf",
+        "gastrocnemius",
+        "soleus",
+        "hip_flexors",
+        "vastus_lateralis",
+        "j_hip",
+        "j_knee",
+        "j_ankle"
+       ],
+       "seconds": 4500,
+       "equip": [
+        "bodyweight"
+       ],
+       "compound": false,
+       "anim": "run"
+      },
+      {
+       "id": "race__run__run_intervals_6_3_min",
+       "name": "Run intervals (6 × 3 min)",
+       "equipment": "Track or treadmill",
+       "level": "Intermediate",
+       "prescription": "6 × 3 min hard / 2 min jog",
+       "steps": [
+        "Warm up 10 min",
+        "3 min at Zone 4",
+        "2 min easy jog",
+        "Repeat 6 times"
+       ],
+       "cues": [
+        "Even splits",
+        "Relaxed form when tired"
+       ],
+       "mistakes": [
+        "First rep too fast"
+       ],
+       "primary": [
+        "cardio_system"
+       ],
+       "secondary": [
+        "glute_max",
+        "hams_bf",
+        "gastrocnemius",
+        "soleus",
+        "hip_flexors",
+        "vastus_lateralis",
+        "j_hip",
+        "j_knee",
+        "j_ankle"
+       ],
+       "plan": [
+        {
+         "label": "Warm-up",
+         "seconds": 600,
+         "zone": "Zone 2 · 60–70% HRmax"
+        },
+        {
+         "label": "Hard 1/6",
+         "seconds": 180,
+         "zone": "Zone 4 · 80–90% HRmax"
+        },
+        {
+         "label": "Jog 1/6",
+         "seconds": 120,
+         "zone": "Zone 1 · 50–60% HRmax"
+        },
+        {
+         "label": "Hard 2/6",
+         "seconds": 180,
+         "zone": "Zone 4 · 80–90% HRmax"
+        },
+        {
+         "label": "Jog 2/6",
+         "seconds": 120,
+         "zone": "Zone 1 · 50–60% HRmax"
+        },
+        {
+         "label": "Hard 3/6",
+         "seconds": 180,
+         "zone": "Zone 4 · 80–90% HRmax"
+        },
+        {
+         "label": "Jog 3/6",
+         "seconds": 120,
+         "zone": "Zone 1 · 50–60% HRmax"
+        },
+        {
+         "label": "Hard 4/6",
+         "seconds": 180,
+         "zone": "Zone 4 · 80–90% HRmax"
+        },
+        {
+         "label": "Jog 4/6",
+         "seconds": 120,
+         "zone": "Zone 1 · 50–60% HRmax"
+        },
+        {
+         "label": "Hard 5/6",
+         "seconds": 180,
+         "zone": "Zone 4 · 80–90% HRmax"
+        },
+        {
+         "label": "Jog 5/6",
+         "seconds": 120,
+         "zone": "Zone 1 · 50–60% HRmax"
+        },
+        {
+         "label": "Hard 6/6",
+         "seconds": 180,
+         "zone": "Zone 4 · 80–90% HRmax"
+        },
+        {
+         "label": "Jog 6/6",
+         "seconds": 120,
+         "zone": "Zone 1 · 50–60% HRmax"
+        },
+        {
+         "label": "Cool-down",
+         "seconds": 300,
+         "zone": "Zone 1 · 50–60% HRmax"
+        }
+       ],
+       "equip": [
+        "bodyweight"
+       ],
+       "compound": false,
+       "anim": "run",
+       "seconds": 2700
+      },
+      {
+       "id": "race__run__brick_run_off_the_bike",
+       "name": "Brick run (off the bike)",
+       "equipment": "Outdoors or treadmill",
+       "level": "Intermediate",
+       "prescription": "10–20 min straight after a ride",
+       "steps": [
+        "Change shoes quickly after the ride",
+        "Run the first 5 min easy as legs adapt",
+        "Settle into target pace"
+       ],
+       "cues": [
+        "Quick cadence",
+        "Short steps first"
+       ],
+       "mistakes": [
+        "Starting too fast on heavy legs"
+       ],
+       "primary": [
+        "cardio_system"
+       ],
+       "secondary": [
+        "glute_max",
+        "hams_bf",
+        "gastrocnemius",
+        "soleus",
+        "hip_flexors",
+        "vastus_lateralis",
+        "j_hip",
+        "j_knee",
+        "j_ankle"
+       ],
+       "seconds": 900,
+       "equip": [
+        "bodyweight"
+       ],
+       "compound": false,
+       "anim": "run"
+      }
+     ]
+    },
+    {
+     "id": "race__bike",
+     "name": "Cycling",
+     "summary": "Ride sessions for triathlon and aerobic fitness.",
+     "routine": false,
+     "activities": [
+      {
+       "id": "race__bike__endurance_ride",
+       "name": "Endurance ride",
+       "equipment": "Bike or trainer",
+       "level": "Beginner",
+       "prescription": "60–180 min in Zone 2",
+       "steps": [
+        "Spin easy 10 min",
+        "Hold steady Zone 2",
+        "Cadence 80–95 rpm"
+       ],
+       "cues": [
+        "Eat and drink every 20–30 min on long rides"
+       ],
+       "mistakes": [
+        "Surging on hills"
+       ],
+       "primary": [
+        "cardio_system"
+       ],
+       "secondary": [
+        "vastus_lateralis",
+        "vastus_medialis",
+        "glute_max",
+        "hams_bf",
+        "gastrocnemius",
+        "j_knee",
+        "j_hip"
+       ],
+       "seconds": 3600,
+       "equip": [
+        "bike"
+       ],
+       "compound": false,
+       "anim": "bike"
+      },
+      {
+       "id": "race__bike__sweet_spot_intervals_3_12_min",
+       "name": "Sweet-spot intervals (3 × 12 min)",
+       "equipment": "Bike or trainer",
+       "level": "Intermediate",
+       "prescription": "3 × 12 min upper Zone 3 / 4 min easy",
+       "steps": [
+        "Warm up 10 min",
+        "12 min at a strong, sustainable effort",
+        "4 min easy",
+        "Repeat 3 times"
+       ],
+       "cues": [
+        "Steady power",
+        "Seated, smooth pedalling"
+       ],
+       "mistakes": [
+        "Going into Zone 5"
+       ],
+       "primary": [
+        "cardio_system"
+       ],
+       "secondary": [
+        "vastus_lateralis",
+        "vastus_medialis",
+        "glute_max",
+        "hams_bf",
+        "gastrocnemius",
+        "j_knee",
+        "j_hip"
+       ],
+       "plan": [
+        {
+         "label": "Warm-up",
+         "seconds": 600,
+         "zone": "Zone 2 · 60–70% HRmax"
+        },
+        {
+         "label": "Sweet spot 1/3",
+         "seconds": 720,
+         "zone": "Zone 3–4 · 78–85% HRmax"
+        },
+        {
+         "label": "Easy 1/3",
+         "seconds": 240,
+         "zone": "Zone 1 · 50–60% HRmax"
+        },
+        {
+         "label": "Sweet spot 2/3",
+         "seconds": 720,
+         "zone": "Zone 3–4 · 78–85% HRmax"
+        },
+        {
+         "label": "Easy 2/3",
+         "seconds": 240,
+         "zone": "Zone 1 · 50–60% HRmax"
+        },
+        {
+         "label": "Sweet spot 3/3",
+         "seconds": 720,
+         "zone": "Zone 3–4 · 78–85% HRmax"
+        },
+        {
+         "label": "Easy 3/3",
+         "seconds": 240,
+         "zone": "Zone 1 · 50–60% HRmax"
+        },
+        {
+         "label": "Cool-down",
+         "seconds": 300,
+         "zone": "Zone 1 · 50–60% HRmax"
+        }
+       ],
+       "equip": [
+        "bike"
+       ],
+       "compound": false,
+       "anim": "bike",
+       "seconds": 3780
+      },
+      {
+       "id": "race__bike__bike_vo2_intervals_5_4_min",
+       "name": "Bike VO2 intervals (5 × 4 min)",
+       "equipment": "Bike or trainer",
+       "level": "Advanced",
+       "prescription": "5 × 4 min hard / 3 min easy",
+       "steps": [
+        "Warm up 12 min",
+        "4 min hard",
+        "3 min easy spin",
+        "Repeat 5 times"
+       ],
+       "cues": [
+        "Hard but even",
+        "Breathe deeply"
+       ],
+       "mistakes": [
+        "Too little recovery"
+       ],
+       "primary": [
+        "cardio_system"
+       ],
+       "secondary": [
+        "vastus_lateralis",
+        "vastus_medialis",
+        "glute_max",
+        "hams_bf",
+        "gastrocnemius",
+        "j_knee",
+        "j_hip"
+       ],
+       "plan": [
+        {
+         "label": "Warm-up",
+         "seconds": 720,
+         "zone": "Zone 2 · 60–70% HRmax"
+        },
+        {
+         "label": "Hard 1/5",
+         "seconds": 240,
+         "zone": "85–95% HRmax"
+        },
+        {
+         "label": "Easy 1/5",
+         "seconds": 180,
+         "zone": "Zone 1 · 50–60% HRmax"
+        },
+        {
+         "label": "Hard 2/5",
+         "seconds": 240,
+         "zone": "85–95% HRmax"
+        },
+        {
+         "label": "Easy 2/5",
+         "seconds": 180,
+         "zone": "Zone 1 · 50–60% HRmax"
+        },
+        {
+         "label": "Hard 3/5",
+         "seconds": 240,
+         "zone": "85–95% HRmax"
+        },
+        {
+         "label": "Easy 3/5",
+         "seconds": 180,
+         "zone": "Zone 1 · 50–60% HRmax"
+        },
+        {
+         "label": "Hard 4/5",
+         "seconds": 240,
+         "zone": "85–95% HRmax"
+        },
+        {
+         "label": "Easy 4/5",
+         "seconds": 180,
+         "zone": "Zone 1 · 50–60% HRmax"
+        },
+        {
+         "label": "Hard 5/5",
+         "seconds": 240,
+         "zone": "85–95% HRmax"
+        },
+        {
+         "label": "Easy 5/5",
+         "seconds": 180,
+         "zone": "Zone 1 · 50–60% HRmax"
+        },
+        {
+         "label": "Cool-down",
+         "seconds": 300,
+         "zone": "Zone 1 · 50–60% HRmax"
+        }
+       ],
+       "equip": [
+        "bike"
+       ],
+       "compound": false,
+       "anim": "bike",
+       "seconds": 3120
+      },
+      {
+       "id": "race__bike__recovery_spin",
+       "name": "Recovery spin",
+       "equipment": "Bike or trainer",
+       "level": "Beginner",
+       "prescription": "20–40 min Zone 1",
+       "steps": [
+        "Very light gear",
+        "High cadence",
+        "Keep it easy"
+       ],
+       "cues": [
+        "Should feel refreshing"
+       ],
+       "mistakes": [
+        "Adding intensity"
+       ],
+       "primary": [
+        "cardio_system"
+       ],
+       "secondary": [
+        "vastus_lateralis",
+        "vastus_medialis",
+        "glute_max",
+        "hams_bf",
+        "gastrocnemius",
+        "j_knee",
+        "j_hip"
+       ],
+       "seconds": 1800,
+       "equip": [
+        "bike"
+       ],
+       "compound": false,
+       "anim": "bike"
+      }
+     ]
+    },
+    {
+     "id": "race__swim",
+     "name": "Swimming",
+     "summary": "Pool sessions: technique, endurance and threshold.",
+     "routine": false,
+     "activities": [
+      {
+       "id": "race__swim__technique_swim",
+       "name": "Technique swim",
+       "equipment": "Pool",
+       "level": "Beginner",
+       "prescription": "30–40 min drills + easy swimming",
+       "steps": [
+        "Warm up 200 m easy",
+        "Drills: catch-up, fingertip drag, side kick (4 × 50 m each)",
+        "Finish 200 m easy"
+       ],
+       "cues": [
+        "Long body line",
+        "Exhale underwater"
+       ],
+       "mistakes": [
+        "Lifting the head to breathe"
+       ],
+       "primary": [
+        "cardio_system"
+       ],
+       "secondary": [
+        "lats",
+        "front_delt",
+        "rear_delt",
+        "rotator_cuff",
+        "triceps_long",
+        "tva",
+        "j_shoulder"
+       ],
+       "seconds": 2100,
+       "equip": [
+        "pool"
+       ],
+       "compound": false,
+       "anim": "swim"
+      },
+      {
+       "id": "race__swim__endurance_swim",
+       "name": "Endurance swim",
+       "equipment": "Pool or open water",
+       "level": "Intermediate",
+       "prescription": "1,500–3,000 m steady",
+       "steps": [
+        "Warm up 300 m",
+        "Swim continuously at a steady, relaxed pace",
+        "Cool down 200 m"
+       ],
+       "cues": [
+        "Bilateral breathing",
+        "Sight every 6–8 strokes in open water"
+       ],
+       "mistakes": [
+        "Starting too fast"
+       ],
+       "primary": [
+        "cardio_system"
+       ],
+       "secondary": [
+        "lats",
+        "front_delt",
+        "rear_delt",
+        "rotator_cuff",
+        "triceps_long",
+        "tva",
+        "j_shoulder"
+       ],
+       "seconds": 2700,
+       "equip": [
+        "pool"
+       ],
+       "compound": false,
+       "anim": "swim"
+      },
+      {
+       "id": "race__swim__threshold_swim_10_2_min",
+       "name": "Threshold swim (10 × 2 min)",
+       "equipment": "Pool",
+       "level": "Intermediate",
+       "prescription": "10 × 2 min strong / 20 s rest",
+       "steps": [
+        "Warm up 300 m",
+        "Swim 2 min at strong, steady pace",
+        "Rest 20 s",
+        "Repeat 10 times"
+       ],
+       "cues": [
+        "Hold the same pace every rep"
+       ],
+       "mistakes": [
+        "Fading after rep 4"
+       ],
+       "primary": [
+        "cardio_system"
+       ],
+       "secondary": [
+        "lats",
+        "front_delt",
+        "rear_delt",
+        "rotator_cuff",
+        "triceps_long",
+        "tva",
+        "j_shoulder"
+       ],
+       "plan": [
+        {
+         "label": "Warm-up",
+         "seconds": 420,
+         "zone": "Zone 2 · 60–70% HRmax"
+        },
+        {
+         "label": "Strong 1/10",
+         "seconds": 120,
+         "zone": "Zone 4 · 80–90% HRmax"
+        },
+        {
+         "label": "Rest 1/10",
+         "seconds": 20,
+         "zone": ""
+        },
+        {
+         "label": "Strong 2/10",
+         "seconds": 120,
+         "zone": "Zone 4 · 80–90% HRmax"
+        },
+        {
+         "label": "Rest 2/10",
+         "seconds": 20,
+         "zone": ""
+        },
+        {
+         "label": "Strong 3/10",
+         "seconds": 120,
+         "zone": "Zone 4 · 80–90% HRmax"
+        },
+        {
+         "label": "Rest 3/10",
+         "seconds": 20,
+         "zone": ""
+        },
+        {
+         "label": "Strong 4/10",
+         "seconds": 120,
+         "zone": "Zone 4 · 80–90% HRmax"
+        },
+        {
+         "label": "Rest 4/10",
+         "seconds": 20,
+         "zone": ""
+        },
+        {
+         "label": "Strong 5/10",
+         "seconds": 120,
+         "zone": "Zone 4 · 80–90% HRmax"
+        },
+        {
+         "label": "Rest 5/10",
+         "seconds": 20,
+         "zone": ""
+        },
+        {
+         "label": "Strong 6/10",
+         "seconds": 120,
+         "zone": "Zone 4 · 80–90% HRmax"
+        },
+        {
+         "label": "Rest 6/10",
+         "seconds": 20,
+         "zone": ""
+        },
+        {
+         "label": "Strong 7/10",
+         "seconds": 120,
+         "zone": "Zone 4 · 80–90% HRmax"
+        },
+        {
+         "label": "Rest 7/10",
+         "seconds": 20,
+         "zone": ""
+        },
+        {
+         "label": "Strong 8/10",
+         "seconds": 120,
+         "zone": "Zone 4 · 80–90% HRmax"
+        },
+        {
+         "label": "Rest 8/10",
+         "seconds": 20,
+         "zone": ""
+        },
+        {
+         "label": "Strong 9/10",
+         "seconds": 120,
+         "zone": "Zone 4 · 80–90% HRmax"
+        },
+        {
+         "label": "Rest 9/10",
+         "seconds": 20,
+         "zone": ""
+        },
+        {
+         "label": "Strong 10/10",
+         "seconds": 120,
+         "zone": "Zone 4 · 80–90% HRmax"
+        },
+        {
+         "label": "Rest 10/10",
+         "seconds": 20,
+         "zone": ""
+        },
+        {
+         "label": "Cool-down",
+         "seconds": 240,
+         "zone": "Zone 1 · 50–60% HRmax"
+        }
+       ],
+       "equip": [
+        "pool"
+       ],
+       "compound": false,
+       "anim": "swim",
+       "seconds": 2060
+      }
+     ]
+    },
+    {
+     "id": "race__brick",
+     "name": "Brick & race-pace sessions",
+     "summary": "Back-to-back bike → run sessions that teach your legs to run off the bike.",
+     "routine": false,
+     "activities": [
+      {
+       "id": "race__brick__bike_run_brick",
+       "name": "Bike → run brick",
+       "equipment": "Bike + running shoes",
+       "level": "Intermediate",
+       "prescription": "60 min ride + 15 min run",
+       "steps": [
+        "Ride 60 min in Zone 2",
+        "Transition quickly",
+        "Run 15 min, first 5 min easy"
+       ],
+       "cues": [
+        "Rack your run kit before you start"
+       ],
+       "mistakes": [
+        "Long transition"
+       ],
+       "primary": [
+        "cardio_system"
+       ],
+       "secondary": [
+        "vastus_lateralis",
+        "vastus_medialis",
+        "glute_max",
+        "hams_bf",
+        "gastrocnemius",
+        "j_knee",
+        "j_hip",
+        "glute_max",
+        "hams_bf",
+        "gastrocnemius",
+        "soleus",
+        "hip_flexors",
+        "vastus_lateralis",
+        "j_hip",
+        "j_knee",
+        "j_ankle"
+       ],
+       "plan": [
+        {
+         "label": "Ride",
+         "seconds": 3600,
+         "zone": "Zone 2 · 60–70% HRmax"
+        },
+        {
+         "label": "Transition",
+         "seconds": 120,
+         "zone": ""
+        },
+        {
+         "label": "Run",
+         "seconds": 900,
+         "zone": "Zone 2–3 · 65–78% HRmax"
+        }
+       ],
+       "equip": [
+        "bike"
+       ],
+       "compound": false,
+       "anim": "bike",
+       "seconds": 4620
+      },
+      {
+       "id": "race__brick__race_pace_brick",
+       "name": "Race-pace brick",
+       "equipment": "Bike + running shoes",
+       "level": "Advanced",
+       "prescription": "2 × (20 min ride + 10 min run) at race effort",
+       "steps": [
+        "Warm up",
+        "20 min ride at race effort",
+        "10 min run at race pace",
+        "Repeat twice"
+       ],
+       "cues": [
+        "Practise race fuel and drink"
+       ],
+       "mistakes": [
+        "Going faster than race pace"
+       ],
+       "primary": [
+        "cardio_system"
+       ],
+       "secondary": [
+        "vastus_lateralis",
+        "vastus_medialis",
+        "glute_max",
+        "hams_bf",
+        "gastrocnemius",
+        "j_knee",
+        "j_hip",
+        "glute_max",
+        "hams_bf",
+        "gastrocnemius",
+        "soleus",
+        "hip_flexors",
+        "vastus_lateralis",
+        "j_hip",
+        "j_knee",
+        "j_ankle"
+       ],
+       "plan": [
+        {
+         "label": "Warm-up ride",
+         "seconds": 600,
+         "zone": "Zone 2 · 60–70% HRmax"
+        },
+        {
+         "label": "Race ride 1/2",
+         "seconds": 1200,
+         "zone": "Zone 3 · 70–80% HRmax"
+        },
+        {
+         "label": "Race run 1/2",
+         "seconds": 600,
+         "zone": "Zone 3 · 70–80% HRmax"
+        },
+        {
+         "label": "Race ride 2/2",
+         "seconds": 1200,
+         "zone": "Zone 3 · 70–80% HRmax"
+        },
+        {
+         "label": "Race run 2/2",
+         "seconds": 600,
+         "zone": "Zone 3 · 70–80% HRmax"
+        },
+        {
+         "label": "Cool-down",
+         "seconds": 300,
+         "zone": "Zone 1 · 50–60% HRmax"
+        }
+       ],
+       "equip": [
+        "bike"
+       ],
+       "compound": false,
+       "anim": "bike",
+       "seconds": 4500
+      },
+      {
+       "id": "race__brick__long_brick",
+       "name": "Long brick",
+       "equipment": "Bike + running shoes",
+       "level": "Advanced",
+       "prescription": "2–4 h ride + 20–40 min run",
+       "steps": [
+        "Long Zone 2 ride with race nutrition",
+        "Quick transition",
+        "Steady Zone 2 run"
+       ],
+       "cues": [
+        "Eat 60–90 g carbs per hour on the bike"
+       ],
+       "mistakes": [
+        "Under-fuelling"
+       ],
+       "primary": [
+        "cardio_system"
+       ],
+       "secondary": [
+        "vastus_lateralis",
+        "vastus_medialis",
+        "glute_max",
+        "hams_bf",
+        "gastrocnemius",
+        "j_knee",
+        "j_hip",
+        "glute_max",
+        "hams_bf",
+        "gastrocnemius",
+        "soleus",
+        "hip_flexors",
+        "vastus_lateralis",
+        "j_hip",
+        "j_knee",
+        "j_ankle"
+       ],
+       "seconds": 12000,
+       "equip": [
+        "bike"
+       ],
+       "compound": false,
+       "anim": "bike"
+      }
+     ]
+    },
+    {
+     "id": "race__hyrox_stations",
+     "name": "HYROX stations",
+     "summary": "The 8 HYROX workout stations, in race order. Each is done after a 1 km run.",
+     "routine": false,
+     "activities": [
+      {
+       "id": "race__hyrox_stations__skierg_1_000_m",
+       "name": "SkiErg (1,000 m)",
+       "equipment": "SkiErg",
+       "level": "Intermediate",
+       "prescription": "Race: 1,000 m · Train: 4 × 250 m",
+       "steps": [
+        "Hinge slightly, arms overhead",
+        "Pull down by bending at the hips and driving arms to thighs",
+        "Rise and repeat"
+       ],
+       "cues": [
+        "Power from the hips, not just arms",
+        "Steady rhythm"
+       ],
+       "mistakes": [
+        "Arms-only pulling"
+       ],
+       "primary": [
+        "lats",
+        "triceps_long",
+        "cardio_system"
+       ],
+       "secondary": [
+        "rectus_abdominis",
+        "glute_max",
+        "j_shoulder",
+        "j_hip"
+       ],
+       "equip": [
+        "gym"
+       ],
+       "compound": false,
+       "anim": "skierg"
+      },
+      {
+       "id": "race__hyrox_stations__sled_push_50_m",
+       "name": "Sled push (50 m)",
+       "equipment": "Sled",
+       "level": "Intermediate",
+       "prescription": "Race: 4 × 12.5 m · Train: 6 × 12.5 m heavy",
+       "steps": [
+        "Hands high on the poles, body at 45°",
+        "Drive with short, powerful steps",
+        "Keep arms locked"
+       ],
+       "cues": [
+        "Push through the balls of your feet",
+        "Low body angle"
+       ],
+       "mistakes": [
+        "Standing too upright"
+       ],
+       "primary": [
+        "vastus_lateralis",
+        "glute_max"
+       ],
+       "secondary": [
+        "gastrocnemius",
+        "front_delt",
+        "triceps_lateral",
+        "tva",
+        "j_knee",
+        "j_hip",
+        "j_ankle"
+       ],
+       "equip": [
+        "gym"
+       ],
+       "compound": false,
+       "anim": "sled_push"
+      },
+      {
+       "id": "race__hyrox_stations__sled_pull_50_m",
+       "name": "Sled pull (50 m)",
+       "equipment": "Sled with rope",
+       "level": "Intermediate",
+       "prescription": "Race: 4 × 12.5 m · Train: 6 × 12.5 m",
+       "steps": [
+        "Stand behind the line, sit into a half squat",
+        "Pull the rope hand over hand",
+        "Reset feet and keep pulling"
+       ],
+       "cues": [
+        "Use legs and back, not just arms",
+        "Keep tension"
+       ],
+       "mistakes": [
+        "Leaning back with straight legs"
+       ],
+       "primary": [
+        "lats",
+        "rhomboids",
+        "biceps_short"
+       ],
+       "secondary": [
+        "grip",
+        "erectors",
+        "glute_max",
+        "j_shoulder",
+        "j_elbow"
+       ],
+       "equip": [
+        "gym"
+       ],
+       "compound": false,
+       "anim": "row"
+      },
+      {
+       "id": "race__hyrox_stations__burpee_broad_jumps_80_m",
+       "name": "Burpee broad jumps (80 m)",
+       "equipment": "Bodyweight",
+       "level": "Intermediate",
+       "prescription": "Race: 80 m · Train: 4 × 20 m",
+       "steps": [
+        "Drop chest to the floor",
+        "Jump feet in",
+        "Jump forward as far as you can and repeat"
+       ],
+       "cues": [
+        "Steady pace over max jumps",
+        "Land softly"
+       ],
+       "mistakes": [
+        "Going all-out in the first 20 m"
+       ],
+       "primary": [
+        "quads",
+        "glute_max",
+        "cardio_system"
+       ],
+       "secondary": [
+        "mid_chest",
+        "triceps_lateral",
+        "gastrocnemius",
+        "j_hip",
+        "j_knee",
+        "j_shoulder"
+       ],
+       "equip": [
+        "bodyweight"
+       ],
+       "compound": false,
+       "anim": "jump"
+      },
+      {
+       "id": "race__hyrox_stations__hyrox_row_1_000_m",
+       "name": "HYROX row (1,000 m)",
+       "equipment": "Rowing machine",
+       "level": "Beginner",
+       "prescription": "Race: 1,000 m · Train: 4 × 250 m",
+       "steps": [
+        "Legs → body → arms",
+        "Arms → body → legs on the return",
+        "Damper 5–7"
+       ],
+       "cues": [
+        "Long strokes, 26–30 spm"
+       ],
+       "mistakes": [
+        "Arms first"
+       ],
+       "primary": [
+        "lats",
+        "quads",
+        "cardio_system"
+       ],
+       "secondary": [
+        "glute_max",
+        "hams_bf",
+        "erectors",
+        "rhomboids",
+        "j_hip",
+        "j_knee"
+       ],
+       "equip": [
+        "machine",
+        "gym"
+       ],
+       "compound": false,
+       "anim": "erg"
+      },
+      {
+       "id": "race__hyrox_stations__farmers_carry_200_m",
+       "name": "Farmers carry (200 m)",
+       "equipment": "Kettlebells (2 × 24 kg / 2 × 16 kg)",
+       "level": "Beginner",
+       "prescription": "Race: 200 m · Train: 4 × 50 m",
+       "steps": [
+        "Pick up the weights with a flat back",
+        "Walk tall with quick steps",
+        "Put down with control only if needed"
+       ],
+       "cues": [
+        "Crush the handles",
+        "Shoulders down"
+       ],
+       "mistakes": [
+        "Leaning or shrugging"
+       ],
+       "primary": [
+        "grip",
+        "forearm_flexors",
+        "upper_traps"
+       ],
+       "secondary": [
+        "obliques",
+        "tva",
+        "gastrocnemius",
+        "j_shoulder",
+        "j_wrist"
+       ],
+       "equip": [
+        "kettlebell"
+       ],
+       "compound": false,
+       "anim": "carry"
+      },
+      {
+       "id": "race__hyrox_stations__sandbag_lunges_100_m",
+       "name": "Sandbag lunges (100 m)",
+       "equipment": "Sandbag (20 kg / 10 kg)",
+       "level": "Intermediate",
+       "prescription": "Race: 100 m · Train: 4 × 25 m",
+       "steps": [
+        "Sandbag across upper back",
+        "Walking lunge, back knee touches the floor",
+        "Stay tall"
+       ],
+       "cues": [
+        "Even steps",
+        "Breathe every step"
+       ],
+       "mistakes": [
+        "Short steps that burn quads early"
+       ],
+       "primary": [
+        "vastus_medialis",
+        "glute_max"
+       ],
+       "secondary": [
+        "vastus_lateralis",
+        "adductors",
+        "tva",
+        "j_knee",
+        "j_hip"
+       ],
+       "equip": [
+        "gym"
+       ],
+       "compound": false,
+       "anim": "lunge"
+      },
+      {
+       "id": "race__hyrox_stations__wall_balls_100_reps",
+       "name": "Wall balls (100 reps)",
+       "equipment": "Wall ball (6 kg / 4 kg) + target",
+       "level": "Intermediate",
+       "prescription": "Race: 100 reps · Train: 5 × 20",
+       "steps": [
+        "Hold the ball at chest",
+        "Squat below parallel",
+        "Drive up and throw to the target, catch into the next squat"
+       ],
+       "cues": [
+        "Use the legs to throw",
+        "Break sets early (e.g. 25 × 4)"
+       ],
+       "mistakes": [
+        "Throwing with arms only"
+       ],
+       "primary": [
+        "quads",
+        "glute_max",
+        "front_delt"
+       ],
+       "secondary": [
+        "triceps_lateral",
+        "cardio_system",
+        "j_knee",
+        "j_hip",
+        "j_shoulder"
+       ],
+       "equip": [
+        "gym",
+        "bodyweight"
+       ],
+       "compound": false,
+       "anim": "wall_ball"
+      }
+     ]
+    },
+    {
+     "id": "race__hyrox_workouts",
+     "name": "HYROX workouts",
+     "summary": "Race-specific sessions combining running and stations.",
+     "routine": false,
+     "activities": [
+      {
+       "id": "race__hyrox_workouts__hyrox_run_intervals",
+       "name": "HYROX run intervals",
+       "equipment": "Track or treadmill",
+       "level": "Intermediate",
+       "prescription": "6–8 × 1 km at race pace / 90 s rest",
+       "steps": [
+        "Warm up 10 min",
+        "1 km at target race pace",
+        "90 s walk",
+        "Repeat 6–8 times"
+       ],
+       "cues": [
+        "Even pace every km — this is your race rhythm"
+       ],
+       "mistakes": [
+        "Racing the first rep"
+       ],
+       "primary": [
+        "cardio_system"
+       ],
+       "secondary": [
+        "glute_max",
+        "hams_bf",
+        "gastrocnemius",
+        "soleus",
+        "hip_flexors",
+        "vastus_lateralis",
+        "j_hip",
+        "j_knee",
+        "j_ankle"
+       ],
+       "plan": [
+        {
+         "label": "Warm-up",
+         "seconds": 600,
+         "zone": "Zone 2 · 60–70% HRmax"
+        },
+        {
+         "label": "1 km race pace 1/6",
+         "seconds": 300,
+         "zone": "HYROX race pace"
+        },
+        {
+         "label": "Rest 1/6",
+         "seconds": 90,
+         "zone": "Zone 1 · 50–60% HRmax"
+        },
+        {
+         "label": "1 km race pace 2/6",
+         "seconds": 300,
+         "zone": "HYROX race pace"
+        },
+        {
+         "label": "Rest 2/6",
+         "seconds": 90,
+         "zone": "Zone 1 · 50–60% HRmax"
+        },
+        {
+         "label": "1 km race pace 3/6",
+         "seconds": 300,
+         "zone": "HYROX race pace"
+        },
+        {
+         "label": "Rest 3/6",
+         "seconds": 90,
+         "zone": "Zone 1 · 50–60% HRmax"
+        },
+        {
+         "label": "1 km race pace 4/6",
+         "seconds": 300,
+         "zone": "HYROX race pace"
+        },
+        {
+         "label": "Rest 4/6",
+         "seconds": 90,
+         "zone": "Zone 1 · 50–60% HRmax"
+        },
+        {
+         "label": "1 km race pace 5/6",
+         "seconds": 300,
+         "zone": "HYROX race pace"
+        },
+        {
+         "label": "Rest 5/6",
+         "seconds": 90,
+         "zone": "Zone 1 · 50–60% HRmax"
+        },
+        {
+         "label": "1 km race pace 6/6",
+         "seconds": 300,
+         "zone": "HYROX race pace"
+        },
+        {
+         "label": "Rest 6/6",
+         "seconds": 90,
+         "zone": "Zone 1 · 50–60% HRmax"
+        },
+        {
+         "label": "Cool-down",
+         "seconds": 300,
+         "zone": "Zone 1 · 50–60% HRmax"
+        }
+       ],
+       "equip": [
+        "bodyweight"
+       ],
+       "compound": false,
+       "anim": "run",
+       "seconds": 3240
+      },
+      {
+       "id": "race__hyrox_workouts__compromised_running",
+       "name": "Compromised running",
+       "equipment": "Run + stations",
+       "level": "Intermediate",
+       "prescription": "4 rounds: 1 km run + 1 station",
+       "steps": [
+        "1 km run at race pace",
+        "Straight into a station (e.g. wall balls 25, lunges 25 m)",
+        "Back onto the run immediately",
+        "4 rounds"
+       ],
+       "cues": [
+        "Practise running on tired legs"
+       ],
+       "mistakes": [
+        "Long rests between run and station"
+       ],
+       "primary": [
+        "cardio_system",
+        "quads",
+        "glute_max"
+       ],
+       "secondary": [
+        "glute_max",
+        "hams_bf",
+        "gastrocnemius",
+        "soleus",
+        "hip_flexors",
+        "vastus_lateralis",
+        "j_hip",
+        "j_knee",
+        "j_ankle"
+       ],
+       "plan": [
+        {
+         "label": "Warm-up",
+         "seconds": 600,
+         "zone": "Zone 2 · 60–70% HRmax"
+        },
+        {
+         "label": "Run 1 km 1/4",
+         "seconds": 300,
+         "zone": "HYROX race pace"
+        },
+        {
+         "label": "Station 1/4",
+         "seconds": 180,
+         "zone": "Zone 4 · 80–90% HRmax"
+        },
+        {
+         "label": "Run 1 km 2/4",
+         "seconds": 300,
+         "zone": "HYROX race pace"
+        },
+        {
+         "label": "Station 2/4",
+         "seconds": 180,
+         "zone": "Zone 4 · 80–90% HRmax"
+        },
+        {
+         "label": "Run 1 km 3/4",
+         "seconds": 300,
+         "zone": "HYROX race pace"
+        },
+        {
+         "label": "Station 3/4",
+         "seconds": 180,
+         "zone": "Zone 4 · 80–90% HRmax"
+        },
+        {
+         "label": "Run 1 km 4/4",
+         "seconds": 300,
+         "zone": "HYROX race pace"
+        },
+        {
+         "label": "Station 4/4",
+         "seconds": 180,
+         "zone": "Zone 4 · 80–90% HRmax"
+        },
+        {
+         "label": "Cool-down",
+         "seconds": 300,
+         "zone": "Zone 1 · 50–60% HRmax"
+        }
+       ],
+       "equip": [
+        "gym"
+       ],
+       "compound": false,
+       "anim": "run",
+       "seconds": 2820
+      },
+      {
+       "id": "race__hyrox_workouts__station_circuit",
+       "name": "Station circuit",
+       "equipment": "HYROX equipment or substitutes",
+       "level": "Intermediate",
+       "prescription": "3 rounds of all 8 stations at half distance",
+       "steps": [
+        "SkiErg 500 m → sled push 25 m → sled pull 25 m → burpee broad jumps 40 m → row 500 m → farmers 100 m → lunges 50 m → 50 wall balls"
+       ],
+       "cues": [
+        "Steady, controlled pace",
+        "Note your weakest station"
+       ],
+       "mistakes": [
+        "Skipping your weak stations"
+       ],
+       "primary": [
+        "cardio_system",
+        "quads",
+        "glute_max",
+        "lats"
+       ],
+       "secondary": [
+        "grip",
+        "front_delt",
+        "j_hip",
+        "j_knee",
+        "j_shoulder"
+       ],
+       "equip": [
+        "gym"
+       ],
+       "compound": false,
+       "anim": "jump"
+      },
+      {
+       "id": "race__hyrox_workouts__half_hyrox_simulation",
+       "name": "Half HYROX simulation",
+       "equipment": "Run + stations",
+       "level": "Advanced",
+       "prescription": "4 × (1 km run + station) at race effort",
+       "steps": [
+        "Do the first or last 4 stations in race order",
+        "Each preceded by a 1 km run",
+        "Time the whole session"
+       ],
+       "cues": [
+        "Race nutrition and pacing practice"
+       ],
+       "mistakes": [
+        "Starting too fast"
+       ],
+       "primary": [
+        "cardio_system",
+        "quads",
+        "glute_max"
+       ],
+       "secondary": [
+        "glute_max",
+        "hams_bf",
+        "gastrocnemius",
+        "soleus",
+        "hip_flexors",
+        "vastus_lateralis",
+        "j_hip",
+        "j_knee",
+        "j_ankle"
+       ],
+       "seconds": 2700,
+       "equip": [
+        "gym"
+       ],
+       "compound": false,
+       "anim": "run"
+      },
+      {
+       "id": "race__hyrox_workouts__full_hyrox_simulation",
+       "name": "Full HYROX simulation",
+       "equipment": "Run + stations",
+       "level": "Advanced",
+       "prescription": "8 × (1 km run + station) — every 4–6 weeks",
+       "steps": [
+        "Full race order with 1 km runs between stations",
+        "Time each split",
+        "Recover well the next day"
+       ],
+       "cues": [
+        "Pacing: run the first km slower than you think"
+       ],
+       "mistakes": [
+        "Doing this too often"
+       ],
+       "primary": [
+        "cardio_system",
+        "quads",
+        "glute_max",
+        "lats"
+       ],
+       "secondary": [
+        "glute_max",
+        "hams_bf",
+        "gastrocnemius",
+        "soleus",
+        "hip_flexors",
+        "vastus_lateralis",
+        "j_hip",
+        "j_knee",
+        "j_ankle"
+       ],
+       "seconds": 5400,
+       "equip": [
+        "gym"
+       ],
+       "compound": false,
+       "anim": "run"
       }
      ]
     }

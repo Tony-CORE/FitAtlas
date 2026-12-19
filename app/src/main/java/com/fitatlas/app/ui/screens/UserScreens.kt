@@ -62,7 +62,7 @@ fun FavoritesScreen(vm: AppViewModel, nav: Nav) {
     val favorites by vm.favorites.collectAsStateWithLifecycle()
     val refs = favorites.mapNotNull { vm.content.exercise(it) }
     LazyColumn(contentPadding = PaddingValues(bottom = 24.dp)) {
-        item { ScreenHeader(title = "Saved", subtitle = "Your go-to exercises and routines.") }
+        item { ScreenHeader(title = "Saved", subtitle = "Your go-to exercises and routines.", onBack = nav::back) }
         if (refs.isEmpty()) {
             item { EmptyState(Icons.Rounded.FavoriteBorder, "Nothing saved yet", "Tap the heart on any exercise to keep it here.") }
         } else {
@@ -72,14 +72,14 @@ fun FavoritesScreen(vm: AppViewModel, nav: Nav) {
 }
 
 @Composable
-fun HistoryScreen(vm: AppViewModel) {
+fun HistoryScreen(vm: AppViewModel, nav: Nav) {
     val logs by vm.logs.collectAsStateWithLifecycle()
     val weekStart = remember { startOfWeekMillis() }
     val week = logs.filter { it.timestamp >= weekStart }
     val grouped = logs.groupBy { dayLabel(it.timestamp) }
 
     LazyColumn(contentPadding = PaddingValues(bottom = 24.dp)) {
-        item { ScreenHeader(title = "History", subtitle = "Everything you've logged — stored only on this phone.") }
+        item { ScreenHeader(title = "History", subtitle = "Everything you've logged — stored only on this phone.", onBack = nav::back) }
         item {
             Row(Modifier.fillMaxWidth().padding(horizontal = 20.dp), horizontalArrangement = Arrangement.spacedBy(10.dp)) {
                 StatTile("${week.size}", "Sessions (7d)", MaterialTheme.colorScheme.primary, Modifier.weight(1f))
@@ -128,14 +128,14 @@ private val zones = listOf(
 
 @OptIn(ExperimentalMaterial3Api::class)
 @Composable
-fun ProfileScreen(vm: AppViewModel) {
+fun SettingsScreen(vm: AppViewModel, nav: Nav) {
     val profile by vm.profile.collectAsStateWithLifecycle()
     var ageText by remember { mutableStateOf(profile.age.toString()) }
     var maxText by remember { mutableStateOf(profile.maxHrOverride?.toString() ?: "") }
     val zoneColors = listOf(Accents.Cooldown, Accents.Mobility, Accents.Warmup, Accents.Strength, Accents.Cardio)
 
     LazyColumn(contentPadding = PaddingValues(bottom = 24.dp)) {
-        item { ScreenHeader(title = "Profile", subtitle = "Used to personalise your heart-rate zones.") }
+        item { ScreenHeader(title = "Heart-rate zones & theme", subtitle = "Zones are used for every cardio session in your plan.", onBack = nav::back) }
         item {
             AppCard(Modifier.fillMaxWidth().padding(horizontal = 20.dp)) {
                 Column(Modifier.padding(16.dp), verticalArrangement = Arrangement.spacedBy(12.dp)) {
@@ -144,7 +144,7 @@ fun ProfileScreen(vm: AppViewModel) {
                             value = ageText,
                             onValueChange = { v ->
                                 ageText = v.filter(Char::isDigit).take(2)
-                                ageText.toIntOrNull()?.takeIf { it in 10..99 }?.let { vm.updateProfile(profile.copy(age = it)) }
+                                ageText.toIntOrNull()?.takeIf { it in 16..80 }?.let { vm.updateProfile(profile.copy(age = it)) }
                             },
                             label = { Text("Age") }, singleLine = true, modifier = Modifier.weight(1f),
                             keyboardOptions = KeyboardOptions(keyboardType = KeyboardType.Number),
