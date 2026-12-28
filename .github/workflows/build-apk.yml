@@ -27,16 +27,32 @@ jobs:
       # Also validates the Gradle wrapper checksum
       - uses: gradle/actions/setup-gradle@v4
 
+      # build_monitor.py only times the command and records the result in build/adlc (no network).
       - name: Unit tests
         run: |
           chmod +x gradlew
-          ./gradlew testDebugUnitTest --no-daemon
+          python3 tools/monitoring/build_monitor.py run --name "Gradle unit tests" -- ./gradlew testDebugUnitTest --no-daemon
+
+      - name: Collect unit test results
+        if: always()
+        run: python3 tools/monitoring/build_monitor.py collect-tests || true
 
       - name: Build release APK
-        run: ./gradlew assembleRelease --no-daemon
+        run: python3 tools/monitoring/build_monitor.py run --name "Release APK" -- ./gradlew assembleRelease --no-daemon
 
       - name: Rename APK
         run: cp app/build/outputs/apk/release/app-release.apk FitAtlas.apk
+
+      - name: APK size and 3D asset footprint
+        run: python3 tools/monitoring/performance_monitor.py --apk FitAtlas.apk
+
+      - name: Upload build metrics
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: build-metrics
+          path: build/adlc/
+          if-no-files-found: warn
 
       - name: Upload build artifact
         uses: actions/upload-artifact@v4

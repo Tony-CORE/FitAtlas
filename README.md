@@ -222,6 +222,28 @@ python3 build_content.py ../../app/src/main/assets/fitness_content.json
 
 The script checks that every muscle and joint tag exists before it writes the file.
 
+## 🧪 Engineering process (ADLC)
+
+FitAtlas now has an AI-assisted development lifecycle (ADLC) framework around the app. It was added in December 2026, after v2.1. The intent and specification documents are **retrospective**: they were reconstructed from the code that already existed.
+
+| Piece | Where |
+|---|---|
+| Intent, specification, 35 requirements with traceability | [`docs/adlc/`](docs/adlc/) · [`requirements.yaml`](docs/adlc/requirements.yaml) · [`traceability.md`](docs/adlc/traceability.md) |
+| Instructions for AI coding agents | [`CLAUDE.md`](CLAUDE.md) |
+| Independent, read-only reviewer agent and review policy | [`.claude/agents/reviewer.md`](.claude/agents/reviewer.md) · [`docs/adlc/reviewer.md`](docs/adlc/reviewer.md) |
+| Evaluation of content, 3D mapping and real generated plans (39 rules, transparent scoring) | [`tools/evaluation/`](tools/evaluation/) · [latest snapshot](docs/adlc/evaluation-report.md) |
+| Footprint, asset integrity, build history, quality gates (offline, no telemetry) | [`tools/monitoring/`](tools/monitoring/) |
+| Python tooling tests + Kotlin JVM tests | [`tests/pytest/`](tests/pytest/) · `app/src/test/` |
+| CI | [`adlc-validation.yml`](.github/workflows/adlc-validation.yml) · [`build-apk.yml`](.github/workflows/build-apk.yml) |
+
+```bash
+pip install -r requirements-dev.txt
+python tools/adlc/run_adlc.py            # docs, requirements, pytest, evaluations, footprint, report, quality gate
+python tools/adlc/run_adlc.py --gradle   # also the Kotlin unit tests and the plan export (needs the Android SDK)
+```
+
+Reports are written to `build/adlc/`. See [`docs/adlc/adlc-workflow.md`](docs/adlc/adlc-workflow.md) for the full workflow and release gates.
+
 ## 🗺️ Roadmap
 
 - [x] Goal-based weekly plans (v2.0)

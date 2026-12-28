@@ -30,3 +30,12 @@ updates:
       actions:
         patterns:
           - "*"
+  # Python tooling used by the ADLC framework (requirements-dev.txt)
+  - package-ecosystem: "pip"
+    directory: "/"
+    schedule:
+      interval: "monthly"
+    groups:
+      python-tooling:
+        patterns:
+          - "*"

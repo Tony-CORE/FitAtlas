@@ -1,3 +1,6 @@
 # Binary 3D assets: never diff or convert line endings
 app/src/main/assets/3d/**/*.bin binary
 app/src/main/assets/3d/**/*.jpg binary
+# Bundled assets are hashed (tools/monitoring/asset-manifest.json) and compared byte for byte:
+# never convert their line endings on checkout.
+app/src/main/assets/** -text

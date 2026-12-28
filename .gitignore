@@ -13,3 +13,7 @@ captures/
 
 # raw phone screenshots (processed copies are the .png files)
 docs/screenshots/**/*.jpeg
+
+# Python tooling caches
+__pycache__/
+*.pyc
