@@ -3,13 +3,9 @@
 > **Generated file.** Snapshot produced by `python tools/adlc/run_adlc.py --snapshot` on the commit below.
 > CI regenerates the live version on every run (artifact `adlc-reports`). Do not edit by hand.
 
-- Generated: 2026-12-28T19:48:07+00:00
-- Commit: `e1d2f451899d`
-- **Overall score: 100.0** (weighted over measured domains: content 35%, 3d_mapping 35%)
-
-**Not measured:**
-
-- plans: app/build/adlc/plan-export.json not found — run ./gradlew testDebugUnitTest --tests "*PlanExportTest"
+- Generated: 2026-12-28T19:54:21+00:00
+- Commit: `c53dbb3417e9`
+- **Overall score: 100.0** (weighted over measured domains: content 35%, 3d_mapping 35%, plans 30%)
 
 ## Summary
 
@@ -17,14 +13,15 @@
 |---|---|---|---|---|---|
 | content | 100.0 | 15 | 15 | 0 | 0 |
 | 3d_mapping | 100.0 | 13 | 12 | 0 | 1 |
-| plans | not measured | 0 | 0 | 0 | 0 |
-| **total** | **100.0** | 28 | 27 | 0 | 1 |
+| plans | 100.0 | 11 | 11 | 0 | 0 |
+| **total** | **100.0** | 39 | 38 | 0 | 1 |
 
 ## Tests
 
 | Suite | Tests | Passed | Failed | Skipped | Time |
 |---|---|---|---|---|---|
-| Pytest (Python tooling) | 89 | 88 | 0 | 1 | 2.57s |
+| Pytest (Python tooling) | 89 | 89 | 0 | 0 | 2.85s |
+| Gradle JUnit (Kotlin) | 26 | 26 | 0 | 0 | 1.99s |
 
 ## Requirements
 
@@ -83,6 +80,24 @@ Findings:
 
 - **MAP-10** (warn): clip 'parallel-bar-dips' is shared by exercises with different muscles: ['strength__chest__lower_chest__chest_dip', 'strength__triceps__triceps_lateral__bench_parallel_bar_dip_upright']
 - **MAP-10** (warn): clip 'hanging-knee-raises' is shared by exercises with different muscles: ['strength__core__rectus_abdominis__hanging_knee_leg_raise', 'strength__hips_adductors__hip_flexors__hanging_knee_raise_hip_flexor_focus']
+
+## plans
+
+Coverage: `{"profiles": 216, "weeks": 648, "strength_items": 6372, "flagged_caution": 1950, "by_goal": {"FAT_LOSS": 36, "MUSCLE": 36, "FITNESS": 36, "AEROBIC": 36, "IRONMAN": 36, "HYROX": 36}}`
+
+| Check | Category | Status | Items | Findings |
+|---|---|---|---|---|
+| PLAN-01 Every plan item references a real exercise | references | PASS | 8226 | 0 |
+| PLAN-02 Warm-up and cool-down routines exist | references | PASS | 5184 | 0 |
+| PLAN-03 Strength items only use equipment the profile has | equipment | PASS | 6372 | 0 |
+| PLAN-04 Beginners never get Advanced strength exercises | difficulty | PASS | 6372 | 0 |
+| PLAN-05 Strength items loading a protected joint are flagged 'caution' | joint_restrictions | PASS | 3186 | 0 |
+| PLAN-06 A 'caution' item is only used when its sub-muscle has no safe, allowed alternative left in the session | joint_restrictions | PASS | 1950 | 0 |
+| PLAN-07 Strength prescriptions parse as 'N × lo–hi' (or timed) within safe ranges | sets_reps | PASS | 6372 | 0 |
+| PLAN-08 Rest periods are between 30 and 180 seconds | sets_reps | PASS | 6372 | 0 |
+| PLAN-09 Every week has 7 days and exactly daysPerWeek training sessions | consistency | PASS | 648 | 0 |
+| PLAN-10 Training sessions are not empty and have no repeated exercise | consistency | PASS | 2592 | 0 |
+| PLAN-11 Week 5 (deload) never prescribes more sets than week 1 | consistency | PASS | 216 | 0 |
 
 ## Scoring method
 
