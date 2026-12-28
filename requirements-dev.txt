@@ -1,4 +1,4 @@
 # Python tooling for the ADLC framework (tests, evaluation, monitoring). The Android app itself has no Python.
 # Verified with pytest 9.1.1 and PyYAML 6.0.3 (Python 3.12/3.13).
-pytest>=8.3,<10
-PyYAML>=6.0,<7
+pytest>=9.2.0,<10
+PyYAML>=6.0.5,<7
