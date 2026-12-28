@@ -67,8 +67,17 @@ def cmd_run(name: str, command: list[str], history: Path = HISTORY) -> int:
     return code
 
 
-def parse_junit_dir(results: Path) -> dict:
-    files = sorted(results.glob("TEST-*.xml"))
+def fresh_results(results: Path, since: float | None) -> list[Path]:
+    """JUnit files written at or after `since` (epoch seconds). Older files are left over from an earlier
+    Gradle run (for example when the new run failed before testing) and must not be reported as current."""
+    files = sorted(results.glob("TEST-*.xml")) if results.is_dir() else []
+    if since is None:
+        return files
+    return [f for f in files if f.stat().st_mtime >= since - 2]  # 2 s tolerance for coarse file-system clocks
+
+
+def parse_junit_dir(results: Path, files: list[Path] | None = None) -> dict:
+    files = sorted(results.glob("TEST-*.xml")) if files is None else files
     t = {"suites": len(files), "tests": 0, "failures": 0, "errors": 0, "skipped": 0, "time": 0.0, "failed_tests": []}
     for f in files:
         s = ET.parse(f).getroot()
@@ -83,11 +92,15 @@ def parse_junit_dir(results: Path) -> dict:
     return t
 
 
-def cmd_collect(results: Path, out: Path, history: Path = HISTORY) -> int:
-    if not results.is_dir() or not any(results.glob("TEST-*.xml")):
-        print(f"no Gradle test results in {rel(results)} — run ./gradlew testDebugUnitTest first", file=sys.stderr)
+def cmd_collect(results: Path, out: Path, history: Path = HISTORY, since: float | None = None) -> int:
+    files = fresh_results(results, since)
+    if not files:
+        if out.exists():
+            out.unlink()  # never leave an older summary behind as if it were this run's
+        stale = " (only results older than this run were found)" if since is not None and results.is_dir() and any(results.glob("TEST-*.xml")) else ""
+        print(f"no Gradle test results in {rel(results)}{stale} — run ./gradlew testDebugUnitTest first", file=sys.stderr)
         return 3
-    t = parse_junit_dir(results)
+    t = parse_junit_dir(results, files)
     t.update({"source": rel(results), "at": now_iso(), "commit": git_commit()})
     out.parent.mkdir(parents=True, exist_ok=True)
     out.write_text(json.dumps(t, indent=2), encoding="utf-8")
@@ -124,13 +137,14 @@ def main(argv=None) -> int:
     c = sub.add_parser("collect-tests")
     c.add_argument("--results", type=Path, default=GRADLE_RESULTS)
     c.add_argument("--out", type=Path, default=REPORT_DIR / "gradle-tests.json")
+    c.add_argument("--since", type=float, help="ignore result files older than this epoch time (start of the Gradle run)")
     sub.add_parser("summary")
     a = ap.parse_args(argv)
     if a.cmd == "run":
         cmd = a.command[1:] if a.command[:1] == ["--"] else a.command
         return cmd_run(a.name, cmd)
     if a.cmd == "collect-tests":
-        return cmd_collect(a.results, a.out)
+        return cmd_collect(a.results, a.out, since=a.since)
     return cmd_summary()
 
 

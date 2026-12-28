@@ -57,7 +57,7 @@ Added by the ADLC framework (this branch):
 | Documentation validation | `tools/adlc/validate_docs.py` | Required docs, sections, retrospective labels, links, requirement IDs |
 | Agent instructions | `CLAUDE.md` | Permanent rules for AI coding agents |
 | Independent reviewer | `docs/adlc/reviewer.md`, `.claude/agents/reviewer.md` | Read-only review agent with severity levels |
-| Python test suite | `tests/pytest/` (88 tests), `pytest.ini`, `requirements-dev.txt` | Evaluators, generators, monitoring, repository policies — each check is shown to fail on bad input |
+| Python test suite | `tests/pytest/` (89 tests), `pytest.ini`, `requirements-dev.txt` | Evaluators, generators, monitoring, repository policies — each check is shown to fail on bad input |
 | Evaluation framework | `tools/evaluation/` | Content (15 checks), 3D mapping (13), plans (11) with weighted, transparent scoring |
 | Plan export | `PlanExportTest.kt` | Real `PlanEngine` output for 216 profiles, plus a determinism assertion |
 | Search tests | `ContentRepositoryTest.kt` (6 tests) | Covers FR-001/FR-002, which had no tests |

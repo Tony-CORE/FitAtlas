@@ -3,8 +3,8 @@
 > **Generated file.** Snapshot produced by `python tools/adlc/run_adlc.py --snapshot` on the commit below.
 > CI regenerates the live version on every run (artifact `adlc-reports`). Do not edit by hand.
 
-- Generated: 2026-12-28T19:33:33+00:00
-- Commit: `968e9d563f53`
+- Generated: 2026-12-28T19:48:07+00:00
+- Commit: `e1d2f451899d`
 - **Overall score: 100.0** (weighted over measured domains: content 35%, 3d_mapping 35%)
 
 **Not measured:**
@@ -24,8 +24,7 @@
 
 | Suite | Tests | Passed | Failed | Skipped | Time |
 |---|---|---|---|---|---|
-| Pytest (Python tooling) | 88 | 87 | 0 | 1 | 2.87s |
-| Gradle JUnit (Kotlin) | 19 | 19 | 0 | 0 | 1.48s |
+| Pytest (Python tooling) | 89 | 88 | 0 | 1 | 2.57s |
 
 ## Requirements
 

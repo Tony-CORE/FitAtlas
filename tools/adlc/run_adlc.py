@@ -91,11 +91,20 @@ def main(argv=None) -> int:
             worst = 2
             continue
         print(f"\n=== {stage} ===", flush=True)
+        if stage == "gradle":
+            # results of an earlier run must not be mistaken for this one
+            for stale in (OUT / "gradle-tests.json", REPO / "app/build/adlc/plan-export.json"):
+                if stale.exists():
+                    stale.unlink()
+        started = time.time()
         t0 = time.monotonic()
         code = subprocess.call(cmds[stage], cwd=REPO, env=ENV)
         dur = round(time.monotonic() - t0, 1)
         if stage == "gradle":
-            subprocess.call([PY, "tools/monitoring/build_monitor.py", "collect-tests"], cwd=REPO)
+            subprocess.call([PY, "tools/monitoring/build_monitor.py", "collect-tests", "--since", str(started)], cwd=REPO, env=ENV)
+            if code != 0:
+                print("Gradle failed: Kotlin test results and the plan export of this run are missing; "
+                      "the plan gate will fail in the ci profile.", file=sys.stderr)
         # evaluate_plans returns 3 when the export is missing: reported as "not measured"; the gate decides.
         if stage == "plans" and code == 3:
             status = "not measured"

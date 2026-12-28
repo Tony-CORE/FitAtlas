@@ -117,3 +117,22 @@ def test_collect_tests_parses_junit(tmp_path):
 
 def test_collect_tests_without_results_is_reported(tmp_path):
     assert build_monitor.cmd_collect(tmp_path / "none", tmp_path / "g.json", tmp_path / "h.jsonl") == 3
+
+
+def test_collect_tests_ignores_results_from_an_earlier_run(tmp_path):
+    """Regression: a failed Gradle run left old XML behind, which was reported as this run's results."""
+    import os
+    import time
+    res = tmp_path / "results"
+    res.mkdir()
+    old = res / "TEST-old.xml"
+    old.write_text('<testsuite name="Old" tests="19" failures="0" errors="0" skipped="0" time="1"/>')
+    past = time.time() - 3600
+    os.utime(old, (past, past))
+    out = tmp_path / "g.json"
+    out.write_text("{}")  # summary from an earlier run
+    assert build_monitor.cmd_collect(res, out, tmp_path / "h.jsonl", since=time.time()) == 3
+    assert not out.exists()
+    (res / "TEST-new.xml").write_text('<testsuite name="New" tests="2" failures="0" errors="0" skipped="0" time="1"/>')
+    assert build_monitor.cmd_collect(res, out, tmp_path / "h.jsonl", since=time.time() - 10) == 0
+    assert json.loads(out.read_text())["tests"] == 2

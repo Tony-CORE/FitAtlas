@@ -134,7 +134,7 @@ Measured from the repository and CI, not from users (there's no telemetry):
 | Exercises with complete metadata | 264 / 264 | `evaluate_content.py` |
 | Exercises with a reviewed 3D model | 184 / 264 (69.7%) | `evaluate_3d_mapping.py` |
 | Plan profiles evaluated without a failed rule | 216 / 216 | `evaluate_plans.py` on `PlanExportTest` output |
-| Automated tests | 26 Kotlin JVM + 88 pytest | Gradle, pytest |
+| Automated tests | 26 Kotlin JVM + 89 pytest | Gradle, pytest |
 | Requirements verified automatically | 17 automated, 10 automated + manual check, 8 manual only (of 35) | `requirements.py` |
 | APK size | 41.5 MB (budget 60 MB) | `performance_monitor.py` |
 | Works fully offline | yes — no INTERNET permission | `test_repo_policies.py` |
