@@ -10,6 +10,11 @@ import com.fitatlas.app.data.Profile
 import com.fitatlas.app.data.local.FavoriteEntity
 import com.fitatlas.app.data.local.LogEntity
 import com.fitatlas.app.data.local.WeightEntity
+import com.fitatlas.app.data.three.ThreeDIndex
+import com.fitatlas.app.data.three.ThreeDRepository
+import kotlinx.coroutines.Dispatchers
+import kotlinx.coroutines.flow.MutableStateFlow
+import kotlinx.coroutines.flow.asStateFlow
 import java.time.LocalDate
 import kotlinx.coroutines.flow.SharingStarted
 import kotlinx.coroutines.flow.StateFlow
@@ -36,6 +41,15 @@ class AppViewModel(container: AppContainer) : ViewModel() {
 
     val weights: StateFlow<List<WeightEntity>> = dao.weights()
         .stateIn(viewModelScope, SharingStarted.Eagerly, emptyList())
+
+    /** Bundled 3D exercise library. The index (map + catalogue) is read once, off the main thread. */
+    val threeDRepo: ThreeDRepository = container.threeD
+    private val _threeD = MutableStateFlow(ThreeDIndex.EMPTY)
+    val threeD: StateFlow<ThreeDIndex> = _threeD.asStateFlow()
+
+    init {
+        viewModelScope.launch(Dispatchers.IO) { _threeD.value = threeDRepo.load() }
+    }
 
     /** Logs a body weight for today and keeps the profile's weight (used for nutrition) in sync. */
     fun addWeight(kg: Double) {

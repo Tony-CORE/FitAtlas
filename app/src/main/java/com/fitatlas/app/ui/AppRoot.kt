@@ -49,6 +49,9 @@ import com.fitatlas.app.ui.screens.TodayScreen
 import com.fitatlas.app.ui.screens.SubGroupScreen
 import com.fitatlas.app.ui.screens.TimerScreen
 import com.fitatlas.app.ui.theme.FitTheme
+import com.fitatlas.app.ui.three.Library3DScreen
+import com.fitatlas.app.ui.three.LicensesScreen
+import com.fitatlas.app.ui.three.Viewer3DScreen
 
 object Routes {
     const val TODAY = "today"
@@ -61,6 +64,9 @@ object Routes {
     const val HISTORY = "history"
     const val SETTINGS = "settings"
     const val ONBOARDING = "onboarding"
+    const val LIBRARY_3D = "library3d"
+    const val LICENSES = "licenses"
+    fun viewer3d(target: String) = "viewer3d/" + android.net.Uri.encode(target)
     fun session(week: Int, day: Int) = "session/$week/$day"
     fun category(id: String) = "category/$id"
     fun group(id: String) = "group/$id"
@@ -172,6 +178,9 @@ fun AppRoot(vm: AppViewModel) {
             composable("group/{id}") { GroupScreen(vm, nav, it.arguments?.getString("id").orEmpty()) }
             composable("sub/{id}") { SubGroupScreen(vm, nav, it.arguments?.getString("id").orEmpty()) }
             composable("exercise/{id}") { ExerciseDetailScreen(vm, nav, it.arguments?.getString("id").orEmpty()) }
+            composable(Routes.LIBRARY_3D) { Library3DScreen(vm, nav) }
+            composable(Routes.LICENSES) { LicensesScreen(vm, nav) }
+            composable("viewer3d/{target}") { Viewer3DScreen(vm, nav, it.arguments?.getString("target").orEmpty()) }
             composable("bodypart/{id}") { BodyPartScreen(vm, nav, it.arguments?.getString("id").orEmpty()) }
             composable("timer/{mode}/{id}") {
                 TimerScreen(

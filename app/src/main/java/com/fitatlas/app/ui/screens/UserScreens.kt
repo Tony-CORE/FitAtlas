@@ -61,12 +61,13 @@ import com.fitatlas.app.ui.timeLabel
 fun FavoritesScreen(vm: AppViewModel, nav: Nav) {
     val favorites by vm.favorites.collectAsStateWithLifecycle()
     val refs = favorites.mapNotNull { vm.content.exercise(it) }
+    val three by vm.threeD.collectAsStateWithLifecycle()
     LazyColumn(contentPadding = PaddingValues(bottom = 24.dp)) {
         item { ScreenHeader(title = "Saved", subtitle = "Your go-to exercises and routines.", onBack = nav::back) }
         if (refs.isEmpty()) {
             item { EmptyState(Icons.Rounded.FavoriteBorder, "Nothing saved yet", "Tap the heart on any exercise to keep it here.") }
         } else {
-            items(refs, key = { it.exercise.id }) { ref -> RefRow(ref) { nav.to(Routes.exercise(ref.exercise.id)) } }
+            items(refs, key = { it.exercise.id }) { ref -> RefRow(ref, has3d = three.has(ref.exercise.id)) { nav.to(Routes.exercise(ref.exercise.id)) } }
         }
     }
 }

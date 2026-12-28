@@ -43,6 +43,7 @@ import androidx.compose.runtime.Composable
 import androidx.compose.runtime.getValue
 import androidx.compose.runtime.mutableStateOf
 import androidx.compose.runtime.remember
+import androidx.compose.runtime.saveable.rememberSaveable
 import androidx.compose.runtime.setValue
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
@@ -67,6 +68,10 @@ import com.fitatlas.app.ui.formatDuration
 import com.fitatlas.app.ui.theme.FitTheme
 import com.fitatlas.app.ui.theme.accentFor
 import com.fitatlas.app.ui.zoneToBpm
+import com.fitatlas.app.data.three.ThreeDRepository
+import com.fitatlas.app.ui.three.Chip
+import com.fitatlas.app.ui.three.Exercise3DViewer
+import com.fitatlas.app.ui.three.rememberViewer3DState
 
 @OptIn(ExperimentalLayoutApi::class)
 @Composable
@@ -78,6 +83,7 @@ fun ExerciseDetailScreen(vm: AppViewModel, nav: Nav, exerciseId: String) {
     val favorites by vm.favorites.collectAsStateWithLifecycle()
     val logs by vm.logs.collectAsStateWithLifecycle()
     val profile by vm.profile.collectAsStateWithLifecycle()
+    val three by vm.threeD.collectAsStateWithLifecycle()
     val myLogs = logs.filter { it.itemId == ex.id }.take(5)
     val isFavorite = ex.id in favorites
     val isStrength = ref.category.id == "strength"
@@ -110,24 +116,63 @@ fun ExerciseDetailScreen(vm: AppViewModel, nav: Nav, exerciseId: String) {
                 )
             }
             item {
-                var playing by remember { mutableStateOf(true) }
-                val mobility = ref.category.id in setOf("mobility", "warmup", "cooldown")
-                AppCard(
-                    Modifier.fillMaxWidth().padding(horizontal = 20.dp).padding(bottom = 12.dp),
-                    onClick = { playing = !playing },
-                ) {
-                    Column {
-                        ExerciseAnimation(
-                            patternId = ex.anim, accent = accent, figure = MaterialTheme.colorScheme.onSurface,
-                            modifier = Modifier.fillMaxWidth().height(220.dp).padding(12.dp),
-                            highlight = AnimMapping.segments(ex.primary),
-                            joints = if (mobility) AnimMapping.joints(ex.primary + ex.secondary) else AnimMapping.joints(ex.primary),
-                            weight = AnimMapping.weight(ex.equip), playing = playing,
-                        )
+                val clip = three.clipFor(ex.id)
+                val supported = vm.threeDRepo.deviceSupported
+                var mode3d by rememberSaveable(ex.id) { mutableStateOf(true) }
+                if (clip != null && supported) {
+                    Row(Modifier.padding(horizontal = 20.dp).padding(bottom = 10.dp), horizontalArrangement = Arrangement.spacedBy(8.dp)) {
+                        Chip("3D model", mode3d, accent) { mode3d = true }
+                        Chip("Animation", !mode3d, accent) { mode3d = false }
+                    }
+                }
+                if (clip != null && supported && mode3d) {
+                    val model = remember(clip) { ThreeDRepository.playerExercise(clip) }
+                    val viewer = rememberViewer3DState(ex.id, profile.gender)
+                    AppCard(Modifier.fillMaxWidth().padding(horizontal = 20.dp).padding(bottom = 12.dp)) {
+                        Column(Modifier.padding(12.dp)) {
+                            Exercise3DViewer(
+                                exercise = model, library = vm.threeDRepo.library, state = viewer, accent = accent,
+                                playerHeight = 320.dp,
+                                onFullscreen = { nav.to(Routes.viewer3d(ex.id)) },
+                                onFallback = { mode3d = false },
+                            )
+                            if (three.link(ex.id)?.match == "variant") {
+                                Spacer(Modifier.height(8.dp))
+                                Text(
+                                    "3D shows: ${clip.name} — the closest model to this exercise.",
+                                    style = MaterialTheme.typography.bodySmall, color = FitTheme.extra.muted,
+                                )
+                            }
+                        }
+                    }
+                } else {
+                    var playing by remember { mutableStateOf(true) }
+                    val mobility = ref.category.id in setOf("mobility", "warmup", "cooldown")
+                    AppCard(
+                        Modifier.fillMaxWidth().padding(horizontal = 20.dp).padding(bottom = 12.dp),
+                        onClick = { playing = !playing },
+                    ) {
+                        Column {
+                            ExerciseAnimation(
+                                patternId = ex.anim, accent = accent, figure = MaterialTheme.colorScheme.onSurface,
+                                modifier = Modifier.fillMaxWidth().height(220.dp).padding(12.dp),
+                                highlight = AnimMapping.segments(ex.primary),
+                                joints = if (mobility) AnimMapping.joints(ex.primary + ex.secondary) else AnimMapping.joints(ex.primary),
+                                weight = AnimMapping.weight(ex.equip), playing = playing,
+                            )
+                            Text(
+                                (if (playing) "Tap to pause" else "Paused · tap to play") + " · highlighted = muscles worked",
+                                style = MaterialTheme.typography.labelMedium, color = FitTheme.extra.muted,
+                                modifier = Modifier.padding(start = 16.dp, bottom = 12.dp),
+                            )
+                        }
+                    }
+                    if (three.clips.isNotEmpty() && (clip == null || !supported)) {
                         Text(
-                            (if (playing) "Tap to pause" else "Paused · tap to play") + " · highlighted = muscles worked",
-                            style = MaterialTheme.typography.labelMedium, color = FitTheme.extra.muted,
-                            modifier = Modifier.padding(start = 16.dp, bottom = 12.dp),
+                            if (clip == null) "No 3D model for this exercise yet — showing the FitAtlas animation."
+                            else "3D models need OpenGL ES 3.0, which this device doesn't have — showing the FitAtlas animation.",
+                            style = MaterialTheme.typography.bodySmall, color = FitTheme.extra.muted,
+                            modifier = Modifier.padding(horizontal = 20.dp).padding(bottom = 12.dp),
                         )
                     }
                 }

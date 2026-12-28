@@ -23,6 +23,7 @@ import androidx.compose.material.icons.Icons
 import androidx.compose.material.icons.automirrored.rounded.KeyboardArrowLeft
 import androidx.compose.material.icons.automirrored.rounded.KeyboardArrowRight
 import androidx.compose.material.icons.rounded.Add
+import androidx.compose.material.icons.rounded.ViewInAr
 import androidx.compose.material.icons.rounded.Check
 import androidx.compose.material.icons.rounded.CheckCircle
 import androidx.compose.material.icons.rounded.Edit
@@ -205,6 +206,7 @@ fun SessionScreen(vm: AppViewModel, nav: Nav, week: Int, day: Int) {
     val done = logs.any { it.itemId == sessionLogId(profile, s) }
     var logFor by remember { mutableStateOf<PlanItem?>(null) }
     val figure = MaterialTheme.colorScheme.onSurface
+    val three by vm.threeD.collectAsStateWithLifecycle()
 
     Box(Modifier.fillMaxSize()) {
         LazyColumn(contentPadding = PaddingValues(bottom = 110.dp)) {
@@ -241,6 +243,12 @@ fun SessionScreen(vm: AppViewModel, nav: Nav, week: Int, day: Int) {
                                 style = MaterialTheme.typography.bodySmall, color = color)
                             suggestLoad(logs, item)?.let { Text(it, style = MaterialTheme.typography.bodySmall, color = FitTheme.extra.muted) }
                             if (item.caution) Text("⚠ Loads a joint you protect — go light or skip", style = MaterialTheme.typography.bodySmall, color = Accents.Warmup)
+                        }
+                        if (three.has(item.exerciseId)) {
+                            // Opens the 3D model on top of the session; back returns here with logged sets untouched.
+                            IconButton(onClick = { nav.to(Routes.viewer3d(item.exerciseId)) }) {
+                                Icon(Icons.Rounded.ViewInAr, "View ${item.name} in 3D", tint = color)
+                            }
                         }
                         if (item.strength) {
                             IconButton(onClick = { logFor = item }) { Icon(Icons.Rounded.Add, "Log sets", tint = color) }

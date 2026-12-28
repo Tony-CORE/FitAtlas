@@ -1,12 +1,32 @@
-# Weekly PRs for outdated / vulnerable dependencies
+# Weekly dependency updates, grouped so related libraries move together.
 version: 2
 updates:
   - package-ecosystem: "gradle"
     directory: "/"
     schedule:
       interval: "weekly"
-    open-pull-requests-limit: 5
+    open-pull-requests-limit: 3
+    groups:
+      # Kotlin, the Compose compiler plugin, serialization and KSP must match each other
+      kotlin-toolchain:
+        patterns:
+          - "org.jetbrains.kotlin*"
+          - "com.google.devtools.ksp*"
+      androidx:
+        patterns:
+          - "androidx.*"
+      other-libraries:
+        patterns:
+          - "*"
+    ignore:
+      # Major toolchain jumps need a coordinated, manual upgrade
+      - dependency-name: "com.android.application"
+        update-types: ["version-update:semver-major"]
   - package-ecosystem: "github-actions"
     directory: "/"
     schedule:
       interval: "weekly"
+    groups:
+      actions:
+        patterns:
+          - "*"

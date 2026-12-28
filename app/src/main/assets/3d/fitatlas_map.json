@@ -1,0 +1,742 @@
+{
+ "source": "https://github.com/cihataykas/talktofit-3d-exercises",
+ "commit": "bb23e63eb1ffb52d192842584e12abadb783ffe4",
+ "exercises": {
+  "cardio__anaerobic__bike_sprints": {
+   "clip": "cycling-sprint",
+   "match": "exact"
+  },
+  "cardio__endurance__tempo_run": {
+   "clip": "tempo-run",
+   "match": "exact"
+  },
+  "cardio__fat_loss__incline_walk_liss": {
+   "clip": "incline-treadmill-walk",
+   "match": "exact"
+  },
+  "cardio__recovery__easy_spin": {
+   "clip": "cycling-cooldown",
+   "match": "exact"
+  },
+  "cardio__recovery__easy_swim": {
+   "clip": "freestyle-swim",
+   "match": "variant"
+  },
+  "cardio__vo2max__3_minute_hill_intervals": {
+   "clip": "hill-climb-repeats",
+   "match": "exact"
+  },
+  "cardio__zone2__incline_treadmill_walk": {
+   "clip": "incline-treadmill-walk",
+   "match": "exact"
+  },
+  "cardio__zone2__steady_rowing": {
+   "clip": "steady-state-rowing-machine",
+   "match": "exact"
+  },
+  "cardio__zone2__zone_2_cycling": {
+   "clip": "steady-state-ride",
+   "match": "exact"
+  },
+  "cardio__zone2__zone_2_run_or_jog": {
+   "clip": "treadmill-run",
+   "match": "variant"
+  },
+  "cooldown__cd_lower__butterfly_stretch": {
+   "clip": "adductor-groin-stretch",
+   "match": "variant"
+  },
+  "cooldown__cd_lower__easy_walk_or_spin": {
+   "clip": "cycling-cooldown",
+   "match": "variant"
+  },
+  "cooldown__cd_lower__half_kneeling_hip_flexor_stretch": {
+   "clip": "half-kneeling-hip-flexor-rock",
+   "match": "variant"
+  },
+  "cooldown__cd_recovery__foam_roll_upper_back": {
+   "clip": "thoracic-extension-over-foam-roller",
+   "match": "variant"
+  },
+  "cooldown__cd_run__half_kneeling_hip_flexor_stretch": {
+   "clip": "half-kneeling-hip-flexor-rock",
+   "match": "variant"
+  },
+  "cooldown__cd_run__walk": {
+   "clip": "running-cooldown",
+   "match": "variant"
+  },
+  "cooldown__cd_upper__doorway_pec_stretch": {
+   "clip": "standing-wall-shoulder-opening-stretch",
+   "match": "variant"
+  },
+  "cooldown__cd_upper__wrist_flexor_extensor_stretch": {
+   "clip": "seated-wrist-flexor-stretch",
+   "match": "variant"
+  },
+  "mobility__mob_ankles__ankle_cars": {
+   "clip": "seated-ankle-circles",
+   "match": "variant"
+  },
+  "mobility__mob_ankles__knee_to_wall_ankle_mobilisation": {
+   "clip": "knee-to-wall-ankle-dorsiflexion-test",
+   "match": "exact"
+  },
+  "mobility__mob_daily__90_90_hip_switches": {
+   "clip": "90-90-hip-switches",
+   "match": "exact"
+  },
+  "mobility__mob_daily__cat_cow": {
+   "clip": "cat-camel",
+   "match": "exact"
+  },
+  "mobility__mob_daily__knee_to_wall_ankle_mobilisation": {
+   "clip": "knee-to-wall-ankle-dorsiflexion-test",
+   "match": "exact"
+  },
+  "mobility__mob_daily__thread_the_needle": {
+   "clip": "quadruped-thoracic-rotation",
+   "match": "variant"
+  },
+  "mobility__mob_daily__world_s_greatest_stretch": {
+   "clip": "worlds-greatest-stretch",
+   "match": "exact"
+  },
+  "mobility__mob_hips__90_90_hip_switches": {
+   "clip": "90-90-hip-switches",
+   "match": "exact"
+  },
+  "mobility__mob_hips__half_kneeling_hip_flexor_stretch": {
+   "clip": "half-kneeling-hip-flexor-rock",
+   "match": "variant"
+  },
+  "mobility__mob_hips__world_s_greatest_stretch": {
+   "clip": "worlds-greatest-stretch",
+   "match": "exact"
+  },
+  "mobility__mob_lumbar__pelvic_tilts": {
+   "clip": "seated-pelvic-tilt-anterior-posterior",
+   "match": "variant"
+  },
+  "mobility__mob_neck__chin_tucks": {
+   "clip": "seated-chin-tuck-neck-retraction",
+   "match": "exact"
+  },
+  "mobility__mob_neck__upper_trap_stretch": {
+   "clip": "seated-lateral-neck-flexion-hold",
+   "match": "variant"
+  },
+  "mobility__mob_shoulders__band_dislocates": {
+   "clip": "band-shoulder-dislocates",
+   "match": "exact"
+  },
+  "mobility__mob_shoulders__scapular_push_ups": {
+   "clip": "push-up-plus",
+   "match": "variant"
+  },
+  "mobility__mob_thoracic__cat_cow": {
+   "clip": "cat-camel",
+   "match": "exact"
+  },
+  "mobility__mob_thoracic__foam_roller_thoracic_extension": {
+   "clip": "thoracic-extension-over-foam-roller",
+   "match": "exact"
+  },
+  "mobility__mob_thoracic__open_book": {
+   "clip": "open-book-rotation",
+   "match": "exact"
+  },
+  "mobility__mob_thoracic__thread_the_needle": {
+   "clip": "quadruped-thoracic-rotation",
+   "match": "variant"
+  },
+  "mobility__mob_wrists__prayer_reverse_prayer_stretch": {
+   "clip": "seated-wrist-flexor-stretch",
+   "match": "variant"
+  },
+  "race__bike__bike_vo2_intervals_5_4_min": {
+   "clip": "cycling-intervals",
+   "match": "exact"
+  },
+  "race__bike__endurance_ride": {
+   "clip": "steady-state-ride",
+   "match": "exact"
+  },
+  "race__bike__recovery_spin": {
+   "clip": "cycling-cooldown",
+   "match": "exact"
+  },
+  "race__bike__sweet_spot_intervals_3_12_min": {
+   "clip": "cycling-intervals",
+   "match": "exact"
+  },
+  "race__hyrox_stations__farmers_carry_200_m": {
+   "clip": "kettlebell-farmers-carry",
+   "match": "exact"
+  },
+  "race__hyrox_stations__hyrox_row_1_000_m": {
+   "clip": "steady-state-rowing-machine",
+   "match": "exact"
+  },
+  "race__hyrox_stations__sandbag_lunges_100_m": {
+   "clip": "walking-lunge",
+   "match": "variant"
+  },
+  "race__hyrox_stations__skierg_1_000_m": {
+   "clip": "ski-erg",
+   "match": "exact"
+  },
+  "race__hyrox_stations__sled_pull_50_m": {
+   "clip": "sled-pull",
+   "match": "exact"
+  },
+  "race__hyrox_stations__sled_push_50_m": {
+   "clip": "sled-push-pull",
+   "match": "exact"
+  },
+  "race__hyrox_stations__wall_balls_100_reps": {
+   "clip": "wall-ball",
+   "match": "exact"
+  },
+  "race__hyrox_workouts__hyrox_run_intervals": {
+   "clip": "running-intervals",
+   "match": "exact"
+  },
+  "race__run__easy_run": {
+   "clip": "treadmill-run",
+   "match": "variant"
+  },
+  "race__run__long_run": {
+   "clip": "long-run",
+   "match": "exact"
+  },
+  "race__run__run_intervals_6_3_min": {
+   "clip": "running-intervals",
+   "match": "exact"
+  },
+  "race__swim__endurance_swim": {
+   "clip": "freestyle-swim",
+   "match": "exact"
+  },
+  "race__swim__technique_swim": {
+   "clip": "swim-pull-drill",
+   "match": "variant"
+  },
+  "race__swim__threshold_swim_10_2_min": {
+   "clip": "swim-sprint-intervals",
+   "match": "exact"
+  },
+  "strength__back__lats__lat_pulldown": {
+   "clip": "lat-pulldown",
+   "match": "exact"
+  },
+  "strength__back__lats__pull_up": {
+   "clip": "pull-ups",
+   "match": "exact"
+  },
+  "strength__back__lats__single_arm_dumbbell_row": {
+   "clip": "dumbbell-single-arm-row",
+   "match": "exact"
+  },
+  "strength__back__lats__straight_arm_pulldown": {
+   "clip": "straight-arm-lat-pulldown",
+   "match": "exact"
+  },
+  "strength__back__lats__towel_door_row": {
+   "clip": "towel-doorframe-row",
+   "match": "exact"
+  },
+  "strength__back__lower_back__45_back_extension": {
+   "clip": "machine-45-degree-back-extension",
+   "match": "exact"
+  },
+  "strength__back__lower_back__bird_dog": {
+   "clip": "bird-dog",
+   "match": "exact"
+  },
+  "strength__back__lower_back__conventional_deadlift": {
+   "clip": "barbell-deadlift",
+   "match": "exact"
+  },
+  "strength__back__upper_back__barbell_bent_over_row": {
+   "clip": "barbell-bent-over-row",
+   "match": "exact"
+  },
+  "strength__back__upper_back__chest_supported_row": {
+   "clip": "chest-supported-dumbbell-row",
+   "match": "exact"
+  },
+  "strength__back__upper_back__seated_cable_row_wide_grip": {
+   "clip": "wide-grip-seated-cable-row",
+   "match": "exact"
+  },
+  "strength__biceps__biceps_long__barbell_drag_curl": {
+   "clip": "barbell-drag-curl",
+   "match": "exact"
+  },
+  "strength__biceps__biceps_long__bayesian_cable_curl": {
+   "clip": "bayesian-curl",
+   "match": "exact"
+  },
+  "strength__biceps__biceps_long__incline_dumbbell_curl": {
+   "clip": "dumbbell-incline-curl",
+   "match": "exact"
+  },
+  "strength__biceps__biceps_short__band_curl": {
+   "clip": "band-curl",
+   "match": "exact"
+  },
+  "strength__biceps__biceps_short__concentration_curl": {
+   "clip": "dumbbell-concentration-curl",
+   "match": "exact"
+  },
+  "strength__biceps__biceps_short__preacher_curl": {
+   "clip": "ez-bar-preacher-curl",
+   "match": "exact"
+  },
+  "strength__biceps__biceps_short__spider_curl": {
+   "clip": "spider-curl",
+   "match": "exact"
+  },
+  "strength__biceps__brachialis__cross_body_hammer_curl": {
+   "clip": "cross-body-hammer-curl",
+   "match": "exact"
+  },
+  "strength__biceps__brachialis__hammer_curl": {
+   "clip": "dumbbell-hammer-curl",
+   "match": "exact"
+  },
+  "strength__biceps__brachialis__reverse_grip_ez_curl": {
+   "clip": "reverse-grip-barbell-curl",
+   "match": "variant"
+  },
+  "strength__calves__gastrocnemius__single_leg_dumbbell_calf_raise": {
+   "clip": "dumbbell-single-leg-calf-raise",
+   "match": "exact"
+  },
+  "strength__calves__gastrocnemius__standing_calf_raise": {
+   "clip": "standing-calf-raise-machine",
+   "match": "exact"
+  },
+  "strength__calves__soleus__bent_knee_wall_calf_raise": {
+   "clip": "bent-knee-soleus-raise",
+   "match": "variant"
+  },
+  "strength__calves__soleus__seated_calf_raise": {
+   "clip": "machine-seated-calf-raise",
+   "match": "exact"
+  },
+  "strength__calves__tibialis__heel_walk": {
+   "clip": "heel-and-toe-walks",
+   "match": "variant"
+  },
+  "strength__calves__tibialis__tibialis_raise": {
+   "clip": "tibialis-raise",
+   "match": "exact"
+  },
+  "strength__chest__lower_chest__chest_dip": {
+   "clip": "parallel-bar-dips",
+   "match": "exact"
+  },
+  "strength__chest__lower_chest__decline_bench_press": {
+   "clip": "decline-barbell-bench-press",
+   "match": "variant"
+  },
+  "strength__chest__lower_chest__high_to_low_cable_fly": {
+   "clip": "cable-high-to-low-fly",
+   "match": "exact"
+  },
+  "strength__chest__mid_chest__flat_barbell_bench_press": {
+   "clip": "barbell-bench-press",
+   "match": "exact"
+  },
+  "strength__chest__mid_chest__flat_dumbbell_press": {
+   "clip": "dumbbell-bench-press",
+   "match": "exact"
+  },
+  "strength__chest__mid_chest__pec_deck_machine_fly": {
+   "clip": "machine-pec-fly",
+   "match": "exact"
+  },
+  "strength__chest__mid_chest__push_up": {
+   "clip": "push-up",
+   "match": "exact"
+  },
+  "strength__chest__upper_chest__incline_barbell_press": {
+   "clip": "barbell-incline-bench-press",
+   "match": "exact"
+  },
+  "strength__chest__upper_chest__incline_dumbbell_press": {
+   "clip": "dumbbell-incline-bench-press",
+   "match": "exact"
+  },
+  "strength__chest__upper_chest__low_to_high_cable_fly": {
+   "clip": "cable-low-to-high-fly",
+   "match": "exact"
+  },
+  "strength__core__obliques__cable_woodchop": {
+   "clip": "cable-wood-chopper",
+   "match": "exact"
+  },
+  "strength__core__obliques__pallof_press": {
+   "clip": "cable-pallof-press",
+   "match": "exact"
+  },
+  "strength__core__obliques__side_plank": {
+   "clip": "elbow-side-plank",
+   "match": "exact"
+  },
+  "strength__core__rectus_abdominis__cable_crunch": {
+   "clip": "kneeling-cable-crunch",
+   "match": "exact"
+  },
+  "strength__core__rectus_abdominis__hanging_knee_leg_raise": {
+   "clip": "hanging-knee-raises",
+   "match": "exact"
+  },
+  "strength__core__tva__dead_bug": {
+   "clip": "dead-bug",
+   "match": "exact"
+  },
+  "strength__core__tva__front_plank": {
+   "clip": "front-plank-on-elbows",
+   "match": "exact"
+  },
+  "strength__forearms__brachioradialis__reverse_curl": {
+   "clip": "reverse-grip-barbell-curl",
+   "match": "exact"
+  },
+  "strength__forearms__brachioradialis__zottman_curl": {
+   "clip": "zottman-curl",
+   "match": "exact"
+  },
+  "strength__forearms__forearm_extensors__reverse_wrist_curl": {
+   "clip": "dumbbell-wrist-extension",
+   "match": "variant"
+  },
+  "strength__forearms__forearm_extensors__wrist_roller": {
+   "clip": "wrist-roller",
+   "match": "exact"
+  },
+  "strength__forearms__forearm_flexors__seated_wrist_curl": {
+   "clip": "barbell-wrist-curl",
+   "match": "variant"
+  },
+  "strength__forearms__grip__dead_hang": {
+   "clip": "dead-hang",
+   "match": "exact"
+  },
+  "strength__forearms__grip__farmer_s_carry": {
+   "clip": "dumbbell-farmer-carry",
+   "match": "exact"
+  },
+  "strength__forearms__grip__plate_pinch": {
+   "clip": "plate-pinch",
+   "match": "exact"
+  },
+  "strength__glutes__glute_max__barbell_hip_thrust": {
+   "clip": "barbell-hip-thrust",
+   "match": "exact"
+  },
+  "strength__glutes__glute_max__bulgarian_split_squat_glute_bias": {
+   "clip": "dumbbell-bulgarian-split-squat",
+   "match": "exact"
+  },
+  "strength__glutes__glute_max__glute_bridge": {
+   "clip": "glute-bridge",
+   "match": "exact"
+  },
+  "strength__glutes__glute_max__romanian_deadlift": {
+   "clip": "barbell-romanian-deadlift",
+   "match": "exact"
+  },
+  "strength__glutes__glute_max__single_leg_glute_bridge": {
+   "clip": "single-leg-glute-bridge",
+   "match": "exact"
+  },
+  "strength__glutes__glute_med__banded_lateral_walk": {
+   "clip": "banded-monster-walk",
+   "match": "variant"
+  },
+  "strength__glutes__glute_med__cable_hip_abduction": {
+   "clip": "standing-cable-hip-abduction",
+   "match": "exact"
+  },
+  "strength__glutes__glute_med__side_lying_hip_abduction": {
+   "clip": "bodyweight-hip-abduction",
+   "match": "variant"
+  },
+  "strength__hamstrings__hams_bf__seated_leg_curl": {
+   "clip": "seated-leg-curl",
+   "match": "exact"
+  },
+  "strength__hamstrings__hams_bf__single_leg_romanian_deadlift": {
+   "clip": "single-leg-dumbbell-romanian-deadlift",
+   "match": "exact"
+  },
+  "strength__hamstrings__hams_medial__lying_leg_curl": {
+   "clip": "lying-leg-curl",
+   "match": "exact"
+  },
+  "strength__hamstrings__hams_medial__nordic_hamstring_curl": {
+   "clip": "nordic-hamstring-curl",
+   "match": "exact"
+  },
+  "strength__hamstrings__hams_medial__sliding_leg_curl_towel": {
+   "clip": "towel-slide-leg-curl",
+   "match": "exact"
+  },
+  "strength__hamstrings__hams_medial__stability_ball_leg_curl": {
+   "clip": "stability-ball-leg-curl",
+   "match": "exact"
+  },
+  "strength__hips_adductors__adductors__copenhagen_plank": {
+   "clip": "copenhagen-plank",
+   "match": "exact"
+  },
+  "strength__hips_adductors__adductors__cossack_squat": {
+   "clip": "cossack-squat",
+   "match": "exact"
+  },
+  "strength__hips_adductors__adductors__machine_hip_adduction": {
+   "clip": "machine-hip-adduction",
+   "match": "exact"
+  },
+  "strength__hips_adductors__hip_flexors__hanging_knee_raise_hip_flexor_focus": {
+   "clip": "hanging-knee-raises",
+   "match": "exact"
+  },
+  "strength__quads__rectus_femoris__leg_extension": {
+   "clip": "machine-leg-extension",
+   "match": "exact"
+  },
+  "strength__quads__rectus_femoris__sissy_squat": {
+   "clip": "sissy-squat",
+   "match": "exact"
+  },
+  "strength__quads__vastus_lateralis__back_squat": {
+   "clip": "barbell-squat",
+   "match": "exact"
+  },
+  "strength__quads__vastus_lateralis__hack_squat": {
+   "clip": "machine-hack-squat",
+   "match": "exact"
+  },
+  "strength__quads__vastus_lateralis__leg_press": {
+   "clip": "machine-leg-press",
+   "match": "exact"
+  },
+  "strength__quads__vastus_lateralis__tempo_bodyweight_squat": {
+   "clip": "bodyweight-squat",
+   "match": "exact"
+  },
+  "strength__quads__vastus_medialis__heel_elevated_goblet_squat": {
+   "clip": "heel-elevated-dumbbell-front-squat",
+   "match": "variant"
+  },
+  "strength__quads__vastus_medialis__reverse_lunge": {
+   "clip": "bodyweight-reverse-lunge",
+   "match": "exact"
+  },
+  "strength__shoulders__front_delts__dumbbell_front_raise": {
+   "clip": "dumbbell-front-raise",
+   "match": "exact"
+  },
+  "strength__shoulders__front_delts__pike_push_up": {
+   "clip": "pike-push-up",
+   "match": "exact"
+  },
+  "strength__shoulders__front_delts__seated_dumbbell_shoulder_press": {
+   "clip": "dumbbell-seated-overhead-press",
+   "match": "exact"
+  },
+  "strength__shoulders__front_delts__standing_overhead_press": {
+   "clip": "barbell-overhead-press",
+   "match": "exact"
+  },
+  "strength__shoulders__rear_delts__bent_over_rear_delt_raise": {
+   "clip": "dumbbell-rear-delt-fly",
+   "match": "exact"
+  },
+  "strength__shoulders__rear_delts__face_pull": {
+   "clip": "cable-rope-face-pulls",
+   "match": "exact"
+  },
+  "strength__shoulders__rear_delts__reverse_pec_deck": {
+   "clip": "reverse-pec-deck",
+   "match": "exact"
+  },
+  "strength__shoulders__rotator_cuff__band_external_rotation": {
+   "clip": "band-external-rotation",
+   "match": "exact"
+  },
+  "strength__shoulders__rotator_cuff__band_internal_rotation": {
+   "clip": "band-internal-rotation-endurance-test",
+   "match": "variant"
+  },
+  "strength__shoulders__side_delts__cable_lateral_raise": {
+   "clip": "cable-low-single-arm-lateral-raise",
+   "match": "exact"
+  },
+  "strength__shoulders__side_delts__dumbbell_lateral_raise": {
+   "clip": "dumbbell-lateral-raise",
+   "match": "exact"
+  },
+  "strength__shoulders__side_delts__machine_lateral_raise": {
+   "clip": "machine-lateral-raise",
+   "match": "exact"
+  },
+  "strength__traps__lower_traps__prone_y_t_w_raise": {
+   "clip": "prone-y-t-raises",
+   "match": "variant"
+  },
+  "strength__traps__lower_traps__scapular_pull_up": {
+   "clip": "scapular-pull-up",
+   "match": "exact"
+  },
+  "strength__traps__upper_traps__barbell_shrug": {
+   "clip": "barbell-shrug",
+   "match": "exact"
+  },
+  "strength__traps__upper_traps__dumbbell_shrug": {
+   "clip": "dumbbell-shrug",
+   "match": "exact"
+  },
+  "strength__triceps__triceps_lateral__bench_parallel_bar_dip_upright": {
+   "clip": "parallel-bar-dips",
+   "match": "variant"
+  },
+  "strength__triceps__triceps_lateral__chair_dip": {
+   "clip": "bench-dips",
+   "match": "variant"
+  },
+  "strength__triceps__triceps_lateral__close_grip_bench_press": {
+   "clip": "barbell-close-grip-bench-press",
+   "match": "exact"
+  },
+  "strength__triceps__triceps_lateral__rope_pushdown": {
+   "clip": "cable-rope-pushdown",
+   "match": "exact"
+  },
+  "strength__triceps__triceps_long__dumbbell_overhead_extension": {
+   "clip": "dumbbell-seated-overhead-tricep-extension",
+   "match": "variant"
+  },
+  "strength__triceps__triceps_long__ez_bar_skull_crusher_to_behind_head": {
+   "clip": "ez-bar-skullcrusher",
+   "match": "variant"
+  },
+  "strength__triceps__triceps_long__overhead_cable_extension": {
+   "clip": "cable-rope-overhead-tricep-extension",
+   "match": "exact"
+  },
+  "strength__triceps__triceps_medial__diamond_push_up": {
+   "clip": "diamond-push-ups",
+   "match": "exact"
+  },
+  "strength__triceps__triceps_medial__reverse_grip_pushdown": {
+   "clip": "reverse-grip-tricep-pushdown",
+   "match": "exact"
+  },
+  "warmup__wu_full__arm_circles": {
+   "clip": "arm-circles-front-back",
+   "match": "exact"
+  },
+  "warmup__wu_full__bodyweight_squats": {
+   "clip": "bodyweight-squat",
+   "match": "exact"
+  },
+  "warmup__wu_full__glute_bridges": {
+   "clip": "glute-bridge",
+   "match": "exact"
+  },
+  "warmup__wu_full__jumping_jacks": {
+   "clip": "jumping-jack",
+   "match": "exact"
+  },
+  "warmup__wu_full__push_ups_easy": {
+   "clip": "push-up",
+   "match": "exact"
+  },
+  "warmup__wu_full__world_s_greatest_stretch": {
+   "clip": "worlds-greatest-stretch",
+   "match": "exact"
+  },
+  "warmup__wu_lower__banded_lateral_walk": {
+   "clip": "banded-monster-walk",
+   "match": "variant"
+  },
+  "warmup__wu_lower__bodyweight_squats": {
+   "clip": "bodyweight-squat",
+   "match": "exact"
+  },
+  "warmup__wu_lower__easy_bike": {
+   "clip": "steady-state-ride",
+   "match": "exact"
+  },
+  "warmup__wu_lower__glute_bridges": {
+   "clip": "glute-bridge",
+   "match": "exact"
+  },
+  "warmup__wu_lower__knee_to_wall_ankle_mobilisation": {
+   "clip": "knee-to-wall-ankle-dorsiflexion-test",
+   "match": "exact"
+  },
+  "warmup__wu_lower__leg_swings_front_back": {
+   "clip": "leg-swings-front-to-back",
+   "match": "exact"
+  },
+  "warmup__wu_lower__world_s_greatest_stretch": {
+   "clip": "worlds-greatest-stretch",
+   "match": "exact"
+  },
+  "warmup__wu_quick__arm_circles": {
+   "clip": "arm-circles-front-back",
+   "match": "exact"
+  },
+  "warmup__wu_quick__bodyweight_squats": {
+   "clip": "bodyweight-squat",
+   "match": "exact"
+  },
+  "warmup__wu_quick__glute_bridges": {
+   "clip": "glute-bridge",
+   "match": "exact"
+  },
+  "warmup__wu_quick__jumping_jacks": {
+   "clip": "jumping-jack",
+   "match": "exact"
+  },
+  "warmup__wu_quick__leg_swings": {
+   "clip": "leg-swings-front-to-back",
+   "match": "exact"
+  },
+  "warmup__wu_run__high_knees": {
+   "clip": "high-knees-running",
+   "match": "exact"
+  },
+  "warmup__wu_run__leg_swings_front_back": {
+   "clip": "leg-swings-front-to-back",
+   "match": "exact"
+  },
+  "warmup__wu_upper__arm_circles": {
+   "clip": "arm-circles-front-back",
+   "match": "exact"
+  },
+  "warmup__wu_upper__band_dislocates": {
+   "clip": "band-shoulder-dislocates",
+   "match": "exact"
+  },
+  "warmup__wu_upper__band_external_rotation": {
+   "clip": "band-external-rotation",
+   "match": "exact"
+  },
+  "warmup__wu_upper__scapular_push_ups": {
+   "clip": "push-up-plus",
+   "match": "variant"
+  },
+  "warmup__wu_upper__thread_the_needle": {
+   "clip": "quadruped-thoracic-rotation",
+   "match": "variant"
+  }
+ }
+}

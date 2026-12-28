@@ -19,6 +19,7 @@ import androidx.compose.material3.OutlinedTextFieldDefaults
 import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.getValue
+import androidx.lifecycle.compose.collectAsStateWithLifecycle
 import androidx.compose.runtime.remember
 import androidx.compose.runtime.saveable.rememberSaveable
 import androidx.compose.runtime.setValue
@@ -43,6 +44,7 @@ fun SearchScreen(vm: AppViewModel, nav: Nav) {
     val repo = vm.content
     var query by rememberSaveable { mutableStateOfString() }
     val results = remember(query) { repo.search(query) }
+    val three by vm.threeD.collectAsStateWithLifecycle()
     val joints = remember { repo.content.bodyParts.filter { it.type == "JOINT" } }
     val muscles = remember { repo.content.bodyParts.filter { it.type == "MUSCLE" }.sortedBy { it.name } }
     val primaryColor = MaterialTheme.colorScheme.primary
@@ -85,7 +87,7 @@ fun SearchScreen(vm: AppViewModel, nav: Nav) {
             item { EmptyState(Icons.Rounded.SearchOff, "No matches", "Try a muscle, joint, equipment or exercise name.") }
         } else {
             item { SectionTitle("${results.size} results") }
-            items(results.take(80), key = { it.exercise.id }) { ref -> RefRow(ref) { nav.to(Routes.exercise(ref.exercise.id)) } }
+            items(results.take(80), key = { it.exercise.id }) { ref -> RefRow(ref, has3d = three.has(ref.exercise.id)) { nav.to(Routes.exercise(ref.exercise.id)) } }
         }
     }
 }
@@ -93,13 +95,14 @@ fun SearchScreen(vm: AppViewModel, nav: Nav) {
 private fun mutableStateOfString() = androidx.compose.runtime.mutableStateOf("")
 
 @Composable
-fun RefRow(ref: ExerciseRef, onClick: () -> Unit) {
+fun RefRow(ref: ExerciseRef, has3d: Boolean = false, onClick: () -> Unit) {
     val ex = ref.exercise
     ListRowCard(
         title = ex.name,
         subtitle = ref.path,
         accent = accentFor(ref.category.id),
         pills = listOfNotNull(ex.level, ex.equipment, ex.seconds?.let { formatDuration(it) }),
+        has3d = has3d,
         onClick = onClick,
     )
 }
@@ -110,6 +113,7 @@ fun BodyPartScreen(vm: AppViewModel, nav: Nav, bodyPartId: String) {
     val repo = vm.content
     val part = repo.bodyParts[bodyPartId] ?: return NotFound(nav)
     val (primary, secondary) = remember(bodyPartId) { repo.exercisesFor(bodyPartId) }
+    val three by vm.threeD.collectAsStateWithLifecycle()
     val typeLabel = when (part.type) { "JOINT" -> "Joint"; "SYSTEM" -> "Body system"; else -> "Muscle" }
 
     LazyColumn(contentPadding = PaddingValues(bottom = 24.dp)) {
@@ -122,11 +126,11 @@ fun BodyPartScreen(vm: AppViewModel, nav: Nav, bodyPartId: String) {
         }
         if (primary.isNotEmpty()) {
             item { SectionTitle(if (part.type == "JOINT") "Main focus" else "Primary target") }
-            items(primary, key = { "p_" + it.exercise.id }) { ref -> RefRow(ref) { nav.to(Routes.exercise(ref.exercise.id)) } }
+            items(primary, key = { "p_" + it.exercise.id }) { ref -> RefRow(ref, has3d = three.has(ref.exercise.id)) { nav.to(Routes.exercise(ref.exercise.id)) } }
         }
         if (secondary.isNotEmpty()) {
             item { SectionTitle("Also works it") }
-            items(secondary, key = { "s_" + it.exercise.id }) { ref -> RefRow(ref) { nav.to(Routes.exercise(ref.exercise.id)) } }
+            items(secondary, key = { "s_" + it.exercise.id }) { ref -> RefRow(ref, has3d = three.has(ref.exercise.id)) { nav.to(Routes.exercise(ref.exercise.id)) } }
         }
         if (primary.isEmpty() && secondary.isEmpty()) {
             item { AppCard(Modifier.padding(20.dp)) { Text("Nothing tagged yet.", Modifier.padding(16.dp)) } }

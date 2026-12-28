@@ -2,7 +2,7 @@
 
 FitAtlas is an offline app. It has no network access, accounts, ads or analytics.
 
-## Review summary (v2.0)
+## Review summary (v2.1)
 
 | Area | Status |
 |---|---|
@@ -17,6 +17,7 @@ FitAtlas is an offline app. It has no network access, accounts, ads or analytics
 | Secrets in repo | None — keystores, `local.properties` and APKs are git-ignored |
 | CI | Read-only token by default; write access only in the tag-release job; Gradle wrapper validated |
 | Dependencies | Dependabot opens weekly update PRs |
+| 3D models (v2.1) | Bundled read-only assets, parsed with bounds checks (`Asset.section` rejects bad offsets and sizes, and the rig hash is verified per clip). No downloads, no new permissions, still no `INTERNET`. `uses-feature glEsVersion` is optional, so devices without GLES 3 can still install the app |
 
 ## Known trade-offs
 

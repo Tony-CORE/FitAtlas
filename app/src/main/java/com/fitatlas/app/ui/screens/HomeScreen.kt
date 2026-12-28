@@ -20,6 +20,7 @@ import androidx.compose.material.icons.Icons
 import androidx.compose.material.icons.automirrored.rounded.ArrowForward
 import androidx.compose.material.icons.rounded.FavoriteBorder
 import androidx.compose.material.icons.rounded.PlayArrow
+import androidx.compose.material.icons.rounded.ViewInAr
 import androidx.compose.material.icons.rounded.Search
 import androidx.compose.material3.Icon
 import androidx.compose.material3.MaterialTheme
@@ -57,6 +58,7 @@ fun LibraryScreen(vm: AppViewModel, nav: Nav) {
     val repo = vm.content
     val logs by vm.logs.collectAsStateWithLifecycle()
     val favorites by vm.favorites.collectAsStateWithLifecycle()
+    val three by vm.threeD.collectAsStateWithLifecycle()
     val weekStart = remember { startOfWeekMillis() }
     val weekLogs = logs.filter { it.timestamp >= weekStart }
     val weekMinutes = weekLogs.sumOf { it.durationSec ?: 0 } / 60
@@ -110,6 +112,30 @@ fun LibraryScreen(vm: AppViewModel, nav: Nav) {
                 StatTile("$activeDays", "Active days (7d)", MaterialTheme.colorScheme.primary, Modifier.weight(1f))
                 StatTile("$weekMinutes", "Minutes (7d)", Accents.Cardio, Modifier.weight(1f))
                 StatTile("${favorites.size}", "Saved", Accents.Cooldown, Modifier.weight(1f))
+            }
+        }
+        if (three.links.isNotEmpty()) {
+            item {
+                AppCard(
+                    Modifier.fillMaxWidth().padding(horizontal = 20.dp).padding(top = 16.dp),
+                    onClick = { nav.to(Routes.LIBRARY_3D) },
+                    containerColor = MaterialTheme.colorScheme.primary.copy(alpha = 0.12f),
+                ) {
+                    Row(Modifier.padding(16.dp), verticalAlignment = Alignment.CenterVertically) {
+                        Box(
+                            Modifier.size(44.dp).clip(CircleShape).background(MaterialTheme.colorScheme.primary),
+                            contentAlignment = Alignment.Center,
+                        ) { Icon(Icons.Rounded.ViewInAr, null, tint = MaterialTheme.colorScheme.onPrimary) }
+                        Spacer(Modifier.width(14.dp))
+                        Column(Modifier.weight(1f)) {
+                            Text("3D exercise library", style = MaterialTheme.typography.titleMedium)
+                            Text(
+                                "${three.links.size} exercises · rotate 360°, zoom, slow-mo, muscles & form check",
+                                style = MaterialTheme.typography.bodySmall, color = FitTheme.extra.muted,
+                            )
+                        }
+                    }
+                }
             }
         }
         item { SectionTitle("Quick start") }

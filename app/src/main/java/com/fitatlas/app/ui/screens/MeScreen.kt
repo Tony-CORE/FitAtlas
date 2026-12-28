@@ -18,6 +18,7 @@ import androidx.compose.material.icons.rounded.Add
 import androidx.compose.material.icons.rounded.Edit
 import androidx.compose.material.icons.rounded.FavoriteBorder
 import androidx.compose.material.icons.rounded.History
+import androidx.compose.material.icons.rounded.Info
 import androidx.compose.material.icons.rounded.MonitorHeart
 import androidx.compose.material3.AlertDialog
 import androidx.compose.material3.Icon
@@ -115,6 +116,7 @@ fun MeScreen(vm: AppViewModel, nav: Nav) {
         item { MenuRow(Icons.Rounded.History, "History", "Every set, session and timer you've logged") { nav.to(Routes.HISTORY) } }
         item { MenuRow(Icons.Rounded.FavoriteBorder, "Saved exercises", "Your favourites") { nav.to(Routes.FAVORITES) } }
         item { MenuRow(Icons.Rounded.MonitorHeart, "Heart-rate zones & theme", "Max HR, zones in BPM, dark/light mode") { nav.to(Routes.SETTINGS) } }
+        item { MenuRow(Icons.Rounded.Info, "Open-source licences", "3D exercise models, libraries and their licences") { nav.to(Routes.LICENSES) } }
     }
 
     if (showAdd) {

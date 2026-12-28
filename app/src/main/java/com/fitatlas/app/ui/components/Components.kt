@@ -145,6 +145,7 @@ fun ListRowCard(
     subtitle: String? = null,
     pills: List<String> = emptyList(),
     favorite: Boolean = false,
+    has3d: Boolean = false,
     onClick: () -> Unit,
 ) {
     AppCard(modifier = modifier.fillMaxWidth().padding(horizontal = 20.dp, vertical = 5.dp), onClick = onClick) {
@@ -170,9 +171,10 @@ fun ListRowCard(
                         maxLines = 2, overflow = TextOverflow.Ellipsis,
                     )
                 }
-                if (pills.isNotEmpty()) {
+                if (pills.isNotEmpty() || has3d) {
                     Spacer(Modifier.height(8.dp))
                     FlowRow(horizontalArrangement = Arrangement.spacedBy(6.dp), verticalArrangement = Arrangement.spacedBy(6.dp)) {
+                        if (has3d) com.fitatlas.app.ui.three.ThreeDBadge(accent)
                         pills.forEach { Pill(it) }
                     }
                 }

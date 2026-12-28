@@ -4,6 +4,9 @@
     <!-- No INTERNET permission: the app is 100% offline. -->
     <uses-permission android:name="android.permission.VIBRATE" />
 
+    <!-- 3D exercise models use OpenGL ES 3.0. Not required: devices without it keep the 2D animations. -->
+    <uses-feature android:glEsVersion="0x00030000" android:required="false" />
+
     <application
         android:name=".FitAtlasApp"
         android:allowBackup="true"

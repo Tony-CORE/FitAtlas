@@ -13,7 +13,7 @@
 
 <p align="center">
   <b>Pick a goal → pick a muscle → pick the exact sub-muscle → get the right exercises.</b><br/>
-  A native Android training app with personalised plans for fat loss, muscle, fitness, endurance, Ironman and HYROX, plus calorie, macro and micronutrient targets with Indian meal ideas. It includes 260+ exercises with animated guides, and every one tells you which muscles and joints it works.
+  A native Android training app with personalised plans for fat loss, muscle, fitness, endurance, Ironman and HYROX, plus calorie, macro and micronutrient targets with Indian meal ideas. It includes 260+ exercises with animated guides, **184 of them with a rotatable 3D model**, and every one tells you which muscles and joints it works.
 </p>
 
 <p align="center">
@@ -59,6 +59,17 @@
 | <img src="docs/screenshots/05-cardio.png" width="200"/> | <img src="docs/screenshots/06-timer.png" width="200"/> | <img src="docs/screenshots/07-explore.png" width="200"/> | <img src="docs/screenshots/08-profile-zones.png" width="200"/> |
 
 ---
+
+## 🧊 New in v2.1: 3D exercise models
+
+- **184 FitAtlas exercises now have a realistic 3D model** (male and female) built into the app. There's no separate app and no web page, and it works offline.
+- **Drag to rotate 360°, pinch to zoom,** play / pause, and slow motion at **0.25× · 0.5× · 0.75× · 1×**.
+- **Muscle focus:** the primary and secondary muscles are highlighted. Tap a muscle (on the body or as a chip) to show only that one.
+- **Form check:** see each common mistake on the model, tap again to see the correct form from the same angle.
+- **Where to find it:** the exercise detail screen (3D model / Animation toggle plus a full-screen viewer), a **3D exercise library** in the Library tab (search, plus filters for muscle, equipment and category), a 3D button on each exercise in your plan sessions (back returns you to the session and your logged sets stay as they were), and "3D" badges in every exercise list.
+- **Honest mapping:** each exercise was matched to a 3D clip by hand and never guessed from its name. The 80 exercises without a correct clip keep the FitAtlas animation and say so. See [docs/3d-mapping.md](docs/3d-mapping.md).
+- **Devices without OpenGL ES 3.0** keep the 2D animations, and everything else works the same.
+- The 3D models and player come from an open-source MIT-licensed library. See [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md).
 
 ## 🆕 What's new in v2.0
 
@@ -124,7 +135,13 @@ flowchart TD
     VM --> DB[("Room database<br/>logs · favourites")]
     VM --> PS["ProfileStore<br/>age · max HR · theme"]
     CR --> JSON["assets/fitness_content.json<br/>bundled in the APK"]
+    VM --> TD["ThreeDRepository<br/>map + catalogue index"]
+    TD --> A3D["assets/3d<br/>clips · rigs · skins · equipment"]
+    UI --> PL["Vendored 3D player<br/>OpenGL ES 3 · GLSurfaceView"]
+    PL --> A3D
 ```
+
+**3D models:** `tools/three_d/mapping.py` is the reviewed list of FitAtlas exercise → 3D clip. `sync_assets.py` copies only the clips in that list, plus the rigs and equipment their headers name, into `assets/3d` (682 of the library's 3,135 files, 73 MB raw, about 41 MB compressed in the APK). At runtime `ThreeDRepository` reads the small map and catalogue off the main thread. The player loads one clip at a time on a background thread, keeps shared rigs, equipment and skins in a 24 MB LRU cache, frees GPU buffers when you switch exercise, and stops rendering when it leaves the screen.
 
 - **Offline by design:** the content ships inside the APK as JSON and is parsed with `kotlinx.serialization`. The app doesn't request the `INTERNET` permission at all.
 - **Single-activity MVVM** with Navigation Compose and a 5-tab bottom bar (Home, Explore, Saved, History, Profile).
@@ -140,6 +157,7 @@ flowchart TD
 | Local storage | Room (logs, favourites) · SharedPreferences (profile) |
 | Content | Bundled JSON + kotlinx.serialization |
 | Build | Gradle (Kotlin DSL) · KSP · GitHub Actions CI |
+| 3D | Vendored open-source OpenGL ES 3 player (no 3D engine, no network) |
 | Min / Target SDK | 26 (Android 8.0) / 35 |
 
 ## 📂 Project structure
@@ -147,6 +165,8 @@ flowchart TD
 ```
 app/src/main/
  ├─ assets/fitness_content.json     # the whole workout library
+ ├─ assets/3d/                      # bundled 3D clips, rigs, skins, equipment, catalogue, licences
+ ├─ java/app/talktofit/exerciseplayer/   # vendored open-source 3D player (MIT)
  └─ java/com/fitatlas/app/
      ├─ data/                        # models, ContentRepository, ProfileStore, Room DB
      ├─ ui/theme/                    # colours, typography, category accents
@@ -155,6 +175,7 @@ app/src/main/
      ├─ ui/AppRoot.kt                # navigation + bottom bar
      └─ ui/AppViewModel.kt           # favourites, logs, profile state
 tools/content/                       # Python generator + validator for the content JSON
+tools/three_d/                       # 3D mapping (mapping.py) and asset sync (sync_assets.py)
 .github/workflows/build-apk.yml      # CI: builds the APK on every push
 ```
 
@@ -174,6 +195,16 @@ The APK is written to `app/build/outputs/apk/debug/app-debug.apk`.
 
 Run the unit tests (content checks, 5,800+ plan combinations, nutrition maths) with `./gradlew test`. You can also open the folder in **Android Studio** and press ▶ Run.
 
+### Updating the 3D models
+
+```bash
+git clone --depth 1 https://github.com/cihataykas/talktofit-3d-exercises
+python3 tools/three_d/sync_assets.py --source talktofit-3d-exercises/data          # mapped exercises only (default)
+python3 tools/three_d/sync_assets.py --source talktofit-3d-exercises/data --all    # all 680 clips (~300 MB APK)
+```
+
+To give another exercise a 3D model, add a reviewed line to `tools/three_d/mapping.py` and run the sync. `ThreeDIndexTest` fails if a clip or one of its files is missing, or if a strength clip doesn't work the exercise's primary muscles.
+
 ## ✏️ Adding or editing exercises
 
 All content lives in `app/src/main/assets/fitness_content.json`. To regenerate it from the Python sources, run:
@@ -190,6 +221,7 @@ The script checks that every muscle and joint tag exists before it writes the fi
 - [x] Goal-based weekly plans (v2.0)
 - [ ] Progress charts (volume and personal bests per exercise)
 - [x] Animated exercise guides (v2.0)
+- [x] 3D exercise models with muscle focus and form check (v2.1)
 - [ ] Interactive body map for muscle selection
 - [ ] Backup and restore of history
 

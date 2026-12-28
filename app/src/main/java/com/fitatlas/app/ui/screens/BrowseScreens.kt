@@ -94,6 +94,7 @@ fun GroupScreen(vm: AppViewModel, nav: Nav, groupId: String) {
     val (category, group) = repo.group(groupId) ?: return NotFound(nav)
     val accent = accentFor(category.id)
     val favorites by vm.favorites.collectAsStateWithLifecycle()
+    val three by vm.threeD.collectAsStateWithLifecycle()
 
     LazyColumn(contentPadding = PaddingValues(bottom = 24.dp)) {
         item {
@@ -128,7 +129,7 @@ fun GroupScreen(vm: AppViewModel, nav: Nav, groupId: String) {
             itemsIndexed(group.activities, key = { _, e -> e.id }) { index, ex ->
                 ExerciseRow(
                     ex, accent, favorite = ex.id in favorites,
-                    leading = if (group.routine) "${index + 1}" else null,
+                    leading = if (group.routine) "${index + 1}" else null, has3d = three.has(ex.id),
                 ) { nav.to(Routes.exercise(ex.id)) }
             }
         }
@@ -142,6 +143,7 @@ fun SubGroupScreen(vm: AppViewModel, nav: Nav, subId: String) {
     val (category, group, sub) = repo.sub(subId) ?: return NotFound(nav)
     val accent = accentFor(category.id)
     val favorites by vm.favorites.collectAsStateWithLifecycle()
+    val three by vm.threeD.collectAsStateWithLifecycle()
 
     LazyColumn(contentPadding = PaddingValues(bottom = 24.dp)) {
         item {
@@ -149,13 +151,13 @@ fun SubGroupScreen(vm: AppViewModel, nav: Nav, subId: String) {
         }
         item { SectionTitle("Exercises") }
         items(sub.activities, key = { it.id }) { ex ->
-            ExerciseRow(ex, accent, favorite = ex.id in favorites) { nav.to(Routes.exercise(ex.id)) }
+            ExerciseRow(ex, accent, favorite = ex.id in favorites, has3d = three.has(ex.id)) { nav.to(Routes.exercise(ex.id)) }
         }
     }
 }
 
 @Composable
-fun ExerciseRow(ex: Exercise, accent: Color, favorite: Boolean, leading: String? = null, onClick: () -> Unit) {
+fun ExerciseRow(ex: Exercise, accent: Color, favorite: Boolean, leading: String? = null, has3d: Boolean = false, onClick: () -> Unit) {
     val pills = buildList {
         add(ex.level)
         add(ex.equipment)
@@ -163,7 +165,7 @@ fun ExerciseRow(ex: Exercise, accent: Color, favorite: Boolean, leading: String?
     }
     ListRowCard(
         title = ex.name, subtitle = ex.prescription, accent = accent, leading = leading, pills = pills,
-        favorite = favorite,
+        favorite = favorite, has3d = has3d,
         onClick = onClick,
     )
 }
