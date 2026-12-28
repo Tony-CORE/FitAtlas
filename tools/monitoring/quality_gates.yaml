@@ -1,0 +1,85 @@
+# Quality gates applied by tools/monitoring/quality_gate.py.
+# mandatory: a failure makes the gate (and the CI job) fail.
+# advisory:  reported, never fails the build.
+# A gate whose input was not produced in this run is SKIPPED, unless it is listed under
+# `required_inputs` for the chosen profile (then it fails as "missing input").
+
+profiles:
+  local:
+    required_inputs: [content, 3d_mapping]
+  ci:
+    required_inputs: [content, 3d_mapping, plans, pytest, requirements, docs]
+
+gates:
+  - id: G-CONTENT
+    description: Content evaluation has no failed checks
+    input: content
+    metric: failed
+    max: 0
+    level: mandatory
+  - id: G-MAPPING
+    description: 3D mapping evaluation has no failed checks
+    input: 3d_mapping
+    metric: failed
+    max: 0
+    level: mandatory
+  - id: G-PLANS
+    description: Plan evaluation (real PlanEngine output) has no failed checks
+    input: plans
+    metric: failed
+    max: 0
+    level: mandatory
+  - id: G-PYTEST
+    description: All Python tooling tests pass
+    input: pytest
+    metric: failed
+    max: 0
+    level: mandatory
+  - id: G-REQUIREMENTS
+    description: requirements.yaml is valid and every reference resolves
+    input: requirements
+    metric: errors
+    max: 0
+    level: mandatory
+  - id: G-DOCS
+    description: ADLC documentation validates (files, headings, links, requirement ids)
+    input: docs
+    metric: errors
+    max: 0
+    level: mandatory
+  - id: G-COVERAGE-3D
+    description: 3D mapping coverage does not fall below the v2.1 baseline (184 of 264 = 69.7%)
+    input: 3d_mapping
+    metric: coverage_percent
+    min: 69.0
+    level: mandatory
+  - id: G-ASSET-INTEGRITY
+    description: Bundled 3D assets match the committed manifest (no silent changes)
+    input: performance
+    metric: integrity_mismatches
+    max: 0
+    level: mandatory
+  - id: G-ASSET-BUDGET
+    description: 3D assets stay within the size budget (MB, uncompressed)
+    input: performance
+    metric: assets_mb
+    max: 90
+    level: mandatory
+  - id: G-APK-BUDGET
+    description: Release APK stays within the size budget (MB)
+    input: performance
+    metric: apk_mb
+    max: 60
+    level: mandatory
+  - id: G-WARNINGS
+    description: Evaluation warnings stay at or below the v2.1 baseline
+    input: evaluation
+    metric: warnings
+    max: 1
+    level: advisory
+  - id: G-SCORE
+    description: Overall evaluation score
+    input: evaluation
+    metric: overall_score
+    min: 95
+    level: advisory
