@@ -12,4 +12,4 @@ captures/
 *.keystore
 
 # raw phone screenshots (processed copies are the .png files)
-docs/screenshots/*.jpeg
+docs/screenshots/**/*.jpeg

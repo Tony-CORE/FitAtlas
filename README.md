@@ -21,22 +21,28 @@
 </p>
 
 <p align="center">
-  <img src="docs/showcase-v2.png" alt="FitAtlas 2.0 app screens" width="100%"/>
+  <img src="docs/showcase-v2.1.png" alt="FitAtlas 2.1 app screens with 3D exercise models" width="100%"/>
 </p>
 
 ---
 
 ## 📱 Screenshots
 
+### v2.1: 3D exercise models
+
+| 3D viewer · strength | 3D viewer · cardio | 3D exercise library | 3D library in the Library tab |
+|:---:|:---:|:---:|:---:|
+| <img src="docs/screenshots/v2.1/3d-viewer-strength.png" width="200"/> | <img src="docs/screenshots/v2.1/3d-viewer-cardio.png" width="200"/> | <img src="docs/screenshots/v2.1/3d-library.png" width="200"/> | <img src="docs/screenshots/v2.1/library-3d-card.png" width="200"/> |
+
 ### v2.0: personal plans & nutrition
 
 | Today | Choose your goal | Schedule & Day 1 | Your plan |
 |:---:|:---:|:---:|:---:|
-| <img src="docs/screenshots/v2/today.png" width="200"/> | <img src="docs/screenshots/v2/wizard-goal.png" width="200"/> | <img src="docs/screenshots/v2/wizard-schedule.png" width="200"/> | <img src="docs/screenshots/v2/plan-summary.png" width="200"/> |
+| <img src="docs/screenshots/v2.0/today.png" width="200"/> | <img src="docs/screenshots/v2.0/wizard-goal.png" width="200"/> | <img src="docs/screenshots/v2.0/wizard-schedule.png" width="200"/> | <img src="docs/screenshots/v2.0/plan-summary.png" width="200"/> |
 
 | Weekly plan | Session with animated guides | Calories & macros | Me & weight trend |
 |:---:|:---:|:---:|:---:|
-| <img src="docs/screenshots/v2/plan.png" width="200"/> | <img src="docs/screenshots/v2/session.png" width="200"/> | <img src="docs/screenshots/v2/nutrition.png" width="200"/> | <img src="docs/screenshots/v2/me.png" width="200"/> |
+| <img src="docs/screenshots/v2.0/plan.png" width="200"/> | <img src="docs/screenshots/v2.0/session.png" width="200"/> | <img src="docs/screenshots/v2.0/nutrition.png" width="200"/> | <img src="docs/screenshots/v2.0/me.png" width="200"/> |
 
 <details>
 <summary><b>Exercise library (v1 screens)</b></summary>
