@@ -1,0 +1,664 @@
+# FitAtlas requirements — machine-readable source of truth for traceability.
+#
+# RETROSPECTIVE: FR/NFR entries with origin "retrospective" were reconstructed in December 2026
+# from the v1.0–v2.1 code, README, commit history and tests. They did not exist as a written
+# specification before the code was built. Entries with origin "adlc" describe engineering
+# controls added with the ADLC framework.
+#
+# Validated by: python tools/adlc/requirements.py   (structure, file paths, test names, evidence rules)
+# Rendered to:  docs/adlc/traceability.md           (python tools/adlc/requirements.py --matrix)
+#
+# Fields
+#   status:        implemented | partial | planned
+#   priority:      MUST | SHOULD | COULD
+#   verification:  automated (tests listed) | manual (manual_check says how) | mixed (both)
+#   tests:         "path::function" — the function must exist in that file
+#   sources:       files that implement the requirement — they must exist
+
+schema_version: 1
+
+requirements:
+  # ---------------------------------------------------------------- Exercise library
+  - id: FR-001
+    title: Exercise library browsing
+    description: >-
+      The user browses 264 exercises, drills and routines offline: category → group → sub-muscle
+      (target) → exercise, covering every muscle group including forearms and traps, plus cardio,
+      mobility, warm-up, cool-down and Endurance & Race.
+    priority: MUST
+    status: implemented
+    origin: retrospective
+    since: v1.0
+    sources:
+      - app/src/main/java/com/fitatlas/app/data/ContentRepository.kt
+      - app/src/main/java/com/fitatlas/app/data/Models.kt
+      - app/src/main/java/com/fitatlas/app/ui/screens/HomeScreen.kt
+      - app/src/main/java/com/fitatlas/app/ui/screens/BrowseScreens.kt
+      - app/src/main/assets/fitness_content.json
+      - tools/content/build_content.py
+    tests:
+      - app/src/test/java/com/fitatlas/app/data/EnginesTest.kt::contentIsConsistent
+      - app/src/test/java/com/fitatlas/app/data/ContentRepositoryTest.kt::everyExerciseIsReachableFromItsGroup
+      - tests/pytest/test_content.py::test_real_content_passes_evaluation
+    verification: automated
+    acceptance:
+      - Every exercise is reachable from exactly one category/group (and target where the group has targets).
+      - Exercise ids are unique and every exercise has at least one primary target.
+
+  - id: FR-002
+    title: Exercise search and reverse muscle lookup
+    description: >-
+      Search across exercise names, groups, sub-muscles, target muscles and equipment, ranked by
+      relevance; and list every exercise that works a chosen muscle or joint (primary / secondary).
+    priority: MUST
+    status: implemented
+    origin: retrospective
+    since: v1.0
+    sources:
+      - app/src/main/java/com/fitatlas/app/data/ContentRepository.kt
+      - app/src/main/java/com/fitatlas/app/ui/screens/SearchScreens.kt
+    tests:
+      - app/src/test/java/com/fitatlas/app/data/ContentRepositoryTest.kt::searchRanksNameMatchesFirst
+      - app/src/test/java/com/fitatlas/app/data/ContentRepositoryTest.kt::searchIsCaseAndWhitespaceInsensitive
+      - app/src/test/java/com/fitatlas/app/data/ContentRepositoryTest.kt::blankOrUnknownQueriesReturnNothing
+      - app/src/test/java/com/fitatlas/app/data/ContentRepositoryTest.kt::reverseLookupSeparatesPrimaryAndSecondary
+    verification: automated
+    acceptance:
+      - Name matches rank above group, muscle or equipment matches.
+      - Blank queries return no results; matching is case- and whitespace-insensitive.
+
+  - id: FR-003
+    title: Exercise detail with muscles, joints and technique
+    description: >-
+      Each exercise shows primary and secondary muscles and joints, equipment, level, prescription,
+      steps, cues and common mistakes, and can be favourited or logged.
+    priority: MUST
+    status: implemented
+    origin: retrospective
+    since: v1.0
+    sources:
+      - app/src/main/java/com/fitatlas/app/ui/screens/ExerciseDetailScreen.kt
+    tests:
+      - tests/pytest/test_content.py::test_missing_field_is_detected
+    verification: mixed
+    manual_check: Open any exercise; confirm targets, steps, cues and mistakes are shown.
+    acceptance:
+      - Required fields (steps, cues, mistakes, primary, secondary, equipment, level) are present for every exercise.
+
+  - id: FR-004
+    title: Stylised exercise animations
+    description: >-
+      Every exercise has a looping stylised figure animation (54 patterns) with the worked segments
+      highlighted; patterns are generated from tools/anim/patterns.py.
+    priority: SHOULD
+    status: implemented
+    origin: retrospective
+    since: v2.0
+    sources:
+      - app/src/main/java/com/fitatlas/app/ui/anim/ExerciseAnimation.kt
+      - app/src/main/java/com/fitatlas/app/ui/anim/AnimationPatterns.kt
+      - tools/anim/patterns.py
+      - tools/anim/gen_kotlin.py
+    tests:
+      - app/src/test/java/com/fitatlas/app/data/EnginesTest.kt::contentIsConsistent
+      - tests/pytest/test_content.py::test_animation_without_pattern_is_detected
+    verification: mixed
+    manual_check: Open exercises of each category and watch the animation loop.
+    acceptance:
+      - Every exercise's anim value names an existing pattern.
+
+  - id: FR-005
+    title: Guided timer for timed routines
+    description: Warm-ups, cool-downs, mobility flows and cardio sessions run step by step with a countdown and vibration cues.
+    priority: SHOULD
+    status: implemented
+    origin: retrospective
+    since: v1.0
+    sources:
+      - app/src/main/java/com/fitatlas/app/ui/screens/TimerScreen.kt
+    tests:
+      - tests/pytest/test_content.py::test_plan_seconds_mismatch_is_detected
+    verification: mixed
+    manual_check: Start "Quick warm-up"; confirm steps advance and the total time matches.
+    acceptance:
+      - A routine's total seconds equal the sum of its steps.
+
+  - id: FR-006
+    title: Favourites and workout history
+    description: Exercises can be saved as favourites; completed workouts and sets are logged locally and shown in History.
+    priority: SHOULD
+    status: implemented
+    origin: retrospective
+    since: v1.0
+    sources:
+      - app/src/main/java/com/fitatlas/app/data/local/Database.kt
+      - app/src/main/java/com/fitatlas/app/ui/screens/UserScreens.kt
+    tests: []
+    verification: manual
+    manual_check: Favourite an exercise and log a set; reopen the app and check Favourites and History.
+    acceptance:
+      - Favourites and logs survive an app restart.
+
+  # ---------------------------------------------------------------- Plans
+  - id: FR-007
+    title: Profile wizard with a chosen Day 1
+    description: >-
+      Onboarding collects gender, age, height, weight, goal, level, days per week, minutes per
+      session, equipment, cardio access, diet and joints to protect, and asks which date is Day 1.
+    priority: MUST
+    status: implemented
+    origin: retrospective
+    since: v2.0
+    sources:
+      - app/src/main/java/com/fitatlas/app/ui/screens/OnboardingScreen.kt
+      - app/src/main/java/com/fitatlas/app/data/ProfileStore.kt
+      - app/src/main/java/com/fitatlas/app/data/PlanEngine.kt
+    tests:
+      - app/src/test/java/com/fitatlas/app/data/EnginesTest.kt::currentWeekAndDates
+    verification: mixed
+    manual_check: Complete the wizard choosing "Tomorrow"; Today shows a countdown, then Day 1.
+    acceptance:
+      - Week and day numbers are counted from the chosen Day 1, not from the calendar week.
+
+  - id: FR-008
+    title: Personalised workout plan generation
+    description: >-
+      PlanEngine builds a 12-week plan (Ironman: to race day) for fat loss, muscle, overall fitness,
+      aerobic, Ironman or HYROX from the profile, with a deload every fifth week (Ironman uses its own phases instead).
+    priority: MUST
+    status: implemented
+    origin: retrospective
+    since: v2.0
+    sources:
+      - app/src/main/java/com/fitatlas/app/data/PlanEngine.kt
+      - app/src/main/java/com/fitatlas/app/ui/screens/PlanScreens.kt
+    tests:
+      - app/src/test/java/com/fitatlas/app/data/EnginesTest.kt::everyPlanCombinationIsValid
+      - app/src/test/java/com/fitatlas/app/data/PlanExportTest.kt::exportPlansAndCheckDeterminism
+      - tests/pytest/test_plans_eval.py::test_real_export_passes
+    verification: automated
+    acceptance:
+      - Every week has 7 days with exactly daysPerWeek training sessions.
+      - Every plan item references a real exercise; warm-up and cool-down routines exist.
+      - The same profile always produces the same plan.
+
+  - id: FR-009
+    title: Equipment and level constraints
+    description: Strength exercises respect the user's equipment (gym, dumbbells, bodyweight) and beginners never get Advanced exercises.
+    priority: MUST
+    status: implemented
+    origin: retrospective
+    since: v2.0
+    sources:
+      - app/src/main/java/com/fitatlas/app/data/PlanEngine.kt
+    tests:
+      - tests/pytest/test_plans_eval.py::test_equipment_violation_detected
+      - tests/pytest/test_plans_eval.py::test_beginner_advanced_detected
+      - app/src/test/java/com/fitatlas/app/data/PlanExportTest.kt::exportPlansAndCheckDeterminism
+    verification: automated
+    acceptance:
+      - Plan evaluation checks PLAN-03 and PLAN-04 pass for all exported profiles.
+
+  - id: FR-010
+    title: Joint protection
+    description: >-
+      Exercises loading a protected joint are avoided when the sub-muscle has a safe alternative;
+      when none exists they are flagged "caution".
+    priority: MUST
+    status: implemented
+    origin: retrospective
+    since: v2.0
+    sources:
+      - app/src/main/java/com/fitatlas/app/data/PlanEngine.kt
+    tests:
+      - app/src/test/java/com/fitatlas/app/data/EnginesTest.kt::injuredJointsAreAvoidedWhenPossible
+      - tests/pytest/test_plans_eval.py::test_unflagged_injury_detected
+      - tests/pytest/test_plans_eval.py::test_needless_caution_detected
+    verification: automated
+    acceptance:
+      - No strength item loads a protected joint without the caution flag.
+      - A caution item is only chosen when no safe, allowed alternative remains in its sub-muscle.
+
+  - id: FR-011
+    title: Endurance and race planning
+    description: Ironman plans are periodised to the race week (8–40 weeks, never past race day); HYROX plans include station work and simulations.
+    priority: SHOULD
+    status: implemented
+    origin: retrospective
+    since: v2.0
+    sources:
+      - app/src/main/java/com/fitatlas/app/data/PlanEngine.kt
+    tests:
+      - app/src/test/java/com/fitatlas/app/data/EnginesTest.kt::currentWeekAndDates
+      - app/src/test/java/com/fitatlas/app/data/EnginesTest.kt::everyPlanCombinationIsValid
+    verification: automated
+    acceptance:
+      - The current week of an Ironman plan never exceeds the race week.
+
+  - id: FR-012
+    title: Calorie, macro and micronutrient targets
+    description: >-
+      NutritionEngine computes BMR (Mifflin-St Jeor), daily burn, goal-adjusted calories with safety
+      floors, protein/fat/carbs and 14 micronutrient targets with Indian food sources.
+    priority: MUST
+    status: implemented
+    origin: retrospective
+    since: v2.0
+    sources:
+      - app/src/main/java/com/fitatlas/app/data/NutritionEngine.kt
+      - app/src/main/java/com/fitatlas/app/ui/screens/NutritionScreen.kt
+    tests:
+      - app/src/test/java/com/fitatlas/app/data/EnginesTest.kt::nutritionTargetsAreSafeAndConsistent
+      - app/src/test/java/com/fitatlas/app/data/EnginesTest.kt::mifflinStJeorMatchesReference
+    verification: automated
+    acceptance:
+      - Calories never fall below 1500 (male) / 1200 (female); macros add up to the calorie target within 10%.
+      - BMR matches the Mifflin-St Jeor reference values.
+
+  - id: FR-013
+    title: Indian sample meal days
+    description: Two sample days of four meals for vegetarian, eggetarian, non-vegetarian and vegan diets, scaled to the targets.
+    priority: SHOULD
+    status: implemented
+    origin: retrospective
+    since: v2.0
+    sources:
+      - app/src/main/java/com/fitatlas/app/data/NutritionEngine.kt
+    tests:
+      - app/src/test/java/com/fitatlas/app/data/EnginesTest.kt::nutritionTargetsAreSafeAndConsistent
+    verification: automated
+    acceptance:
+      - Each sample day has 4 meals and stays within 60–160% of the calorie target.
+
+  - id: FR-014
+    title: Session tracking
+    description: A plan session shows warm-up, exercises with sets × reps and rest, lets the user log sets (reps, weight), suggests a load and marks the session complete.
+    priority: MUST
+    status: implemented
+    origin: retrospective
+    since: v2.0
+    sources:
+      - app/src/main/java/com/fitatlas/app/ui/screens/PlanScreens.kt
+      - app/src/main/java/com/fitatlas/app/data/local/Database.kt
+    tests:
+      - tests/pytest/test_plans_eval.py::test_bad_prescription_detected
+    verification: mixed
+    manual_check: Open today's session, log two sets, leave and return; the sets are still there.
+    acceptance:
+      - Prescriptions are "N × lo–hi" (or timed) with 1–6 sets, reps ≤ 30 and rest 30–180 s.
+      - Logged sets persist in the local database.
+
+  - id: FR-015
+    title: Weight log and trend
+    description: The user logs body weight; the Me tab shows the trend.
+    priority: COULD
+    status: implemented
+    origin: retrospective
+    since: v2.0
+    sources:
+      - app/src/main/java/com/fitatlas/app/ui/screens/MeScreen.kt
+      - app/src/main/java/com/fitatlas/app/data/local/Database.kt
+    tests: []
+    verification: manual
+    manual_check: Add two weights on different days; the trend updates.
+    acceptance:
+      - Database migration 1→2 adds the weights table without losing existing logs.
+
+  - id: FR-016
+    title: Heart-rate zones
+    description: Max HR from the Tanaka formula (or the user's measured value) and zones shown in BPM for cardio sessions.
+    priority: COULD
+    status: implemented
+    origin: retrospective
+    since: v1.0
+    sources:
+      - app/src/main/java/com/fitatlas/app/data/ProfileStore.kt
+      - app/src/main/java/com/fitatlas/app/ui/screens/UserScreens.kt
+    tests: []
+    verification: manual
+    manual_check: Set age 30 in Settings; max HR shows 187 BPM.
+    acceptance:
+      - Estimated max HR = round(208 − 0.7 × age) unless overridden.
+
+  # ---------------------------------------------------------------- 3D
+  - id: FR-017
+    title: 3D exercise visualisation
+    description: >-
+      Exercises with a reviewed clip show a realistic 3D model (male/female) that can be rotated
+      360°, zoomed, played/paused and slowed to 0.25×, 0.5×, 0.75× or 1×, inline and full screen.
+    priority: SHOULD
+    status: implemented
+    origin: retrospective
+    since: v2.1
+    sources:
+      - app/src/main/java/com/fitatlas/app/ui/three/Exercise3DViewer.kt
+      - app/src/main/java/com/fitatlas/app/ui/three/ThreeDScreens.kt
+      - app/src/main/java/app/talktofit/exerciseplayer/ExercisePlayer.kt
+      - app/src/main/java/com/fitatlas/app/data/three/ThreeDRepository.kt
+    tests:
+      - app/src/test/java/com/fitatlas/app/data/three/ThreeDIndexTest.kt::everyClipHasBothModelsTheirRigAndEquipment
+      - tests/pytest/test_3d_assets.py::test_minimal_world_passes
+    verification: mixed
+    manual_check: Open "Incline dumbbell press"; rotate, zoom, change speed and model.
+    acceptance:
+      - Every bundled clip has male and female files with their rig and equipment.
+      - Rendering, gestures and speed control are verified manually on a device (no instrumented UI test).
+
+  - id: FR-018
+    title: Muscle highlighting and selection
+    description: Primary and secondary muscles are highlighted; tapping a muscle on the body or as a chip isolates it.
+    priority: SHOULD
+    status: implemented
+    origin: retrospective
+    since: v2.1
+    sources:
+      - app/src/main/java/com/fitatlas/app/ui/three/Exercise3DViewer.kt
+      - app/src/main/java/app/talktofit/exerciseplayer/Skin.kt
+    tests:
+      - app/src/test/java/com/fitatlas/app/data/three/ThreeDIndexTest.kt::catalogueHasMusclesAndMistakesForEveryClip
+    verification: mixed
+    manual_check: Tap "Chest" on the incline press; only the chest stays highlighted.
+    acceptance:
+      - Every bundled clip lists its muscles.
+
+  - id: FR-019
+    title: Form check (mistake vs correct form)
+    description: Each clip's common mistakes can be shown on the model, then the correct form from the same angle.
+    priority: SHOULD
+    status: implemented
+    origin: retrospective
+    since: v2.1
+    sources:
+      - app/src/main/java/com/fitatlas/app/ui/three/Exercise3DViewer.kt
+    tests:
+      - app/src/test/java/com/fitatlas/app/data/three/ThreeDIndexTest.kt::catalogueHasMusclesAndMistakesForEveryClip
+    verification: mixed
+    manual_check: Tap a mistake chip, tap again; the label switches to "Correct form".
+    acceptance:
+      - Every bundled clip lists at least one mistake.
+
+  - id: FR-020
+    title: Reviewed exercise-to-3D mapping with fallback
+    description: >-
+      184 of 264 exercises map to a hand-reviewed clip (145 exact, 39 variant). Unmapped exercises
+      keep the stylised animation and say no 3D model is available; no clip is ever guessed by name.
+    priority: MUST
+    status: implemented
+    origin: retrospective
+    since: v2.1
+    sources:
+      - tools/three_d/mapping.py
+      - tools/three_d/sync_assets.py
+      - app/src/main/java/com/fitatlas/app/data/three/ThreeDIndex.kt
+      - app/src/main/java/com/fitatlas/app/ui/screens/ExerciseDetailScreen.kt
+    tests:
+      - app/src/test/java/com/fitatlas/app/data/three/ThreeDIndexTest.kt::strengthClipsWorkTheExercisesPrimaryMuscles
+      - app/src/test/java/com/fitatlas/app/data/three/ThreeDIndexTest.kt::unknownOrUnbundledExercisesHaveNoModel
+      - tests/pytest/test_3d_mapping.py::test_real_mapping_passes_evaluation
+      - tests/pytest/test_3d_mapping.py::test_duplicate_key_is_detected
+      - tests/pytest/test_3d_mapping.py::test_muscle_mismatch_is_detected
+    verification: automated
+    acceptance:
+      - Every strength mapping shares at least one primary muscle with its clip.
+      - The app's fitatlas_map.json equals tools/three_d/mapping.py.
+      - 3D coverage does not fall below 69%.
+
+  - id: FR-021
+    title: 3D exercise library and availability indicators
+    description: A 3D library screen with search and muscle/equipment/category filters; "3D" badges in every exercise list; a 3D button in plan sessions that returns to the session.
+    priority: SHOULD
+    status: implemented
+    origin: retrospective
+    since: v2.1
+    sources:
+      - app/src/main/java/com/fitatlas/app/ui/three/ThreeDScreens.kt
+      - app/src/main/java/com/fitatlas/app/ui/components/Components.kt
+      - app/src/main/java/com/fitatlas/app/ui/screens/PlanScreens.kt
+    tests:
+      - app/src/test/java/com/fitatlas/app/ui/three/Filter3DTest.kt::muscleFilterOnlyKeepsClipsWorkingThatMuscle
+      - app/src/test/java/com/fitatlas/app/ui/three/Filter3DTest.kt::equipmentAndCategoryFiltersCombine
+      - app/src/test/java/com/fitatlas/app/ui/three/Filter3DTest.kt::searchMatchesNameAndMuscle
+    verification: mixed
+    manual_check: From a plan session open 3D and press back; logged sets are unchanged.
+    acceptance:
+      - Filters combine (AND) and search matches names and clip muscles.
+
+  - id: FR-022
+    title: Open-source licences screen
+    description: Me → Open-source licences shows the MIT licences of the 3D library and the gym3d meshes, and the AndroidX/Kotlin licence note.
+    priority: MUST
+    status: implemented
+    origin: retrospective
+    since: v2.1
+    sources:
+      - app/src/main/java/com/fitatlas/app/ui/three/ThreeDScreens.kt
+      - THIRD_PARTY_NOTICES.md
+    tests:
+      - app/src/test/java/com/fitatlas/app/data/three/ThreeDIndexTest.kt::licencesShipWithTheAssets
+      - tests/pytest/test_3d_assets.py::test_missing_gym_licence_is_detected
+    verification: automated
+    acceptance:
+      - The licence texts ship inside assets/3d, with gym3d-LICENSE.txt next to the gym meshes.
+
+  # ---------------------------------------------------------------- Planned (roadmap)
+  - id: FR-023
+    title: Progress charts
+    description: Volume and personal bests per exercise over time.
+    priority: COULD
+    status: planned
+    origin: retrospective
+    sources: []
+    tests: []
+    verification: manual
+    manual_check: Not implemented (README roadmap).
+    acceptance:
+      - Charts read from the existing local workout logs; no network.
+
+  - id: FR-024
+    title: Backup and restore of history
+    description: Export and import the local database to a file the user controls.
+    priority: COULD
+    status: planned
+    origin: retrospective
+    sources: []
+    tests: []
+    verification: manual
+    manual_check: Not implemented (README roadmap).
+    acceptance:
+      - Backup is a user-chosen local file; no cloud service.
+
+  # ---------------------------------------------------------------- Non-functional
+  - id: NFR-001
+    title: Offline availability
+    description: The app works without a network and requests no INTERNET permission; all content and 3D assets are bundled.
+    priority: MUST
+    status: implemented
+    origin: retrospective
+    since: v1.0
+    sources:
+      - app/src/main/AndroidManifest.xml
+      - app/src/main/java/com/fitatlas/app/data/three/ThreeDRepository.kt
+    tests:
+      - tests/pytest/test_repo_policies.py::test_manifest_has_no_internet_permission
+      - tests/pytest/test_repo_policies.py::test_app_code_has_no_network_calls
+    verification: automated
+    acceptance:
+      - The merged manifest has no android.permission.INTERNET.
+      - App source contains no HTTP client or URL connection.
+
+  - id: NFR-002
+    title: Rendering performance
+    description: >-
+      The 3D player renders on demand (GLSurfaceView, render when dirty), asks for 60 Hz on Android 11+
+      and loads clips off the main thread. Frame time has not been measured on devices.
+    priority: SHOULD
+    status: partial
+    origin: retrospective
+    since: v2.1
+    sources:
+      - app/src/main/java/app/talktofit/exerciseplayer/ExercisePlayerView.kt
+      - app/src/main/java/app/talktofit/exerciseplayer/Stage.kt
+    tests: []
+    verification: manual
+    manual_check: Play a clip at 1× on a mid-range phone; motion is smooth. No benchmark exists yet.
+    acceptance:
+      - "Planned: a Macrobenchmark frame-timing run (see test-strategy.md) before claiming a frame-time target."
+
+  - id: NFR-003
+    title: Memory management for 3D assets
+    description: >-
+      Shared rigs, equipment and skins are kept in a 24 MB LRU cache; clips are read per load; GPU
+      buffers of the previous clip are released on switch and the GL thread stops when the view leaves the screen.
+    priority: SHOULD
+    status: partial
+    origin: retrospective
+    since: v2.1
+    sources:
+      - app/src/main/java/app/talktofit/exerciseplayer/ExerciseLibrary.kt
+      - app/src/main/java/app/talktofit/exerciseplayer/Stage.kt
+    tests: []
+    verification: manual
+    manual_check: Open ten 3D exercises in a row; the app does not slow down or crash. Memory not profiled.
+    acceptance:
+      - The cache is bounded (24 MB) and never caches clips.
+
+  - id: NFR-004
+    title: Data privacy
+    description: All personal data (profile, logs, weights) stays on the device in Room/SharedPreferences; no analytics, accounts or telemetry.
+    priority: MUST
+    status: implemented
+    origin: retrospective
+    since: v1.0
+    sources:
+      - app/src/main/java/com/fitatlas/app/data/local/Database.kt
+      - app/src/main/java/com/fitatlas/app/data/ProfileStore.kt
+      - SECURITY.md
+    tests:
+      - tests/pytest/test_repo_policies.py::test_manifest_has_no_internet_permission
+      - tests/pytest/test_repo_policies.py::test_no_analytics_or_tracking_dependencies
+    verification: automated
+    acceptance:
+      - No analytics, crash-reporting or tracking dependency in Gradle files.
+
+  - id: NFR-005
+    title: Device compatibility
+    description: Android 8.0+ (minSdk 26, target 35). 3D needs OpenGL ES 3.0, declared optional; devices without it keep the 2D animations.
+    priority: MUST
+    status: implemented
+    origin: retrospective
+    since: v2.1
+    sources:
+      - app/build.gradle.kts
+      - app/src/main/AndroidManifest.xml
+      - app/src/main/java/com/fitatlas/app/data/three/ThreeDRepository.kt
+      - app/src/main/java/app/talktofit/exerciseplayer/ExercisePlayerView.kt
+    tests:
+      - tests/pytest/test_repo_policies.py::test_gles_feature_optional_and_min_sdk
+    verification: mixed
+    manual_check: Install on an Android 8–10 device; 3D works or shows the unsupported message.
+    acceptance:
+      - uses-feature glEsVersion 0x00030000 has required="false"; minSdk is 26.
+      - Surface.setFrameRate (API 30) is only called behind an SDK check.
+
+  - id: NFR-006
+    title: Footprint budgets
+    description: Release APK ≤ 60 MB and bundled 3D assets ≤ 90 MB; asset changes are detected against a committed manifest.
+    priority: SHOULD
+    status: implemented
+    origin: adlc
+    since: adlc-1
+    sources:
+      - tools/monitoring/performance_monitor.py
+      - tools/monitoring/quality_gates.yaml
+      - tools/monitoring/asset-manifest.json
+    tests:
+      - tests/pytest/test_monitoring.py::test_integrity_detects_changed_asset
+      - tests/pytest/test_monitoring.py::test_quality_gate_fails_on_failed_checks
+    verification: automated
+    acceptance:
+      - Gates G-APK-BUDGET, G-ASSET-BUDGET and G-ASSET-INTEGRITY pass in CI.
+
+  - id: NFR-007
+    title: Licence compliance
+    description: MIT notices of the 3D library and gym3d ship with the assets and in THIRD_PARTY_NOTICES.md; no TalktoFit branding.
+    priority: MUST
+    status: implemented
+    origin: retrospective
+    since: v2.1
+    sources:
+      - THIRD_PARTY_NOTICES.md
+      - app/src/main/assets/3d/LICENSE.txt
+    tests:
+      - app/src/test/java/com/fitatlas/app/data/three/ThreeDIndexTest.kt::licencesShipWithTheAssets
+      - tests/pytest/test_repo_policies.py::test_no_talktofit_branding_in_ui_strings
+    verification: automated
+    acceptance:
+      - The licence texts are present; UI strings never show the TalktoFit name.
+
+  - id: NFR-008
+    title: Content integrity and reproducible generation
+    description: fitness_content.json is generated by tools/content and must match the generator output exactly; every reference resolves.
+    priority: MUST
+    status: implemented
+    origin: adlc
+    since: adlc-1
+    sources:
+      - tools/content/build_content.py
+      - tools/evaluation/evaluate_content.py
+    tests:
+      - tests/pytest/test_content_generation.py::test_generator_reproduces_bundled_content
+      - tests/pytest/test_content_generation.py::test_generator_rejects_unknown_body_part
+      - tests/pytest/test_content.py::test_duplicate_id_is_detected
+    verification: automated
+    acceptance:
+      - Regenerating the content gives a byte-identical file.
+
+  - id: NFR-009
+    title: Accessibility
+    description: >-
+      Interactive 3D controls carry content descriptions and selected state; text uses Material
+      typography. No accessibility audit or automated accessibility test exists yet.
+    priority: SHOULD
+    status: partial
+    origin: retrospective
+    since: v2.1
+    sources:
+      - app/src/main/java/com/fitatlas/app/ui/three/Exercise3DViewer.kt
+    tests: []
+    verification: manual
+    manual_check: Use TalkBack on the 3D viewer; play, speed and model buttons are announced.
+    acceptance:
+      - "Planned: TalkBack pass over every screen and Compose semantics tests."
+
+  - id: NFR-010
+    title: Deterministic plan generation
+    description: The same profile always produces the same plan (no randomness), so plans can be evaluated and reproduced.
+    priority: MUST
+    status: implemented
+    origin: adlc
+    since: adlc-1
+    sources:
+      - app/src/main/java/com/fitatlas/app/data/PlanEngine.kt
+    tests:
+      - app/src/test/java/com/fitatlas/app/data/PlanExportTest.kt::exportPlansAndCheckDeterminism
+    verification: automated
+    acceptance:
+      - Generating every exported week twice gives identical JSON.
+
+  - id: NFR-011
+    title: CI and supply-chain hygiene
+    description: Workflows run with least-privilege permissions and pinned actions; Dependabot updates dependencies; no secrets in the repository.
+    priority: MUST
+    status: implemented
+    origin: adlc
+    since: adlc-1
+    sources:
+      - .github/workflows/build-apk.yml
+      - .github/workflows/adlc-validation.yml
+      - .github/dependabot.yml
+    tests:
+      - tests/pytest/test_repo_policies.py::test_workflows_least_privilege_and_pinned
+      - tests/pytest/test_repo_policies.py::test_no_secrets_in_repository
+    verification: automated
+    acceptance:
+      - Every workflow declares top-level permissions with contents read; new workflows pin actions to commit SHAs.
